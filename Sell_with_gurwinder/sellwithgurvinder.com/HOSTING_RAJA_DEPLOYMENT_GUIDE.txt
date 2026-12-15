@@ -1,0 +1,46 @@
+================================================================================
+          HOSTING RAJA / cPANEL LAUNCH & DEPLOYMENT GUIDE
+                    sellwithgurvinder.com
+================================================================================
+
+1. STEP 1: UPLOAD & EXTRACT THE ZIP ARCHIVE
+--------------------------------------------------------------------------------
+- Log into your HostingRaja cPanel account.
+- Open "File Manager" and go to the "public_html" directory.
+- Upload "sellwithgurvinder_deployment.zip".
+- Right-click "sellwithgurvinder_deployment.zip" and click "Extract".
+
+2. STEP 2: IMPORT THE DATABASE
+--------------------------------------------------------------------------------
+- In cPanel, open "MySQL Databases".
+- Create a new Database (e.g., "sellwith_db").
+- Create a new MySQL User and Password, then assign the User to the Database
+  with "ALL PRIVILEGES".
+- Open "phpMyAdmin" from cPanel.
+- Select your newly created database and click the "Import" tab.
+- Choose the file "database_backup.sql" included in the zip and click "Go".
+
+3. STEP 3: CONFIGURE THE .env FILE
+--------------------------------------------------------------------------------
+- In File Manager (make sure "Show Hidden Files" is enabled in Settings),
+  edit the ".env" file in public_html:
+
+  DB_CONNECTION=mysql
+  DB_HOST=127.0.0.1
+  DB_PORT=3306
+  DB_DATABASE=your_hostingraja_db_name
+  DB_USERNAME=your_hostingraja_db_user
+  DB_PASSWORD=your_hostingraja_db_password
+
+  APP_ENV=production
+  APP_DEBUG=false
+  APP_URL=https://sellwithgurvinder.com
+
+4. STEP 4: VERIFY MAIN SITE & ADMIN PANEL
+--------------------------------------------------------------------------------
+- Visit your domain: https://sellwithgurvinder.com
+- Admin Login URL: https://sellwithgurvinder.com/login
+  - Email: admin@sellwithgurvinder.com
+  - Password: admin123
+
+================================================================================

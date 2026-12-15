@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /admin
+Disallow: /manager
+Disallow: /login
+Disallow: /register
+Allow: /
+
+Sitemap: https://www.sellwithgurvinder.com/sitemap.xml

@@ -1,0 +1,13 @@
+
+> build
+> vite build
+
+[36mvite v4.5.14 [32mbuilding for production...[36m[39m
+[32m✓[39m 0 modules transformed.
+[32m✓ built in 25ms[39m
+[31mCould not resolve entry module "resources/js/app.js".[39m
+[31merror during build:
+RollupError: Could not resolve entry module "resources/js/app.js".
+    at error (file:///C:/xampp/htdocs/sellwithgurvinder.com/node_modules/rollup/dist/es/shared/node-entry.js:2287:30)
+    at ModuleLoader.loadEntryModule (file:///C:/xampp/htdocs/sellwithgurvinder.com/node_modules/rollup/dist/es/shared/node-entry.js:24910:20)
+    at async Promise.all (index 1)[39m

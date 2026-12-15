@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CKEditor 5 Example</title>
+
+  <!-- CKEditor 5 CDN (Classic Editor) -->
+  <script src="https://cdn.ckeditor.com/ckeditor5/41.1.0/classic/ckeditor.js"></script>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+
+   
+  </style>
+</head>
+<body>
+
+
+  <!-- Editor container -->
+  <textarea id="editor">
+    <p>This is the initial content of the editor.</p>
+  </textarea>
+
+  <script>
+    ClassicEditor
+      .create(document.querySelector('#editor'), {
+        ckfinder: {
+          uploadUrl: '/upload/image' // <-- Your server endpoint
+        }
+      })
+      .then(editor => {
+        console.log('Editor initialized', editor);
+      })
+      .catch(error => {
+        console.error('Error initializing CKEditor:', error);
+      });
+  </script>
+
+</body>
+</html>
