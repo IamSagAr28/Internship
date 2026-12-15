@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,300;1,9..144,400&family=Inter:wght@300;400;500;600;700&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+
+  --color-teal-950: #042f2e;
+  --color-teal-900: #064e3b;
+  --color-teal-800: #065f46;
+  --color-teal-700: #047857;
+  --color-teal-600: #059669;
+  --color-teal-500: #10b981;
+  --color-teal-100: #d1fae5;
+  --color-teal-50: #ecfdf5;
+
+  --color-brand-navy: #0f2a3f;
+  --color-brand-teal: #0d7377;
+  --color-brand-teal-dark: #0a5c5f;
+  --color-brand-teal-light: #14a3a8;
+  --color-brand-amber: #c8760f;
+  --color-brand-amber-light: #f5a623;
+  --color-brand-cream: #faf8f3;
+  --color-brand-warm: #f7f3ec;
+  --color-brand-charcoal: #1e2d3d;
+  --color-brand-slate: #4a5568;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-brand-cream);
+  color: var(--color-brand-charcoal);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-display);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #0d7377; border-radius: 3px; }
+
+/* Smooth transitions */
+* { transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease, transform 0.2s ease; }

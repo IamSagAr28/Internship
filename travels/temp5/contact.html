@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - World Nest Holidays</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .page-header {
+            background-image: url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=2070&auto=format&fit=crop');
+        }
+
+        .contact-info-box {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+            text-align: center;
+            height: 100%;
+            transition: var(--transition);
+        }
+
+        .contact-info-box:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .contact-icon {
+            width: 70px;
+            height: 70px;
+            background: var(--bg-light);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            color: var(--primary-color);
+            font-size: 1.8rem;
+            transition: var(--transition);
+        }
+
+        .contact-info-box:hover .contact-icon {
+            background: var(--primary-color);
+            color: white;
+            transform: rotate(15deg);
+        }
+
+        .map-container {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            height: 100%;
+            min-height: 450px;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .contact-form {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 15px 20px;
+            border: 1px solid #ddd;
+            border-radius: 50px;
+            margin-bottom: 20px;
+            font-family: inherit;
+            background: #f9f9f9;
+            transition: var(--transition);
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            background: white;
+            box-shadow: 0 0 15px rgba(0, 119, 182, 0.1);
+        }
+
+        textarea.form-control {
+            border-radius: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">World Nest <span class="highlight">Holidays</span></a>
+            <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="tours.html">Tour Packages</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html" class="active">Contact Us</a></li>
+                <li><a href="booking.html" class="btn-primary nav-btn">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="header-content reveal">
+            <h1>Contact Us</h1>
+            <p>We'd love to hear from you</p>
+        </div>
+        
+    </header>
+
+    <section class="section overlap-section" style="background-color: #ffffff;">
+        <div class="container">
+            <div class="grid-3 mb-5 reveal">
+                <div class="contact-info-box">
+                    <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <h3>Office Address</h3>
+                    <p>123 Travel Lane, City Center,<br>New Delhi, India 110001</p>
+                </div>
+                <div class="contact-info-box" style="transition-delay: 0.1s;">
+                    <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                    <h3>Phone Number</h3>
+                    <p>+91 98765 43210<br>+91 11 2345 6789</p>
+                </div>
+                <div class="contact-info-box" style="transition-delay: 0.2s;">
+                    <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                    <h3>Email Address</h3>
+                    <p>info@worldnestholidays.com<br>support@worldnestholidays.com</p>
+                </div>
+            </div>
+
+            <div class="grid-2 mt-4" style="margin-top: 50px;">
+                <div class="contact-form reveal-left">
+                    <div class="section-header">
+                        <h2>Send us a Message</h2>
+                        <div style="height: 3px; width: 60px; background: var(--primary-color); margin: 10px 0 30px;">
+                        </div>
+                    </div>
+                    <form onsubmit="event.preventDefault(); alert('Message sent successfully!');">
+                        <input type="text" class="form-control" placeholder="Your Name" required>
+                        <input type="email" class="form-control" placeholder="Your Email" required>
+                        <input type="text" class="form-control" placeholder="Subject" required>
+                        <textarea class="form-control" rows="5" placeholder="Your Message" required
+                            style="resize: none;"></textarea>
+                        <button type="submit" class="btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+                <div class="map-container reveal-right">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3502.0499632120037!2d77.2069!3d28.6279!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd36a9c4033b%3A0xc3e137149a425319!2sConnaught%20Place%2C%20New%20Delhi%2C%20Delhi%20110001%2C%20India!5e0!3m2!1sen!2sus!4v1600000000000!5m2!1sen!2sus"
+                        allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer>
+        <div class="footer-big-text">TRAVEL</div>
+        
+        <div class="footer-card-wrapper reveal">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>World Nest Holidays</h3>
+                    <p>Making your travel dreams a reality with curated tours and exceptional service.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="tours.html">Tour Packages</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="booking.html">Booking</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-web">
+                        <li><i class="fas fa-map-marker-alt" style="margin-right: 10px;"></i> 123 Travel Lane, City Center, India</li>
+                        <li><i class="fas fa-phone" style="margin-right: 10px;"></i> +91 98765 43210</li>
+                        <li><i class="fas fa-envelope" style="margin-right: 10px;"></i> info@worldnestholidays.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 World Nest Holidays. All Rights Reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <div class="floating-buttons">
+        <a href="https://wa.me/1234567890" class="float-btn whatsapp" target="_blank"><i
+                class="fab fa-whatsapp"></i></a>
+        <a href="tel:+919876543210" class="float-btn call"><i class="fas fa-phone-alt"></i></a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

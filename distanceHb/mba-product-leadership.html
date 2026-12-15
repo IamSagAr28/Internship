@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>MBA in Product Leadership - DSH</title>
+    <meta name="description"
+        content="Advance your career with an MBA in Product Leadership. Master product strategy, management and innovation.">
+    <meta name="keywords"
+        content="mba in product leadership, product management mba, product strategy, online product management degree">
+
+    <!-- Favicons -->
+    <link href="assets/img/favicon.png" rel="icon">
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900&display=swap"
+        rel="stylesheet">
+
+    <!-- Vendor CSS Files -->
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+    <!-- Main CSS File -->
+    <link href="assets/css/mainn.css" rel="stylesheet">
+
+    <style>
+        /* Prevent horizontal overflow */
+        html,
+        body {
+            overflow-x: hidden !important;
+            max-width: 100vw !important;
+        }
+
+        /* Override default section padding */
+        .section {
+            padding: 0 !important;
+            margin: 0 !important;
+        }
+
+        /* Transparent Header - Ultra Aggressive Border Removal */
+        #header {
+            background: transparent !important;
+            position: absolute;
+            width: 100%;
+            z-index: 1000;
+            border: none !important;
+            border-top: none !important;
+            border-bottom: none !important;
+            box-shadow: none !important;
+            outline: none !important;
+        }
+
+        #header *,
+        #header::after,
+        #header::before {
+            border: none !important;
+            border-top: none !important;
+            border-bottom: none !important;
+            box-shadow: none !important;
+        }
+
+        .header {
+            border: none !important;
+            border-top: none !important;
+            border-bottom: none !important;
+            box-shadow: none !important;
+        }
+
+        .header *,
+        .header::after,
+        .header::before {
+            border: none !important;
+            border-top: none !important;
+            border-bottom: none !important;
+            box-shadow: none !important;
+        }
+
+        .sticky-top {
+            border: none !important;
+            border-top: none !important;
+            border-bottom: none !important;
+            box-shadow: none !important;
+        }
+
+        .sticky-top::after,
+        .sticky-top::before {
+            display: none !important;
+        }
+
+        header.sticky-top {
+            border: none !important;
+            border-bottom: none !important;
+            box-shadow: none !important;
+        }
+
+        .container-fluid,
+        .container-xl {
+            border: none !important;
+            border-top: none !important;
+            border-bottom: none !important;
+            box-shadow: none !important;
+        }
+
+        /* Custom Styles for Unique Layout */
+        .ba-hero {
+            background: linear-gradient(135deg, rgba(6, 18, 38, 0.85), rgba(79, 70, 229, 0.85)), url('assets/img/page-online.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 70vh;
+            padding-top: 120px;
+            padding-bottom: 60px;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 0 !important;
+        }
+
+        .ba-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 30% 50%, rgba(79, 70, 229, 0.2), transparent 50%),
+                radial-gradient(circle at 70% 80%, rgba(139, 92, 246, 0.2), transparent 50%);
+        }
+
+        .floating-badge {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 50px;
+            padding: 12px 30px;
+            display: inline-block;
+            margin-bottom: 30px;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        /* Remove empty space before footer */
+        #footer {
+            margin-top: 0 !important;
+            padding-top: 60px !important;
+        }
+
+        .main {
+            padding: 0 !important;
+            margin: 0 !important;
+        }
+
+        /* Full-width sections with consistent styling */
+        .bestonline {
+            padding: 60px 20px !important;
+            margin: 0 auto 60px !important;
+            width: 100%;
+            text-align: center;
+        }
+
+        .keyfeatures {
+            padding: 60px 20px !important;
+            margin: 0 auto 60px !important;
+            width: 100%;
+            text-align: center;
+        }
+
+        .keyfeatures h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .opt {
+            padding: 60px 20px !important;
+            margin: 0 auto 60px !important;
+            width: 100%;
+            text-align: center;
+        }
+
+        .opt .section-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .hero1 {
+            padding: 60px 20px !important;
+            margin: 0 auto 60px !important;
+            width: 100%;
+            text-align: center;
+        }
+
+        .advantages {
+            padding: 60px 20px !important;
+            margin: 0 auto 60px !important;
+            width: 100%;
+            text-align: center;
+        }
+
+        /* Constrain container widths */
+        .container {
+            max-width: 100% !important;
+            overflow-x: hidden !important;
+        }
+    </style>
+</head>
+
+<body class="mca-page">
+    <header id="header" class="header d-flex align-items-center sticky-top">
+        <div class="container-fluid container-xl position-relative d-flex align-items-center">
+            <a href="index.html" class="logo d-flex align-items-center me-auto">
+                <img src="assets/img/logo.png" alt="">
+            </a>
+
+            <nav id="navmenu" class="navmenu">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li class="dropdown">
+                        <a href="courses.html" class="active">Courses <i class="bi bi-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li class="dropdown-submenu">
+                                <a href="courses.html#undergraduate">Undergraduate <i
+                                        class="bi bi-chevron-right"></i></a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="ba.html">BA</a></li>
+                                    <li><a href="bba.html">BBA</a></li>
+                                    <li><a href="bca.html">BCA</a></li>
+                                    <li><a href="bcom.html">B.Com</a></li>
+                                    <li><a href="b-ed.html">B.Ed</a></li>
+                                    <li><a href="bsc.html">BSc</a></li>
+                                </ul>
+                            </li>
+                            <li class="dropdown-submenu">
+                                <a href="courses.html#postgraduate">Postgraduate <i class="bi bi-chevron-right"></i></a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="ma.html">MA</a></li>
+                                    <li class="dropdown-submenu">
+                                        <a href="mba.html">MBA <i class="bi bi-chevron-right"></i></a>
+                                        <ul class="dropdown-menu">
+                                            <li><a href="mba.html">MBA General</a></li>
+                                            <li><a href="mba-in-digital-marketing.html">Digital Marketing</a></li>
+                                            <li><a href="fd.html">Fashion Designing</a></li>
+                                            <li><a href="mba-finance.html">Finance Management</a></li>
+                                            <li><a href="hcm.html">Healthcare Management</a></li>
+                                            <li><a href="mba-hr.html">Human Resource</a></li>
+                                            <li><a href="mba-it.html">Information Technology</a></li>
+                                            <li><a href="mba-marketing.html">Marketing</a></li>
+                                            <li><a href="mba-operations.html">Operations & Production</a></li>
+                                            <li><a href="mba-product-leadership.html" class="active">Product
+                                                    Leadership</a></li>
+                                            <li><a href="mba-supply-chain.html">Supply Chain</a></li>
+                                        </ul>
+                                    </li>
+                                    <li><a href="mca.html">MCA</a></li>
+                                    <li><a href="mcom.html">M.Com</a></li>
+                                    <li><a href="mlib.html">MLib</a></li>
+                                    <li><a href="msc.html">MSc</a></li>
+                                    <li><a href="msc-cs.html">MSc CS</a></li>
+                                    <li><a href="msc-it.html">MSc IT</a></li>
+                                    <li><a href="msw.html">MSW</a></li>
+                                </ul>
+                            </li>
+                            <li class="dropdown-submenu">
+                                <a href="courses.html#school">10th & 12th <i class="bi bi-chevron-right"></i></a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="10.html">10th</a></li>
+                                    <li><a href="12.html">12th</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li><a href="universities.html">Universities</a></li>
+                    <li><a href="blog.html">Blogs</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <i class="mobile-nav-toggle bi bi-list"></i>
+            </nav>
+
+            <a class="btn-getstarted" href="courses.html">Get Started</a>
+        </div>
+    </header>
+
+    <main class="main">
+        <!-- Unique Hero Section -->
+        <section class="ba-hero">
+            <div class="container" style="position: relative; z-index: 2;">
+                <div class="row align-items-center">
+                    <div class="col-lg-8 mx-auto text-center">
+                        <div class="floating-badge">
+                            <span
+                                style="color: white; font-weight: 600; display: flex; align-items: center; gap: 10px;">
+                                <i class="bi bi-star-fill" style="color: #fbbf24;"></i>
+                                UGC Approved Programs
+                                <i class="bi bi-star-fill" style="color: #fbbf24;"></i>
+                            </span>
+                        </div>
+
+                        <h1
+                            style="font-size: 72px; font-weight: 900; color: white; margin-bottom: 30px; line-height: 1.1; text-shadow: 0 10px 30px rgba(0,0,0,0.3);">
+                            MBA in Product Leadership
+                            <span
+                                style="display: block; background: linear-gradient(135deg, #4f46e5 0%, #8b5cf6 50%, #d946ef 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; filter: drop-shadow(0 0 30px rgba(79, 70, 229, 0.5));">
+                                Drive Innovation, Lead Products
+                            </span>
+                        </h1>
+
+                        <p
+                            style="font-size: 24px; color: rgba(255, 255, 255, 0.95); margin-bottom: 50px; font-weight: 500; line-height: 1.6;">
+                            Master the art of product management, strategic leadership, and customer-centric innovation.
+                            Build the future of technology by leading transformative products to market success.
+                        </p>
+
+                        <div class="d-flex gap-4 justify-content-center flex-wrap">
+                            <a href="contact.html" class="btn"
+                                style="background: linear-gradient(135deg, #4f46e5, #8b5cf6); color: white; padding: 18px 50px; font-size: 18px; font-weight: 700; border-radius: 50px; border: none; box-shadow: 0 15px 40px rgba(79, 70, 229, 0.4); transition: all 0.3s ease;">
+                                <i class="bi bi-rocket-takeoff-fill me-2"></i>
+                                Start Your Journey
+                            </a>
+                            <a href="#benefits" class="btn"
+                                style="background: rgba(255, 255, 255, 0.15); backdrop-filter: blur(10px); color: white; padding: 18px 50px; font-size: 18px; font-weight: 700; border-radius: 50px; border: 2px solid rgba(255, 255, 255, 0.3); transition: all 0.3s ease;">
+                                <i class="bi bi-play-circle-fill me-2"></i>
+                                Explore Programs
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Floating Stats - Full Width Grid -->
+                <div style="display: flex; flex-wrap: wrap; gap: 15px; margin-top: 50px; justify-content: center;">
+                    <div style="flex: 0 0 calc(25% - 12px); min-width: 200px;">
+                        <div
+                            style="background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 20px; padding: 30px; text-align: center;">
+                            <h3 style="font-size: 48px; font-weight: 900; color: #fbbf24; margin: 0; line-height: 1;">
+                                1232+</h3>
+                            <p style="color: white; margin: 10px 0 0 0; font-weight: 600; font-size: 16px;">Product
+                                Managers</p>
+                        </div>
+                    </div>
+                    <div style="flex: 0 0 calc(25% - 12px); min-width: 200px;">
+                        <div
+                            style="background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 20px; padding: 30px; text-align: center;">
+                            <h3 style="font-size: 48px; font-weight: 900; color: #fbbf24; margin: 0; line-height: 1;">
+                                50+</h3>
+                            <p style="color: white; margin: 10px 0 0 0; font-weight: 600; font-size: 16px;">Partner
+                                Universities</p>
+                        </div>
+                    </div>
+                    <div style="flex: 0 0 calc(25% - 12px); min-width: 200px;">
+                        <div
+                            style="background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 20px; padding: 30px; text-align: center;">
+                            <h3 style="font-size: 48px; font-weight: 900; color: #fbbf24; margin: 0; line-height: 1;">
+                                100%</h3>
+                            <p style="color: white; margin: 10px 0 0 0; font-weight: 600; font-size: 16px;">Flexible
+                                Learning</p>
+                        </div>
+                    </div>
+                    <div style="flex: 0 0 calc(25% - 12px); min-width: 200px;">
+                        <div
+                            style="background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 20px; padding: 30px; text-align: center;">
+                            <h3 style="font-size: 48px; font-weight: 900; color: #fbbf24; margin: 0; line-height: 1;">
+                                24/7</h3>
+                            <p style="color: white; margin: 10px 0 0 0; font-weight: 600; font-size: 16px;">Mentorship
+                                Support</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section><!-- /Hero Section -->
+
+        <section class="bestonline">
+            <div class="section-header" style="color:white;">
+                Master the Future of Product Innovation
+            </div>
+            <p>
+                An MBA in Product Leadership is a specialized program designed for professionals aspiring to lead in the
+                dynamic world of product management. This comprehensive course blends strategic business acumen with
+                deep technical understanding, covering essential areas like product lifecycle management,
+                customer-centric design, market analysis, agile methodologies, and cross-functional leadership. As the
+                global market shifts towards product-led growth, companies across tech, SaaS, and traditional sectors
+                are seeking visionary leaders who can bridge the gap between engineering, marketing, and business
+                strategy. Whether you're an engineer looking to step into leadership or a business professional wanting
+                to master the tech product space, this program provides the tools, frameworks, and network to become a
+                transformative product leader.
+            </p>
+            <a href="#">Learn More</a>
+        </section>
+
+        <!-- Key Features Grid -->
+        <div class="keyfeatures">
+            <h2>Key Features of MBA in Product Leadership</h2>
+            <div style="display: flex; flex-wrap: wrap; gap: 15px; justify-content: center; margin-top: 30px;">
+                <div
+                    style="flex: 0 0 calc(25% - 12px); min-width: 200px; background: linear-gradient(135deg, #4f46e5 0%, #3730a3 100%); color: white; padding: 20px; border-radius: 15px; text-align: center; font-weight: 600; box-shadow: 0 10px 30px rgba(79, 70, 229, 0.3);">
+                    Strategic Product Vision
+                </div>
+                <div
+                    style="flex: 0 0 calc(25% - 12px); min-width: 200px; background: linear-gradient(135deg, #8b5cf6 0%, #6d28d9 100%); color: white; padding: 20px; border-radius: 15px; text-align: center; font-weight: 600; box-shadow: 0 10px 30px rgba(139, 92, 246, 0.3);">
+                    Design Thinking & UX
+                </div>
+                <div
+                    style="flex: 0 0 calc(25% - 12px); min-width: 200px; background: linear-gradient(135deg, #d946ef 0%, #a21caf 100%); color: white; padding: 20px; border-radius: 15px; text-align: center; font-weight: 600; box-shadow: 0 10px 30px rgba(217, 70, 239, 0.3);">
+                    Agile Product Management
+                </div>
+                <div
+                    style="flex: 0 0 calc(25% - 12px); min-width: 200px; background: linear-gradient(135deg, #0ea5e9 0%, #0369a1 100%); color: white; padding: 20px; border-radius: 15px; text-align: center; font-weight: 600; box-shadow: 0 10px 30px rgba(14, 165, 233, 0.3);">
+                    Data-Driven Decision Making
+                </div>
+                <div
+                    style="flex: 0 0 calc(25% - 12px); min-width: 200px; background: linear-gradient(135deg, #10b981 0%, #047857 100%); color: white; padding: 20px; border-radius: 15px; text-align: center; font-weight: 600; box-shadow: 0 10px 30px rgba(16, 185, 129, 0.3);">
+                    Market Entry Strategies
+                </div>
+                <div
+                    style="flex: 0 0 calc(25% - 12px); min-width: 200px; background: linear-gradient(135deg, #f59e0b 0%, #b45309 100%); color: white; padding: 20px; border-radius: 15px; text-align: center; font-weight: 600; box-shadow: 0 10px 30px rgba(245, 158, 11, 0.3);">
+                    Executive Leadership
+                </div>
+            </div>
+        </div>
+
+        <!-- Why Choose Grid -->
+        <section class="opt">
+            <div class="section-header">
+                Why Choose a Career in Product Leadership?
+            </div>
+            <div
+                style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; padding: 40px 20px; margin: 0 auto;">
+                <div
+                    style="flex: 0 0 calc(33.333% - 14px); min-width: 280px; background: white; padding: 30px; border-radius: 15px; box-shadow: 0 10px 40px rgba(0,0,0,0.1);">
+                    <h3 style="color: #4f46e5; margin-bottom: 15px;">High Growth Sector</h3>
+                    <p>Product management roles are growing faster than most executive positions, with top-tier tech
+                        firms constantly scouting for leadership talent.</p>
+                </div>
+                <div
+                    style="flex: 0 0 calc(33.333% - 14px); min-width: 280px; background: white; padding: 30px; border-radius: 15px; box-shadow: 0 10px 40px rgba(0,0,0,0.1);">
+                    <h3 style="color: #4f46e5; margin-bottom: 15px;">Strategic Impact</h3>
+                    <p>Shape the vision of what companies build and why, directly influencing company results and
+                        customer satisfaction.</p>
+                </div>
+                <div
+                    style="flex: 0 0 calc(33.333% - 14px); min-width: 280px; background: white; padding: 30px; border-radius: 15px; box-shadow: 0 10px 40px rgba(0,0,0,0.1);">
+                    <h3 style="color: #4f46e5; margin-bottom: 15px;">Cross-Functional Skillset</h3>
+                    <p>Gain a unique blend of technical, design, and business skills that make you invaluable to modern
+                        tech-driven organizations.</p>
+                </div>
+                <div
+                    style="flex: 0 0 calc(33.333% - 14px); min-width: 280px; background: white; padding: 30px; border-radius: 15px; box-shadow: 0 10px 40px rgba(0,0,0,0.1);">
+                    <h3 style="color: #4f46e5; margin-bottom: 15px;">Leadership Potential</h3>
+                    <p>Accelerate your path to C-level roles like CPO (Chief Product Officer) or even CEO, as
+                        product-first thinking becomes the industry standard.</p>
+                </div>
+                <div
+                    style="flex: 0 0 calc(33.333% - 14px); min-width: 280px; background: white; padding: 30px; border-radius: 15px; box-shadow: 0 10px 40px rgba(0,0,0,0.1);">
+                    <h3 style="color: #4f46e5; margin-bottom: 15px;">Global Exposure</h3>
+                    <p>Work on products that reach millions globally, gaining insights into diverse markets and consumer
+                        behaviors.</p>
+                </div>
+                <div
+                    style="flex: 0 0 calc(33.333% - 14px); min-width: 280px; background: white; padding: 30px; border-radius: 15px; box-shadow: 0 10px 40px rgba(0,0,0,0.1);">
+                    <h3 style="color: #4f46e5; margin-bottom: 15px;">Innovative Culture</h3>
+                    <p>Immerse yourself in a culture of constant learning and innovation, where you are empowered to
+                        challenge the status quo.</p>
+                </div>
+            </div>
+        </section>
+
+        <!--Hero1 Section -->
+        <section id="hero1" class="hero1 section dark-background">
+            <div class="container">
+                <h2 data-aos="zoom-in" data-aos-delay="1000">Lead the Products of Tomorrow</h2>
+                <p data-aos="zoom-in" data-aos-delay="600">The MBA in Product Leadership is meticulously crafted for
+                    professionals who want to transcend traditional management and become catalysts for product
+                    innovation. This program goes beyond the basics of project coordination, focusing on the strategic
+                    'why' behind product success. You'll learn to analyze market signals, empathize with customer pain
+                    points, and lead cross-functional teams with authority and empathy. By combining standard business
+                    concepts with cutting-edge product strategy frameworks, we prepare you to navigate the complexities
+                    of modern product management and drive sustainable value for both your customers and your
+                    organization.</p>
+            </div>
+        </section><!-- /Hero1 Section -->
+
+        <!-- Advantages -->
+        <section class="advantages" id="distance-mba">
+            <div class="section-header">
+                Advantages of Studying Product Leadership
+            </div>
+            <div
+                style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; max-width: 1200px; margin: 40px auto;">
+                <div
+                    style="flex: 0 0 calc(33.333% - 14px); min-width: 250px; text-align: center; background: linear-gradient(135deg, #4f46e5 0%, #3730a3 100%); color: white; padding: 30px 20px; border-radius: 15px; box-shadow: 0 10px 30px rgba(79, 70, 229, 0.3);">
+                    <span style="font-size: 48px;">🎯</span>
+                    <h3 style="margin-top: 15px;">Visionary Focus</h3>
+                    <p>Learn to define and execute a product vision that resonates with users and achieves business
+                        goals.</p>
+                </div>
+                <div
+                    style="flex: 0 0 calc(33.333% - 14px); min-width: 250px; text-align: center; background: linear-gradient(135deg, #8b5cf6 0%, #6d28d9 100%); color: white; padding: 30px 20px; border-radius: 15px; box-shadow: 0 10px 30px rgba(139, 92, 246, 0.3);">
+                    <span style="font-size: 48px;">🛠️</span>
+                    <h3 style="margin-top: 15px;">Toolkit Mastery</h3>
+                    <p>Master agile frameworks, product analytics tools, and user research methodologies used by top
+                        tech firms.</p>
+                </div>
+                <div
+                    style="flex: 0 0 calc(33.333% - 14px); min-width: 250px; text-align: center; background: linear-gradient(135deg, #d946ef 0%, #a21caf 100%); color: white; padding: 30px 20px; border-radius: 15px; box-shadow: 0 10px 30px rgba(217, 70, 239, 0.3);">
+                    <span style="font-size: 48px;">🤝</span>
+                    <h3 style="margin-top: 15px;">People Leadership</h3>
+                    <p>Develop the soft skills needed to lead engineers, designers, and marketers toward a common
+                        objective.</p>
+                </div>
+                <div
+                    style="flex: 0 0 calc(33.333% - 14px); min-width: 250px; text-align: center; background: linear-gradient(135deg, #0ea5e9 0%, #0369a1 100%); color: white; padding: 30px 20px; border-radius: 15px; box-shadow: 0 10px 30px rgba(14, 165, 233, 0.3);">
+                    <span style="font-size: 48px;">📈</span>
+                    <h3 style="margin-top: 15px;">Growth Mindset</h3>
+                    <p>Understand product-led growth strategies that scale products from MVP to market dominance.</p>
+                </div>
+                <div
+                    style="flex: 0 0 calc(33.333% - 14px); min-width: 250px; text-align: center; background: linear-gradient(135deg, #10b981 0%, #047857 100%); color: white; padding: 30px 20px; border-radius: 15px; box-shadow: 0 10px 30px rgba(16, 185, 129, 0.3);">
+                    <span style="font-size: 48px;">💎</span>
+                    <h3 style="margin-top: 15px;">Value Creation</h3>
+                    <p>Align product roadmaps with business value, ensuring every feature contributes to bottom-line
+                        success.</p>
+                </div>
+                <div
+                    style="flex: 0 0 calc(33.333% - 14px); min-width: 250px; text-align: center; background: linear-gradient(135deg, #f59e0b 0%, #b45309 100%); color: white; padding: 30px 20px; border-radius: 15px; box-shadow: 0 10px 30px rgba(245, 158, 11, 0.3);">
+                    <span style="font-size: 48px;">🌐</span>
+                    <h3 style="margin-top: 15px;">Global Network</h3>
+                    <p>Connect with a global community of product leaders and innovators through our extensive alum
+                        network.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer" class="footer position-relative light-background">
+        <div class="container footer-top">
+            <div class="row gy-4">
+                <div class="col-lg-4 col-md-6 footer-about">
+                    <a href="index.html" class="logo d-flex align-items-center">
+                        <span class="sitename">Mentor</span>
+                    </a>
+                    <div class="footer-contact pt-3">
+                        <p>A108 Adam Street</p>
+                        <p>New York, NY 535022</p>
+                        <p class="mt-3"><strong>Phone:</strong> <span>+1 5589 55488 55</span></p>
+                        <p><strong>Email:</strong> <span>contact@distanceeducationhub.in</span></p>
+                    </div>
+                    <div class="social-links d-flex mt-4">
+                        <a href=""><i class="bi bi-twitter-x"></i></a>
+                        <a href=""><i class="bi bi-facebook"></i></a>
+                        <a href=""><i class="bi bi-instagram"></i></a>
+                        <a href=""><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-3 footer-links">
+                    <h4>Useful Links</h4>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Terms of service</a></li>
+                        <li><a href="#">Privacy policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-md-3 footer-links">
+                    <h4>Our Services</h4>
+                    <ul>
+                        <li><a href="#">Web Design</a></li>
+                        <li><a href="#">Web Development</a></li>
+                        <li><a href="#">Product Management</a></li>
+                        <li><a href="#">Marketing</a></li>
+                        <li><a href="#">Graphic Design</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-4 col-md-12 footer-newsletter">
+                    <h4>Our Newsletter</h4>
+                    <p>Subscribe to our newsletter and receive the latest news about our products and services!</p>
+                    <form action="forms/newsletter.php" method="post" class="php-email-form">
+                        <div class="newsletter-form"><input type="email" name="email"><input type="submit"
+                                value="Subscribe"></div>
+                        <div class="loading">Loading</div>
+                        <div class="error-message"></div>
+                        <div class="sent-message">Your subscription request has been sent. Thank you!</div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="container copyright text-center mt-4">
+            <p>© <span>Copyright</span> <strong class="px-1 sitename">Mentor</strong> <span>All Rights
+                    Reserved</span></p>
+            <div class="credits">
+                Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll Top -->
+    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+            class="bi bi-arrow-up-short"></i></a>
+
+    <!-- Preloader -->
+    <div id="preloader"></div>
+
+    <!-- Vendor JS Files -->
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/php-email-form/validate.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+    <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+    <!-- Main JS File -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
+
+

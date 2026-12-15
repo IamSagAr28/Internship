@@ -1,0 +1,89 @@
+/* Common Page Header Styles - No Gradients */
+.page-header {
+    background-size: cover;
+    background-position: center;
+    padding: 200px 0 100px;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+
+.page-header-content {
+    position: relative;
+    z-index: 1;
+    background: rgba(0, 0, 0, 0.3);
+    padding: 3rem;
+    border-radius: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+    backdrop-filter: blur(5px);
+}
+
+.page-header-content h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    color: white;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.page-header-content p {
+    font-size: 1.3rem;
+    margin-bottom: 2rem;
+    opacity: 0.95;
+}
+
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    font-size: 1rem;
+}
+
+.breadcrumb a {
+    color: white;
+    transition: 0.3s;
+}
+
+.breadcrumb a:hover {
+    opacity: 0.8;
+}
+
+/* Page-specific backgrounds */
+.about-header {
+    background-image: url('https://images.unsplash.com/photo-1503220317375-aaad61436b1b?w=1920');
+}
+
+.packages-header {
+    background-image: url('https://images.unsplash.com/photo-1488085061387-422e29b40080?w=1920');
+}
+
+.gallery-header {
+    background-image: url('https://images.unsplash.com/photo-1503220317375-aaad61436b1b?w=1920');
+}
+
+.booking-header {
+    background-image: url('https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=1920');
+}
+
+.contact-header {
+    background-image: url('https://images.unsplash.com/photo-1423666639041-f56000c27a9a?w=1920');
+}
+
+@media (max-width: 768px) {
+    .page-header {
+        padding: 150px 0 80px;
+    }
+
+    .page-header-content {
+        padding: 2rem 1.5rem;
+    }
+
+    .page-header-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .page-header-content p {
+        font-size: 1.1rem;
+    }
+}

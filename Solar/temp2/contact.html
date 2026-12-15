@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | SolarPro</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☀️</text></svg>">
+</head>
+
+<body>
+    <nav class="navbar scrolled">
+        <div class="container navbar-container">
+            <a href="index.html" class="navbar-logo">
+                <div class="navbar-logo-icon">☀️</div>
+                <span>SolarPro</span>
+            </a>
+
+            <div class="navbar-menu">
+                <a href="index.html" class="navbar-link">Home</a>
+                <a href="shop.html" class="navbar-link">Shop</a>
+                <a href="calculator.html" class="navbar-link">Calculator</a>
+                <a href="about.html" class="navbar-link">About</a>
+                <a href="contact.html" class="navbar-link">Contact</a>
+            </div>
+
+            <div class="navbar-actions">
+                <a href="cart.html" class="btn-icon navbar-cart">
+                    🛒
+                    <span class="navbar-cart-badge">0</span>
+                </a>
+                <button class="navbar-toggle">
+                    <span class="navbar-toggle-line"></span>
+                    <span class="navbar-toggle-line"></span>
+                    <span class="navbar-toggle-line"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>Get in touch with our solar experts for any queries or assistance</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="contact-layout">
+                <div class="contact-info">
+                    <h2 class="mb-lg">Get In Touch</h2>
+                    <p class="mb-xl">Have questions about solar energy? Our expert team is here to help you make the
+                        switch to clean, renewable power.</p>
+
+                    <div class="info-cards">
+                        <div class="contact-card">
+                            <div class="contact-card-icon">📞</div>
+                            <div class="contact-card-content">
+                                <h3>Call Us</h3>
+                                <a href="tel:+919876543210" class="contact-link">+91 98765 43210</a>
+                                <a href="tel:+912212345678" class="contact-link">+91 22 1234 5678</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-card-icon">✉️</div>
+                            <div class="contact-card-content">
+                                <h3>Email Us</h3>
+                                <a href="mailto:info@solarpro.com" class="contact-link">info@solarpro.com</a>
+                                <a href="mailto:sales@solarpro.com" class="contact-link">sales@solarpro.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-card-icon">📍</div>
+                            <div class="contact-card-content">
+                                <h3>Visit Us</h3>
+                                <p>123 Solar Street, Andheri East<br>Mumbai, Maharashtra 400001<br>India</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-card-icon">🕐</div>
+                            <div class="contact-card-content">
+                                <h3>Business Hours</h3>
+                                <p>Monday - Saturday<br>9:00 AM - 7:00 PM<br>Sunday: Closed</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="quick-links">
+                        <h3 class="mb-md">Quick Actions</h3>
+                        <a href="calculator.html" class="btn btn-outline">🧮 Calculate Savings</a>
+                        <a href="shop.html" class="btn btn-outline">🛍️ Browse Products</a>
+                    </div>
+                </div>
+
+                <div class="contact-form-section">
+                    <div class="form-card">
+                        <h2 class="mb-md">Send Us a Message</h2>
+                        <p class="mb-lg">Fill out the form below and we'll get back to you within 24 hours</p>
+
+                        <form id="contact-form" onsubmit="handleContactSubmit(event)">
+                            <div class="form-group">
+                                <label class="form-label">Full Name *</label>
+                                <input type="text" class="form-input" required placeholder="John Doe">
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label class="form-label">Email *</label>
+                                    <input type="email" class="form-input" required placeholder="john@example.com">
+                                </div>
+
+                                <div class="form-group">
+                                    <label class="form-label">Phone Number *</label>
+                                    <input type="tel" class="form-input" required placeholder="+91 98765 43210">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label">Subject *</label>
+                                <select class="form-select" required>
+                                    <option value="">Select a subject</option>
+                                    <option value="general">General Inquiry</option>
+                                    <option value="quote">Request Quote</option>
+                                    <option value="support">Technical Support</option>
+                                    <option value="installation">Installation Query</option>
+                                    <option value="partnership">Business Partnership</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label">Message *</label>
+                                <textarea class="form-textarea" required
+                                    placeholder="Tell us more about your requirements..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">
+                                Send Message →
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section map-section">
+        <div class="container">
+            <h2 class="section-title text-center mb-xl">Find Us On Map</h2>
+            <div class="map-placeholder">
+                <div class="map-content">
+                    <div class="map-icon">📍</div>
+                    <h3>SolarPro Headquarters</h3>
+                    <p>123 Solar Street, Andheri East, Mumbai 400001</p>
+                    <a href="https://maps.google.com" target="_blank" class="btn btn-primary">
+                        Open in Google Maps
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section faq-section">
+        <div class="container">
+            <h2 class="section-title text-center mb-xl">Frequently Asked Questions</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>How long does installation take?</h3>
+                    <p>Typically, a residential solar system installation takes 1-3 days depending on the system size
+                        and roof complexity.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What warranty do you provide?</h3>
+                    <p>We offer a comprehensive 25-year warranty on solar panels, 10 years on inverters, and lifetime
+                        support for our installations.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Do you help with government subsidies?</h3>
+                    <p>Yes! We handle all the paperwork and ensure you receive maximum government subsidies (up to 30%
+                        for residential systems).</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What maintenance is required?</h3>
+                    <p>Solar panels require minimal maintenance. We recommend annual cleaning and inspection, which we
+                        provide free for the first year.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="navbar-logo mb-md">
+                        <div class="navbar-logo-icon">☀️</div>
+                        <span>SolarPro</span>
+                    </div>
+                    <p class="mb-md">Leading provider of premium solar energy solutions in India.</p>
+                    <div class="footer-social">
+                        <a href="#" class="footer-social-link">📘</a>
+                        <a href="#" class="footer-social-link">🐦</a>
+                        <a href="#" class="footer-social-link">📷</a>
+                        <a href="#" class="footer-social-link">💼</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-section-title">Products</h3>
+                    <div class="footer-links">
+                        <a href="shop.html" class="footer-link">Solar Panels</a>
+                        <a href="shop.html" class="footer-link">Inverters</a>
+                        <a href="shop.html" class="footer-link">Batteries</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-section-title">Company</h3>
+                    <div class="footer-links">
+                        <a href="about.html" class="footer-link">About</a>
+                        <a href="contact.html" class="footer-link">Contact</a>
+                        <a href="calculator.html" class="footer-link">Calculator</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-section-title">Contact</h3>
+                    <div class="footer-links">
+                        <a href="tel:+919876543210" class="footer-link">📞 +91 98765 43210</a>
+                        <a href="mailto:info@solarpro.com" class="footer-link">✉️ info@solarpro.com</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 SolarPro. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        function handleContactSubmit(e) {
+            e.preventDefault();
+
+            const formData = new FormData(e.target);
+
+            // Simulate form submission
+            const submitButton = e.target.querySelector('button[type="submit"]');
+            submitButton.textContent = 'Sending...';
+            submitButton.disabled = true;
+
+            setTimeout(() => {
+                alert('Thank you for contacting us! We\'ll get back to you within 24 hours.');
+                e.target.reset();
+                submitButton.textContent = 'Send Message →';
+                submitButton.disabled = false;
+            }, 1500);
+        }
+    </script>
+
+    <style>
+        .page-hero {
+            padding: calc(var(--spacing-3xl) + 80px) 0 var(--spacing-2xl);
+            text-align: center;
+            background: var(--gradient-hero);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .page-hero::before {
+            content: '';
+            position: absolute;
+            top: -20%;
+            left: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(251, 146, 60, 0.15) 0%, transparent 70%);
+            border-radius: 50%;
+            filter: blur(80px);
+        }
+
+        .contact-layout {
+            display: grid;
+            grid-template-columns: 450px 1fr;
+            gap: var(--spacing-3xl);
+            margin-bottom: var(--spacing-3xl);
+        }
+
+        .info-cards {
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-md);
+            margin-bottom: var(--spacing-xl);
+        }
+
+        .contact-card {
+            display: flex;
+            gap: var(--spacing-md);
+            padding: var(--spacing-lg);
+            background: linear-gradient(135deg, rgba(30, 64, 175, 0.05) 0%, rgba(6, 182, 212, 0.05) 100%);
+            border: 1px solid rgba(6, 182, 212, 0.3);
+            border-radius: var(--radius-xl);
+            transition: all var(--transition-base);
+        }
+
+        .contact-card:hover {
+            border-color: var(--color-secondary-amber);
+            background: linear-gradient(135deg, rgba(251, 146, 60, 0.08) 0%, rgba(245, 158, 11, 0.08) 100%);
+            transform: translateX(10px);
+            box-shadow: var(--shadow-lg), var(--shadow-glow);
+        }
+
+        .contact-card-icon {
+            font-size: 2.5rem;
+            flex-shrink: 0;
+            filter: drop-shadow(0 0 8px rgba(14, 165, 233, 0.4));
+        }
+
+        .contact-card-content h3 {
+            font-size: var(--font-size-lg);
+            margin-bottom: var(--spacing-xs);
+            background: var(--gradient-cool);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .contact-card-content p {
+            color: var(--color-text-secondary);
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        .contact-link {
+            display: block;
+            color: var(--color-secondary-amber);
+            margin-bottom: var(--spacing-xs);
+            transition: all var(--transition-base);
+        }
+
+        .contact-link:hover {
+            color: var(--color-secondary-orange);
+            transform: translateX(3px);
+        }
+
+        .quick-links {
+            padding: var(--spacing-lg);
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: var(--radius-xl);
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-sm);
+        }
+
+        .form-card {
+            background: linear-gradient(135deg, rgba(30, 64, 175, 0.05) 0%, rgba(6, 182, 212, 0.05) 100%);
+            border: 1px solid rgba(6, 182, 212, 0.3);
+            border-radius: var(--radius-3xl);
+            padding: var(--spacing-2xl);
+            backdrop-filter: blur(10px);
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: var(--spacing-md);
+        }
+
+        .map-section {
+            background: rgba(255, 255, 255, 0.02);
+        }
+
+        .map-placeholder {
+            width: 100%;
+            height: 400px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: var(--radius-2xl);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .map-placeholder::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background:
+                linear-gradient(90deg, transparent 49%, rgba(255, 255, 255, 0.05) 49%, rgba(255, 255, 255, 0.05) 51%, transparent 51%),
+                linear-gradient(0deg, transparent 49%, rgba(255, 255, 255, 0.05) 49%, rgba(255, 255, 255, 0.05) 51%, transparent 51%);
+            background-size: 50px 50px;
+            opacity: 0.3;
+        }
+
+        .map-content {
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .map-icon {
+            font-size: 4rem;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .map-content h3 {
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .map-content p {
+            color: var(--color-text-secondary);
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .faq-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: var(--spacing-xl);
+        }
+
+        .faq-item {
+            padding: var(--spacing-lg);
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(6, 182, 212, 0.2);
+            border-radius: var(--radius-xl);
+            border-left: 4px solid;
+            border-image: var(--gradient-warm) 1;
+            border-image-slice: 1;
+            transition: all var(--transition-base);
+        }
+
+        .faq-item:hover {
+            background: rgba(255, 255, 255, 0.05);
+            transform: translateX(5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .faq-item h3 {
+            font-size: var(--font-size-lg);
+            margin-bottom: var(--spacing-sm);
+            background: var(--gradient-warm);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .faq-item p {
+            color: var(--color-text-secondary);
+            margin: 0;
+        }
+
+        @media (max-width: 1024px) {
+            .contact-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .faq-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</body>
+
+</html>

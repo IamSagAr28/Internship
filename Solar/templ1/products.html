@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solar Products - SolarTech 3D</title>
+    <meta name="description" content="Browse our collection of premium solar panels in interactive 3D">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/main.css">
+
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Three.js Canvas -->
+    <canvas id="three-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">SolarTech 3D</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html" class="active">Products</a></li>
+                <li><a href="calculator.html">Calculator</a></li>
+                <li><a href="cart.html" id="cart-link">Cart (<span id="cart-count">0</span>)</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Products Section -->
+    <section class="hero canvas-overlay">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Our <span class="text-gradient-yellow">Solar Panels</span></h1>
+                <p class="hero-subtitle">
+                    Scroll horizontally or use your mouse wheel to explore our collection
+                </p>
+                <div style="display: flex; gap: 1rem; align-items: center; justify-content: center; margin-top: 2rem;">
+                    <div style="color: var(--color-gray-400);">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M5 12h14M12 5l7 7-7 7" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <span style="color: var(--color-gray-400);">Scroll to navigate</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instructions Overlay -->
+    <div class="canvas-overlay"
+        style="position: fixed; bottom: 2rem; left: 50%; transform: translateX(-50%); z-index: 10;">
+        <div class="card" style="padding: 1rem 2rem; display: flex; gap: 2rem; align-items: center;">
+            <div style="display: flex; align-items: center; gap: 0.5rem;">
+                <div
+                    style="width: 8px; height: 8px; background: var(--color-solar-yellow); border-radius: 50%; animation: pulse 2s infinite;">
+                </div>
+                <span>Hover to see specs</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 0.5rem;">
+                <div
+                    style="width: 8px; height: 8px; background: var(--color-solar-green); border-radius: 50%; animation: pulse 2s infinite;">
+                </div>
+                <span>Click to view details</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/data/products.js"></script>
+    <script src="js/utils/three-setup.js"></script>
+    <script src="js/models/solar-panel.js"></script>
+    <script src="js/cart/cart-manager.js"></script>
+    <script src="js/animations/scroll-animations.js"></script>
+    <script src="js/scenes/products-scene.js"></script>
+
+    <!-- Update cart count -->
+    <script>
+        function updateCartCount() {
+            const countEl = document.getElementById('cart-count');
+            if (countEl) {
+                countEl.textContent = cart.getItemCount();
+            }
+        }
+
+        window.addEventListener('cartUpdated', updateCartCount);
+        updateCartCount();
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 100) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+
+</html>

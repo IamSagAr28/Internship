@@ -1,0 +1,130 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Yatra+One&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", sans-serif;
+  --font-display: "Yatra One", serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-width: 320px;
+    background: #fffaf1;
+    font-family: "DM Sans", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::selection {
+    background: #f6b73c;
+    color: #44130c;
+  }
+}
+
+@layer components {
+  .font-display {
+    font-family: "Yatra One", serif;
+    font-weight: 400;
+  }
+
+  .section-kicker {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: #a62c1f;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+  }
+
+  .section-kicker::before {
+    content: "";
+    width: 2rem;
+    height: 1px;
+    background: #a62c1f;
+  }
+
+  .section-title {
+    font-family: "Yatra One", serif;
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    line-height: 1.08;
+    letter-spacing: -0.025em;
+  }
+
+  .nav-link {
+    position: relative;
+    transition: color 180ms ease;
+  }
+
+  .nav-link:hover {
+    color: #f6c76b;
+  }
+
+  .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 100%;
+    bottom: -0.5rem;
+    height: 1px;
+    background: #f6c76b;
+    transition: right 180ms ease;
+  }
+
+  .nav-link:hover::after {
+    right: 0;
+  }
+
+  .mandala {
+    border: 1px solid currentColor;
+    border-radius: 9999px;
+    background:
+      repeating-conic-gradient(
+        from 0deg,
+        transparent 0deg 8deg,
+        currentColor 9deg 10deg,
+        transparent 11deg 20deg
+      ),
+      radial-gradient(
+        circle,
+        transparent 0 24%,
+        currentColor 24.5% 25%,
+        transparent 25.5% 45%,
+        currentColor 45.5% 46%,
+        transparent 46.5% 67%,
+        currentColor 67.5% 68%,
+        transparent 68.5%
+      );
+    color: #f6b73c;
+  }
+
+  .service-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border: 1px solid transparent;
+    border-radius: inherit;
+    transition: border-color 250ms ease;
+    pointer-events: none;
+  }
+
+  .service-card:hover::after {
+    border-color: rgb(246 183 60 / 0.65);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}

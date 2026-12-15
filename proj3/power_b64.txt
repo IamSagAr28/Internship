@@ -1,0 +1,1 @@
+data:image/png;base64,eyJzdGF0dXMiOiJlcnJvciIsImNvZGUiOjQwNCwibWVzc2FnZSI6IlRoZSByZXF1ZXN0ZWQgVVJMIHJldHVybmVkIGVycm9yOiA0MDMifQ==

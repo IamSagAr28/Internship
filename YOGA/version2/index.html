@@ -1,0 +1,1178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Kaur's Yoga — Sovereign Practice &amp; Sanctuary (Version 2)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    /* Distinct Version 2 Palette: Sunbaked Sand, Cinnamon Spice, Honey Gold & Warm Chocolate (NO GREEN, NO BLUE) */
+    --cinnamon: #A84420;
+    --cinnamon-bright: #C25227;
+    --honey-gold: #D49B4B;
+    --honey-light: #F4C79F;
+    --choc-dark: #241C1A;
+    --choc-soft: #4A3B37;
+    --sand-bg: #FAF5F0;
+    --sand-card: #FFFDFB;
+    --sand-wash: #F3EBE1;
+    --sand-border: #E6D9CC;
+    --line-warm: rgba(168, 68, 32, 0.16);
+    --shadow-soft: 0 12px 36px rgba(168, 68, 32, 0.08);
+    --shadow-arch: 0 20px 50px rgba(36, 28, 26, 0.14);
+    --ease-out: cubic-bezier(0.25, 1, 0.5, 1);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--sand-bg);
+    color: var(--choc-dark);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  img, svg { display: block; width: 100%; height: 100%; object-fit: cover; }
+  a { color: inherit; text-decoration: none; }
+  ul { list-style: none; }
+  button { font-family: inherit; cursor: pointer; border: none; background: none; }
+  input, select, textarea { font-family: inherit; }
+
+  ::selection { background: var(--honey-gold); color: var(--choc-dark); }
+  :focus-visible { outline: 2px solid var(--cinnamon); outline-offset: 3px; }
+
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar { width: 10px; }
+  ::-webkit-scrollbar-track { background: var(--sand-wash); }
+  ::-webkit-scrollbar-thumb { background: var(--cinnamon); border-radius: 99px; }
+
+  .wrap {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 40px;
+  }
+
+  .eyebrow {
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--cinnamon);
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .eyebrow::before {
+    content: "✦";
+    color: var(--honey-gold);
+    font-size: 10px;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+
+  .btn {
+    font-family: 'Space Mono', monospace;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 16px 34px;
+    border-radius: 99px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: all .35s var(--ease-out);
+    white-space: nowrap;
+  }
+  .btn-cinnamon {
+    background: linear-gradient(135deg, var(--cinnamon-bright), var(--cinnamon));
+    color: #ffffff;
+    box-shadow: 0 8px 24px rgba(168, 68, 32, 0.3);
+  }
+  .btn-cinnamon:hover {
+    background: var(--cinnamon-bright);
+    box-shadow: 0 12px 32px rgba(168, 68, 32, 0.5);
+    transform: translateY(-2px);
+  }
+  .btn-outline {
+    border: 1px solid var(--cinnamon);
+    color: var(--cinnamon);
+    background: transparent;
+  }
+  .btn-outline:hover {
+    background: var(--cinnamon);
+    color: #ffffff;
+    transform: translateY(-2px);
+  }
+
+  /* Reveal Animations */
+  .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity .8s var(--ease-out), transform .8s var(--ease-out);
+  }
+  .reveal.in { opacity: 1; transform: translateY(0); }
+  .delay-1 { transition-delay: .1s; }
+  .delay-2 { transition-delay: .2s; }
+
+  /* ================= TOP ANNOUNCEMENT BAR ================= */
+  .top-bar {
+    background: var(--cinnamon);
+    color: var(--sand-bg);
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 9px 0;
+    text-align: center;
+  }
+
+  /* ================= NAV ================= */
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(250, 245, 240, 0.94);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--line-warm);
+    padding: 18px 0;
+    transition: padding .3s;
+  }
+  header.scrolled { padding: 12px 0; box-shadow: 0 4px 20px rgba(168, 68, 32, 0.08); }
+
+  header .wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .brand {
+    font-family: 'Newsreader', serif;
+    font-style: italic;
+    font-size: 26px;
+    color: var(--choc-dark);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .brand span.sub {
+    font-family: 'Space Mono', monospace;
+    font-style: normal;
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    color: var(--cinnamon);
+    text-transform: uppercase;
+    border: 1px solid var(--cinnamon);
+    padding: 2px 6px;
+    border-radius: 99px;
+  }
+
+  nav ul {
+    display: flex;
+    gap: 32px;
+    font-size: 14px;
+    font-weight: 600;
+  }
+  nav ul li a {
+    color: var(--choc-dark);
+    position: relative;
+    padding-bottom: 4px;
+    transition: color .25s;
+  }
+  nav ul li a::after {
+    content: "";
+    position: absolute;
+    left: 0; bottom: 0;
+    width: 0; height: 2px;
+    background: var(--cinnamon);
+    transition: width .3s;
+  }
+  nav ul li a:hover::after { width: 100%; }
+
+  .nav-right { display: flex; align-items: center; gap: 14px; }
+  .sound-btn {
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 8px 16px;
+    border-radius: 99px;
+    border: 1px solid var(--honey-gold);
+    color: var(--cinnamon);
+    transition: all .25s;
+  }
+  .sound-btn:hover { background: var(--cinnamon); color: #fff; border-color: var(--cinnamon); }
+
+  .nav-toggle { display: none; flex-direction: column; gap: 5px; width: 26px; }
+  .nav-toggle span { height: 2px; background: var(--choc-dark); width: 100%; transition: all .3s; }
+
+  /* ================= HERO SECTION (ARCH WINDOW EDITORIAL) ================= */
+  .hero-v2 {
+    padding: 80px 0 100px;
+    background: linear-gradient(180deg, var(--sand-bg) 0%, var(--sand-wash) 100%);
+    position: relative;
+  }
+
+  .hero-v2 .wrap {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 60px;
+    align-items: center;
+  }
+
+  .hero-left-col {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .hero-v2 h1 {
+    font-size: clamp(44px, 5.5vw, 74px);
+    line-height: 1.04;
+    color: var(--choc-dark);
+  }
+  .hero-v2 h1 em {
+    font-style: italic;
+    color: var(--cinnamon);
+    font-weight: 400;
+  }
+
+  .hero-v2 p.lead {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(22px, 2.5vw, 28px);
+    font-style: italic;
+    color: var(--choc-soft);
+    line-height: 1.4;
+    max-width: 46ch;
+  }
+
+  .hero-v2-ctas {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .hero-trust {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 16px;
+    padding-top: 24px;
+    border-top: 1px solid var(--sand-border);
+  }
+  .trust-avatars {
+    display: flex;
+    margin-right: -8px;
+  }
+  .trust-avatar-dot {
+    width: 38px; height: 38px;
+    border-radius: 50%;
+    border: 2px solid var(--sand-bg);
+    background: var(--honey-light);
+    margin-right: -10px;
+    overflow: hidden;
+  }
+  .trust-text {
+    font-size: 13px;
+    color: var(--choc-soft);
+    font-weight: 600;
+  }
+  .trust-text b { color: var(--cinnamon); }
+
+  /* Right Side: ARCH WINDOW HERO IMAGE SHOWCASE */
+  .hero-arch-frame {
+    position: relative;
+    width: 100%;
+    max-width: 440px;
+    margin: 0 auto;
+  }
+
+  .arch-image-wrap {
+    width: 100%;
+    height: 540px;
+    border-radius: 220px 220px 20px 20px; /* Distinct Arch Shape! */
+    overflow: hidden;
+    box-shadow: var(--shadow-arch);
+    border: 6px solid #ffffff;
+    position: relative;
+  }
+
+  .arch-image-wrap img {
+    filter: sepia(0.4) saturate(1.4) contrast(1.08) hue-rotate(-20deg);
+    transition: transform 6s var(--ease-out);
+  }
+  .arch-image-wrap:hover img { transform: scale(1.05); }
+
+  /* Floating Honey Gold Badge */
+  .arch-floating-badge {
+    position: absolute;
+    bottom: -20px;
+    left: -20px;
+    background: var(--sand-card);
+    padding: 16px 24px;
+    border-radius: 16px;
+    box-shadow: var(--shadow-soft);
+    border: 1px solid var(--sand-border);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    z-index: 10;
+  }
+  .badge-icon {
+    width: 42px; height: 42px;
+    border-radius: 50%;
+    background: var(--cinnamon);
+    color: #ffffff;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 18px;
+  }
+  .badge-info b { display: block; font-family: 'Cormorant Garamond', serif; font-size: 20px; color: var(--choc-dark); }
+  .badge-info span { font-family: 'Space Mono', monospace; font-size: 10px; color: var(--cinnamon); text-transform: uppercase; }
+
+  /* ================= 3 RITUAL PILLARS ================= */
+  .section-pillars {
+    padding: 100px 0;
+    background: var(--sand-card);
+    border-y: 1px solid var(--sand-border);
+  }
+
+  .pillars-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+  }
+
+  .pillar-card {
+    background: var(--sand-bg);
+    padding: 40px 32px;
+    border-radius: 16px;
+    border: 1px solid var(--sand-border);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    transition: transform .35s, box-shadow .35s;
+  }
+  .pillar-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-soft);
+    border-color: var(--cinnamon);
+  }
+  .pillar-tag {
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--cinnamon);
+    text-transform: uppercase;
+  }
+  .pillar-card h3 {
+    font-size: 26px;
+    color: var(--choc-dark);
+  }
+  .pillar-card p {
+    font-size: 15px;
+    color: var(--choc-soft);
+    line-height: 1.6;
+  }
+
+  /* ================= PRACTICE DISCIPLINES (INTERACTIVE SHOWCASE) ================= */
+  .section-practice {
+    padding: 120px 0;
+    background: var(--sand-bg);
+  }
+
+  .section-title-wrap {
+    margin-bottom: 48px;
+  }
+  .section-title-wrap h2 {
+    font-size: clamp(34px, 4vw, 54px);
+    color: var(--choc-dark);
+    margin-top: 8px;
+  }
+
+  /* Dynamic Tab Switcher */
+  .discipline-tabs {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+  }
+
+  .disc-tab {
+    padding: 12px 24px;
+    border-radius: 99px;
+    border: 1px solid var(--sand-border);
+    background: var(--sand-card);
+    font-family: 'Space Mono', monospace;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--choc-dark);
+    text-transform: uppercase;
+    transition: all .25s;
+  }
+  .disc-tab.active, .disc-tab:hover {
+    background: var(--cinnamon);
+    color: #ffffff;
+    border-color: var(--cinnamon);
+    box-shadow: 0 4px 16px rgba(168, 68, 32, 0.3);
+  }
+
+  /* Split Practice Showcase Card */
+  .disc-showcase {
+    background: var(--sand-card);
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid var(--sand-border);
+    box-shadow: var(--shadow-soft);
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+  }
+
+  .disc-photo {
+    height: 440px;
+    position: relative;
+  }
+  .disc-photo img {
+    filter: sepia(0.4) saturate(1.35) contrast(1.05) hue-rotate(-20deg);
+    transition: transform .6s var(--ease-out);
+  }
+
+  .disc-content {
+    padding: 48px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .disc-content h3 {
+    font-size: 36px;
+    color: var(--choc-dark);
+  }
+  .disc-content p {
+    font-size: 16px;
+    color: var(--choc-soft);
+    line-height: 1.7;
+  }
+
+  .disc-meta-row {
+    display: flex;
+    gap: 24px;
+    border-top: 1px solid var(--sand-border);
+    padding-top: 20px;
+  }
+  .meta-item b { display: block; font-family: 'Space Mono', monospace; font-size: 14px; color: var(--cinnamon); }
+  .meta-item span { font-size: 12px; color: var(--choc-soft); text-transform: uppercase; }
+
+  /* ================= ARCH PHOTO GALLERY (STUDIO SANCTUARY) ================= */
+  .section-sanctuary {
+    padding: 120px 0;
+    background: var(--choc-dark);
+    color: var(--sand-bg);
+  }
+  .section-sanctuary h2 { font-size: clamp(34px, 4vw, 52px); color: var(--sand-bg); }
+  .section-sanctuary p.lead { color: var(--honey-light); font-family: 'Cormorant Garamond', serif; font-size: 24px; font-style: italic; margin-top: 8px; }
+
+  .arch-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    margin-top: 54px;
+  }
+
+  .arch-card {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .arch-frame {
+    height: 380px;
+    border-radius: 180px 180px 14px 14px; /* Arch Frame! */
+    overflow: hidden;
+    border: 2px solid var(--honey-gold);
+    box-shadow: 0 16px 40px rgba(0,0,0,0.5);
+  }
+  .arch-frame img {
+    filter: sepia(0.4) saturate(1.4) contrast(1.08) hue-rotate(-20deg);
+    transition: transform .6s var(--ease-out);
+  }
+  .arch-card:hover .arch-frame img { transform: scale(1.06); }
+
+  .arch-card h4 { font-family: 'Cinzel', serif; font-size: 20px; color: var(--honey-gold); }
+  .arch-card p { font-size: 14px; color: rgba(250, 245, 240, 0.75); }
+
+  /* ================= TEACHERS (SUNBURST AVATARS) ================= */
+  .section-teachers {
+    padding: 120px 0;
+    background: var(--sand-bg);
+  }
+
+  .teacher-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 36px;
+    margin-top: 48px;
+  }
+
+  .teacher-card-v2 {
+    background: var(--sand-card);
+    padding: 36px 28px;
+    border-radius: 20px;
+    border: 1px solid var(--sand-border);
+    text-align: center;
+    box-shadow: var(--shadow-soft);
+  }
+
+  .teacher-sunburst {
+    width: 140px;
+    height: 140px;
+    margin: 0 auto 24px;
+    border-radius: 50%;
+    padding: 6px;
+    background: linear-gradient(135deg, var(--cinnamon), var(--honey-gold));
+    box-shadow: 0 10px 24px rgba(168, 68, 32, 0.25);
+  }
+  .teacher-sunburst img {
+    border-radius: 50%;
+    filter: sepia(0.35) saturate(1.35) hue-rotate(-20deg);
+  }
+
+  .teacher-card-v2 h3 { font-size: 24px; color: var(--choc-dark); margin-bottom: 4px; }
+  .teacher-role { font-family: 'Space Mono', monospace; font-size: 11px; font-weight: 700; color: var(--cinnamon); text-transform: uppercase; margin-bottom: 14px; display: block; }
+  .teacher-card-v2 p { font-family: 'Cormorant Garamond', serif; font-size: 18px; font-style: italic; color: var(--choc-soft); }
+
+  /* ================= SCHEDULE ================= */
+  .section-schedule {
+    padding: 120px 0;
+    background: var(--sand-wash);
+  }
+
+  .sch-tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 24px;
+    overflow-x: auto;
+  }
+  .sch-tab {
+    padding: 10px 20px;
+    border-radius: 99px;
+    border: 1px solid var(--sand-border);
+    background: var(--sand-card);
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--choc-dark);
+    text-transform: uppercase;
+  }
+  .sch-tab.active { background: var(--cinnamon); color: #ffffff; border-color: var(--cinnamon); }
+
+  .sch-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--sand-card);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: var(--shadow-soft);
+    border: 1px solid var(--sand-border);
+  }
+  .sch-table tr { border-bottom: 1px solid var(--sand-border); }
+  .sch-table td { padding: 20px 24px; font-size: 15px; }
+  .sch-time { font-family: 'Space Mono', monospace; font-weight: 700; color: var(--cinnamon); }
+  .sch-name { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 600; color: var(--choc-dark); }
+  .sch-book {
+    padding: 8px 18px;
+    border-radius: 99px;
+    background: var(--cinnamon);
+    color: #ffffff;
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+  .sch-book:hover { background: var(--cinnamon-bright); }
+
+  /* ================= PRICING ================= */
+  .section-pricing { padding: 120px 0; background: var(--sand-bg); }
+  .pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    margin-top: 48px;
+  }
+  .price-card {
+    background: var(--sand-card);
+    padding: 44px 36px;
+    border-radius: 18px;
+    border: 1px solid var(--sand-border);
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    box-shadow: var(--shadow-soft);
+    transition: transform .3s;
+  }
+  .price-card:hover { transform: translateY(-6px); border-color: var(--cinnamon); }
+  .price-card.featured {
+    background: var(--choc-dark);
+    color: var(--sand-bg);
+    border-color: var(--honey-gold);
+  }
+  .price-amount { font-family: 'Cormorant Garamond', serif; font-size: 44px; color: var(--cinnamon); }
+  .price-card.featured .price-amount { color: var(--honey-gold); }
+
+  /* ================= TESTIMONIALS ================= */
+  .section-testimonials {
+    padding: 100px 0;
+    background: var(--sand-wash);
+    text-align: center;
+  }
+  .t-quote {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: clamp(26px, 3vw, 38px);
+    color: var(--choc-dark);
+    max-width: 800px;
+    margin: 0 auto 24px;
+    line-height: 1.4;
+  }
+
+  /* ================= BOOKING CTA ================= */
+  .section-cta {
+    background: var(--choc-dark);
+    color: var(--sand-bg);
+    padding: 120px 0;
+  }
+  .cta-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+  }
+
+  .cta-form {
+    background: var(--choc-soft);
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid var(--line-on-dark);
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  .form-group { display: flex; flex-direction: column; gap: 6px; }
+  .form-label { font-family: 'Space Mono', monospace; font-size: 11px; font-weight: 700; color: var(--honey-gold); text-transform: uppercase; }
+  .form-input {
+    width: 100%;
+    padding: 14px 16px;
+    background: rgba(250, 245, 240, 0.06);
+    border: 1px solid rgba(244, 199, 159, 0.25);
+    border-radius: 8px;
+    color: var(--sand-bg);
+    font-size: 15px;
+  }
+
+  footer {
+    background: #181210;
+    color: rgba(250, 245, 240, 0.7);
+    padding: 60px 0 30px;
+    border-top: 1px solid var(--line-on-dark);
+  }
+  .foot-bottom { display: flex; justify-content: space-between; font-size: 13px; margin-top: 30px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px; }
+
+  @media (max-width: 980px) {
+    .wrap { padding: 0 24px; }
+    nav, .nav-right .btn-outline { display: none; }
+    .nav-toggle { display: flex; }
+    .hero-v2 .wrap, .disc-showcase, .studio-grid, .cta-grid { grid-template-columns: 1fr; }
+    .arch-gallery, .teacher-grid, .pricing-grid, .pillars-grid { grid-template-columns: 1fr; }
+    .disc-photo { height: 300px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Announcement Bar -->
+<div class="top-bar">
+  ✨ Spring Sanctuary Immersion &bull; 12 Lotus Court, Bengaluru &bull; Book Your Mat Today
+</div>
+
+<header id="siteHeader">
+  <div class="wrap">
+    <a href="#top" class="brand">The Kaur's Yoga <span class="sub">V2 Editorial</span></a>
+    <nav>
+      <ul>
+        <li><a href="#pillars">Pillars</a></li>
+        <li><a href="#practices">Practices</a></li>
+        <li><a href="#sanctuary">Sanctuary</a></li>
+        <li><a href="#teachers">Teachers</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+      </ul>
+    </nav>
+    <div class="nav-right">
+      <button class="sound-btn" id="soundBtn">🔊 432Hz Sound</button>
+      <a href="#booking" class="btn btn-cinnamon">Book A Pass</a>
+      <button class="nav-toggle" id="navToggle">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO SECTION (EDITORIAL ARCH WINDOW SHOWCASE) ================= -->
+  <section class="hero-v2">
+    <div class="wrap">
+      <div class="hero-left-col">
+        <span class="eyebrow">Pranayama &amp; Sovereign Movement</span>
+        <h1>Strength that breathes. Held with <em>intention</em>.</h1>
+        <p class="lead">Every woman in the Sikh tradition carries the name Kaur — sovereign, unbowed. We built a luxury practice around that same grounding breath.</p>
+        
+        <div class="hero-v2-ctas">
+          <a href="#booking" class="btn btn-cinnamon">Claim Your Free Class</a>
+          <a href="#practices" class="btn btn-outline">Explore Practices &rarr;</a>
+        </div>
+
+        <div class="hero-trust">
+          <div class="trust-avatars">
+            <div class="trust-avatar-dot"><img src="hero_yoga_silhouette.png" /></div>
+            <div class="trust-avatar-dot"><img src="yoga_meditation.png" /></div>
+            <div class="trust-avatar-dot"><img src="yoga_backbend.png" /></div>
+          </div>
+          <div class="trust-text">Joined by <b>2,400+ Students</b> across Bengaluru</div>
+        </div>
+      </div>
+
+      <!-- Right Side: ARCH WINDOW HERO IMAGE SHOWCASE -->
+      <div class="hero-arch-frame">
+        <div class="arch-image-wrap">
+          <img src="hero_yoga_silhouette.png" alt="Sovereign Warrior Pose Arch View" id="heroArchImg" />
+        </div>
+        <div class="arch-floating-badge">
+          <div class="badge-icon">✦</div>
+          <div class="badge-info">
+            <b>200+ RYT Lineage</b>
+            <span>Est. 2016 &bull; Bengaluru</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 3 RITUAL PILLARS ================= -->
+  <section class="section-pillars" id="pillars">
+    <div class="wrap">
+      <div class="pillars-grid">
+        <div class="pillar-card reveal">
+          <span class="pillar-tag">01 &bull; Ground</span>
+          <h3>Satya — Honest Movement</h3>
+          <p>Meeting your body without comparison or performative posture. Unhurried transitions held with core intention.</p>
+        </div>
+        <div class="pillar-card reveal delay-1">
+          <span class="pillar-tag">02 &bull; Ignite</span>
+          <h3>Tapas — Sacred Heat</h3>
+          <p>Dynamic breath-synchronized flows that build cardiovascular stamina and deep spinal resilience.</p>
+        </div>
+        <div class="pillar-card reveal delay-2">
+          <span class="pillar-tag">03 &bull; Rest</span>
+          <h3>Ahimsa — Deep Integration</h3>
+          <p>Long restorative holds and sound bath integration to reset the autonomic nervous system.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PRACTICE DISCIPLINES (DYNAMIC SHOWCASE) ================= -->
+  <section class="section-practice" id="practices">
+    <div class="wrap">
+      <div class="section-title-wrap reveal">
+        <span class="eyebrow">Curated Practices</span>
+        <h2>Five ways to enter stillness.</h2>
+      </div>
+
+      <!-- Discipline Filter Tabs -->
+      <div class="discipline-tabs" id="discTabs">
+        <button class="disc-tab active" data-disc="power">Power Kaur Flow</button>
+        <button class="disc-tab" data-disc="hatha">Hatha Foundation</button>
+        <button class="disc-tab" data-disc="vinyasa">Vinyasa Fire</button>
+        <button class="disc-tab" data-disc="yin">Yin &amp; Restorative</button>
+        <button class="disc-tab" data-disc="pranayama">Pranayama Breathwork</button>
+      </div>
+
+      <!-- Active Showcase Display -->
+      <div class="disc-showcase reveal">
+        <div class="disc-photo">
+          <img src="hero_yoga_silhouette.png" id="showcaseImg" alt="Selected Practice" />
+        </div>
+        <div class="disc-content">
+          <span class="eyebrow" id="showcaseTag">Signature Practice</span>
+          <h3 id="showcaseTitle">Power Kaur Flow</h3>
+          <p id="showcaseDesc">Our signature strength-built flow — featuring slow eccentric holds, floor-to-standing sequences, and deep breath integration built for daily grounding.</p>
+          <div class="disc-meta-row">
+            <div class="meta-item"><b id="showcaseTime">60 MIN</b><span>Duration</span></div>
+            <div class="meta-item"><b id="showcaseLevel">ALL LEVELS</b><span>Intensity</span></div>
+            <div class="meta-item"><b>INFRARED</b><span>Room Temp</span></div>
+          </div>
+          <a href="#booking" class="btn btn-cinnamon" style="align-self:flex-start; margin-top:10px;">Reserve This Practice</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ARCH PHOTO GALLERY (SANCTUARY) ================= -->
+  <section class="section-sanctuary" id="sanctuary">
+    <div class="wrap">
+      <div class="reveal">
+        <span class="eyebrow on-dark">The Sanctuary</span>
+        <h2>Architectural spaces designed for quiet depth.</h2>
+        <p class="lead">&ldquo;Come early. Stay late. The sanctuary door is always open.&rdquo;</p>
+      </div>
+
+      <div class="arch-gallery">
+        <div class="arch-card reveal">
+          <div class="arch-frame">
+            <img src="yoga_class_studio.png" alt="Heated Infrared Practice Room" />
+          </div>
+          <h4>Infrared Heated Hall</h4>
+          <p>Muscular warmth generated by gentle radiant panels without drying ambient humidity.</p>
+        </div>
+
+        <div class="arch-card reveal delay-1">
+          <div class="arch-frame">
+            <img src="yoga_meditation.png" alt="Sound Immersion Chamber" />
+          </div>
+          <h4>Sound Bath Chamber</h4>
+          <p>Dedicated acoustic space for crystal singing bowls, gongs, and 432Hz harmonic sound baths.</p>
+        </div>
+
+        <div class="arch-card reveal delay-2">
+          <div class="arch-frame">
+            <img src="yoga_mudra_hands.png" alt="Herbal Tea Alcove" />
+          </div>
+          <h4>Herbal Integration Lounge</h4>
+          <p>Ayurvedic seasonal tea blends curated for post-practice hydration and reflection.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TEACHERS (SUNBURST AVATARS) ================= -->
+  <section class="section-teachers" id="teachers">
+    <div class="wrap">
+      <div class="section-title-wrap reveal" style="text-align:center;">
+        <span class="eyebrow">Lineage &amp; Faculty</span>
+        <h2>Teachers, not performers.</h2>
+      </div>
+
+      <div class="teacher-grid">
+        <div class="teacher-card-v2 reveal">
+          <div class="teacher-sunburst">
+            <img src="hero_yoga_silhouette.png" alt="Simran Kaur" />
+          </div>
+          <h3>Simran Kaur</h3>
+          <span class="teacher-role">Founder &bull; Hatha &amp; Power Kaur</span>
+          <p>&ldquo;I want your practice to make you harder to knock over, not easier to please.&rdquo;</p>
+        </div>
+
+        <div class="teacher-card-v2 reveal delay-1">
+          <div class="teacher-sunburst">
+            <img src="yoga_backbend.png" alt="Devika Rao" />
+          </div>
+          <h3>Devika Rao</h3>
+          <span class="teacher-role">Vinyasa &amp; Yin Lead</span>
+          <p>&ldquo;Heat is easy to build. I teach people how to come back down from it slowly.&rdquo;</p>
+        </div>
+
+        <div class="teacher-card-v2 reveal delay-2">
+          <div class="teacher-sunburst">
+            <img src="yoga_meditation.png" alt="Anaya Bhatt" />
+          </div>
+          <h3>Anaya Bhatt</h3>
+          <span class="teacher-role">Pranayama &amp; Sound Healing</span>
+          <p>&ldquo;Breathwork is the one part of practice you carry anywhere life takes you.&rdquo;</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= WEEKLY SCHEDULE ================= -->
+  <section class="section-schedule" id="schedule">
+    <div class="wrap">
+      <div class="section-title-wrap reveal">
+        <span class="eyebrow">Weekly Timetable</span>
+        <h2>Find your slot.</h2>
+      </div>
+
+      <div class="sch-tabs">
+        <button class="sch-tab active" data-day="mon">Monday</button>
+        <button class="sch-tab" data-day="tue">Tuesday</button>
+        <button class="sch-tab" data-day="wed">Wednesday</button>
+        <button class="sch-tab" data-day="thu">Thursday</button>
+        <button class="sch-tab" data-day="fri">Friday</button>
+        <button class="sch-tab" data-day="sat">Saturday</button>
+      </div>
+
+      <table class="sch-table">
+        <tbody>
+          <tr class="sch-row mon">
+            <td class="sch-time">06:30 AM</td>
+            <td class="sch-name">Hatha Flow Foundation</td>
+            <td>Simran Kaur</td>
+            <td><a href="#booking" class="sch-book">Book</a></td>
+          </tr>
+          <tr class="sch-row mon">
+            <td class="sch-time">06:00 PM</td>
+            <td class="sch-name">Power Kaur Flow</td>
+            <td>Simran Kaur</td>
+            <td><a href="#booking" class="sch-book">Book</a></td>
+          </tr>
+          <tr class="sch-row mon">
+            <td class="sch-time">07:30 PM</td>
+            <td class="sch-name">Pranayama &amp; Sound Bath</td>
+            <td>Anaya Bhatt</td>
+            <td><a href="#booking" class="sch-book">Book</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ================= PRICING ================= -->
+  <section class="section-pricing" id="pricing">
+    <div class="wrap">
+      <div class="section-title-wrap reveal">
+        <span class="eyebrow">Membership Passes</span>
+        <h2>Simple, transparent pricing.</h2>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="price-card reveal">
+          <span class="eyebrow">Single Pass</span>
+          <h3>Drop-In</h3>
+          <div class="price-amount">₹500 <small>/ class</small></div>
+          <p>Ideal for visiting practitioners or occasional sessions.</p>
+          <a href="#booking" class="btn btn-outline">Select Pass</a>
+        </div>
+
+        <div class="price-card featured reveal delay-1">
+          <span class="eyebrow" style="color:var(--honey-gold);">Most Popular</span>
+          <h3>Monthly Flow</h3>
+          <div class="price-amount">₹3,800 <small>/ month</small></div>
+          <p>Unlimited access to all daily sessions, priority mat booking, and guest passes.</p>
+          <a href="#booking" class="btn btn-cinnamon">Select Monthly</a>
+        </div>
+
+        <div class="price-card reveal delay-2">
+          <span class="eyebrow">Full Lineage</span>
+          <h3>Annual Sovereign</h3>
+          <div class="price-amount">₹36,000 <small>/ year</small></div>
+          <p>Unlimited year-round sessions, 1:1 alignment reviews, and workshop invites.</p>
+          <a href="#booking" class="btn btn-outline">Select Annual</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONIALS ================= -->
+  <section class="section-testimonials">
+    <div class="wrap reveal">
+      <span class="eyebrow">Student Voices</span>
+      <p class="t-quote">&ldquo;Power Kaur is the only practice that's made me sweat and left me profoundly calmer than when I walked in. The space holds you completely.&rdquo;</p>
+      <div style="font-family:'Space Mono',monospace; font-size:12px; font-weight:700; color:var(--cinnamon); text-transform:uppercase;">
+        — Rhea T. &bull; Member since 2022 &bull; Bengaluru
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= BOOKING CTA ================= -->
+  <section class="section-cta" id="booking">
+    <div class="wrap cta-grid">
+      <div class="reveal">
+        <span class="eyebrow on-dark">Begin Today</span>
+        <h2 style="font-size:clamp(36px, 4.5vw, 56px); margin-top:8px;">Your first class is on us.</h2>
+        <p style="color:var(--honey-light); font-size:16px; margin-top:16px;">Reserve your spot for any upcoming session. Complimentary mats and herbal tea provided.</p>
+      </div>
+
+      <div class="reveal delay-1">
+        <form class="cta-form" id="bookForm">
+          <div class="form-group">
+            <label class="form-label" for="bName">Full Name</label>
+            <input class="form-input" type="text" id="bName" required placeholder="Your name" />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="bEmail">Email Address</label>
+            <input class="form-input" type="email" id="bEmail" required placeholder="your@email.com" />
+          </div>
+          <button class="btn btn-cinnamon" type="submit" id="bSubmit" style="margin-top:8px;">Reserve My Mat</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:20px;">
+      <div class="brand" style="color:var(--sand-bg);">The Kaur's Yoga <span class="sub">V2</span></div>
+      <div style="font-size:14px;">12 Lotus Court, Indiranagar, Bengaluru &bull; hello@thekaursyoga.studio</div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 The Kaur's Yoga. All rights reserved.</span>
+      <span>Cinnamon &amp; Honey Sunbaked Editorial Design.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Sticky Nav
+  const header = document.getElementById('siteHeader');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 40);
+  }, {passive:true});
+
+  // Soundscape Player (Web Audio API)
+  const soundBtn = document.getElementById('soundBtn');
+  let audioCtx = null, osc1 = null, osc2 = null, gainNode = null, isPlaying = false;
+
+  if (soundBtn) {
+    soundBtn.addEventListener('click', () => {
+      if (!isPlaying) {
+        try {
+          const AudioContext = window.AudioContext || window.webkitAudioContext;
+          if (!audioCtx) audioCtx = new AudioContext();
+          if (audioCtx.state === 'suspended') audioCtx.resume();
+
+          osc1 = audioCtx.createOscillator();
+          osc2 = audioCtx.createOscillator();
+          gainNode = audioCtx.createGain();
+
+          osc1.type = 'sine';
+          osc1.frequency.setValueAtTime(108, audioCtx.currentTime);
+          osc2.type = 'sine';
+          osc2.frequency.setValueAtTime(216, audioCtx.currentTime);
+
+          gainNode.gain.setValueAtTime(0.01, audioCtx.currentTime);
+          gainNode.gain.exponentialRampToValueAtTime(0.12, audioCtx.currentTime + 3);
+
+          osc1.connect(gainNode);
+          osc2.connect(gainNode);
+          gainNode.connect(audioCtx.destination);
+
+          osc1.start();
+          osc2.start();
+          isPlaying = true;
+          soundBtn.textContent = '🔊 Playing 432Hz';
+          soundBtn.style.background = 'var(--cinnamon)';
+          soundBtn.style.color = '#fff';
+        } catch(e) { console.warn(e); }
+      } else {
+        if (gainNode && audioCtx) {
+          gainNode.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 1.5);
+          setTimeout(() => { if (osc1) osc1.stop(); if (osc2) osc2.stop(); }, 1500);
+        }
+        isPlaying = false;
+        soundBtn.textContent = '🔊 432Hz Sound';
+        soundBtn.style.background = '';
+        soundBtn.style.color = '';
+      }
+    });
+  }
+
+  // Scroll Reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
+  }, {threshold:0.12});
+  reveals.forEach(el => io.observe(el));
+
+  // Dynamic Discipline Showcase Switcher
+  const discData = {
+    power: {
+      title: "Power Kaur Flow",
+      tag: "Signature Practice",
+      img: "hero_yoga_silhouette.png",
+      desc: "Our signature strength-built flow — featuring slow eccentric holds, floor-to-standing sequences, and deep breath integration built for daily grounding.",
+      time: "60 MIN", level: "ALL LEVELS"
+    },
+    hatha: {
+      title: "Hatha Foundation",
+      tag: "Foundation",
+      img: "yoga_meditation.png",
+      desc: "Unhurried posture holds, conscious breath counts, and gentle spinal alignment. The perfect entry point for building lasting strength.",
+      time: "60 MIN", level: "BEGINNER"
+    },
+    vinyasa: {
+      title: "Vinyasa Fire",
+      tag: "Dynamic Flow",
+      img: "yoga_backbend.png",
+      desc: "Breath-synchronized fluid movement sequence designed to build internal heat, core stability, and cardiovascular stamina.",
+      time: "75 MIN", level: "INTERMEDIATE"
+    },
+    yin: {
+      title: "Yin & Restorative",
+      tag: "Restorative",
+      img: "yoga_mudra_hands.png",
+      desc: "Passive floor postures held for 3–5 minutes targeting deep fascia, connective joint tissue, and autonomic nervous system calm.",
+      time: "60 MIN", level: "ALL LEVELS"
+    },
+    pranayama: {
+      title: "Pranayama & Meditation",
+      tag: "Breathwork",
+      img: "yoga_class_studio.png",
+      desc: "Seated pranayama techniques including 4-count box breathing, nadi shodhana, and guided sound bath stillness.",
+      time: "40 MIN", level: "ALL LEVELS"
+    }
+  };
+
+  const discTabs = document.querySelectorAll('#discTabs .disc-tab');
+  const showcaseTitle = document.getElementById('showcaseTitle');
+  const showcaseTag = document.getElementById('showcaseTag');
+  const showcaseImg = document.getElementById('showcaseImg');
+  const showcaseDesc = document.getElementById('showcaseDesc');
+  const showcaseTime = document.getElementById('showcaseTime');
+  const showcaseLevel = document.getElementById('showcaseLevel');
+
+  discTabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      discTabs.forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+      const key = tab.dataset.disc;
+      const data = discData[key];
+      if (data) {
+        showcaseTitle.textContent = data.title;
+        showcaseTag.textContent = data.tag;
+        showcaseImg.src = data.img;
+        showcaseDesc.textContent = data.desc;
+        showcaseTime.textContent = data.time;
+        showcaseLevel.textContent = data.level;
+      }
+    });
+  });
+
+  // Booking Form submit
+  const bookForm = document.getElementById('bookForm');
+  const bSubmit = document.getElementById('bSubmit');
+  if (bookForm) {
+    bookForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      bSubmit.textContent = '✨ Reservation Confirmed!';
+      bSubmit.style.background = 'var(--cinnamon)';
+      setTimeout(() => { bSubmit.textContent = 'Reserve My Mat'; }, 4000);
+    });
+  }
+</script>
+</body>
+</html>

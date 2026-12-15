@@ -1,0 +1,2454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>System Design — The Complete Guide | Beginner to Pro</title>
+  <meta name="description" content="A comprehensive, beginner-friendly System Design guide covering architecture, databases, caching, load balancing, CAP theorem, message queues, and real-world case studies with diagrams." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HERO SECTION ===== -->
+  <header class="hero" id="top">
+    <div class="hero-bg"></div>
+    <div class="hero-particles" id="particles"></div>
+    <div class="container hero-content">
+      <div class="hero-badge">📐 Complete Reference Guide</div>
+      <h1 class="hero-title">System Design</h1>
+      <p class="hero-subtitle">The Complete Guide — From Zero to Architecture</p>
+      <p class="hero-desc">Master how real-world systems are built — from DNS lookups to distributed databases, CAP theorem to CDNs. Explained simply, visually, and deeply.</p>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">18</span><span class="stat-label">Core Topics</span></div>
+        <div class="stat"><span class="stat-num">50+</span><span class="stat-label">Visual Diagrams</span></div>
+        <div class="stat"><span class="stat-num">∞</span><span class="stat-label">Beginner Friendly</span></div>
+      </div>
+      <a href="#toc" class="cta-btn">Start Learning →</a>
+    </div>
+  </header>
+
+  <!-- ===== TABLE OF CONTENTS ===== -->
+  <nav class="toc-section" id="toc">
+    <div class="container">
+      <h2 class="section-heading center">📚 Table of Contents</h2>
+      <div class="toc-grid">
+        <a href="#s1" class="toc-card"><span class="toc-num">01</span><span class="toc-title">What Is System Design?</span></a>
+        <a href="#s2" class="toc-card"><span class="toc-num">02</span><span class="toc-title">Core Components</span></a>
+        <a href="#s3" class="toc-card"><span class="toc-num">03</span><span class="toc-title">Data vs Compute Intensive</span></a>
+        <a href="#s4" class="toc-card"><span class="toc-num">04</span><span class="toc-title">Functional vs Non-Functional</span></a>
+        <a href="#s5" class="toc-card"><span class="toc-num">05</span><span class="toc-title">DNS</span></a>
+        <a href="#s6" class="toc-card"><span class="toc-num">06</span><span class="toc-title">APIs & Communication</span></a>
+        <a href="#s7" class="toc-card"><span class="toc-num">07</span><span class="toc-title">REST API Deep Dive</span></a>
+        <a href="#s8" class="toc-card"><span class="toc-num">08</span><span class="toc-title">SQL Databases</span></a>
+        <a href="#s9" class="toc-card"><span class="toc-num">09</span><span class="toc-title">NoSQL Databases</span></a>
+        <a href="#s10" class="toc-card"><span class="toc-num">10</span><span class="toc-title">Caching</span></a>
+        <a href="#s11" class="toc-card"><span class="toc-num">11</span><span class="toc-title">Load Balancer</span></a>
+        <a href="#s12" class="toc-card"><span class="toc-num">12</span><span class="toc-title">Replication</span></a>
+        <a href="#s13" class="toc-card"><span class="toc-num">13</span><span class="toc-title">Partitioning (Sharding)</span></a>
+        <a href="#s14" class="toc-card"><span class="toc-num">14</span><span class="toc-title">CAP Theorem</span></a>
+        <a href="#s15" class="toc-card"><span class="toc-num">15</span><span class="toc-title">Message Queues</span></a>
+        <a href="#s16" class="toc-card"><span class="toc-num">16</span><span class="toc-title">Fault Tolerance</span></a>
+        <a href="#s17" class="toc-card"><span class="toc-num">17</span><span class="toc-title">Monitoring & Observability</span></a>
+        <a href="#s18" class="toc-card toc-card-final"><span class="toc-num">18</span><span class="toc-title">Case Study: Streaming App</span></a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+  <!-- ===== SECTION 1: WHAT IS SYSTEM DESIGN ===== -->
+  <section class="topic-section" id="s1">
+    <div class="container">
+      <div class="section-label">Section 01</div>
+      <h2 class="section-heading">What Is System Design?</h2>
+      <div class="intro-box">
+        <p>System Design is the process of defining the <strong>architecture, components, modules, interfaces, and data flow</strong> of a system to satisfy specified requirements — while making deliberate <strong>trade-offs</strong> between competing goals.</p>
+        <p>Think of it like <strong>designing a city</strong> 🏙️ — not just one building. You need roads (networking), hospitals (fault tolerance), water supply (databases), traffic signals (load balancers), and emergency systems (monitoring).</p>
+      </div>
+
+      <!-- Mindset Diagram -->
+      <h3 class="subsection-heading">🧠 The System Designer's Mindset</h3>
+      <div class="mindset-compare">
+        <div class="mindset-card junior">
+          <div class="mindset-icon">👶</div>
+          <div class="mindset-role">Junior Engineer</div>
+          <div class="mindset-thought">"How do I build this feature?"</div>
+          <ul class="mindset-list">
+            <li>Focuses on making it work</li>
+            <li>Thinks about the current state</li>
+            <li>Solves for 1 user at a time</li>
+          </ul>
+        </div>
+        <div class="mindset-arrow">→</div>
+        <div class="mindset-card senior">
+          <div class="mindset-icon">🧙</div>
+          <div class="mindset-role">System Designer</div>
+          <div class="mindset-thought">"What breaks at 1 million users?"</div>
+          <ul class="mindset-list">
+            <li>Thinks 10x, 100x, 1000x scale</li>
+            <li>Plans for failure from day 1</li>
+            <li>Consciously accepts trade-offs</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Key Principles -->
+      <h3 class="subsection-heading">🎯 4 Core Mental Shifts</h3>
+      <div class="principles-grid">
+        <div class="principle-card">
+          <div class="principle-icon">⚖️</div>
+          <h4>No Perfect Design</h4>
+          <p>Only designs that fit a given set of constraints — traffic, budget, team size, latency needs. A "perfect" design for Netflix would be overkill for a startup.</p>
+        </div>
+        <div class="principle-card">
+          <div class="principle-icon">🔄</div>
+          <h4>Everything Is a Trade-off</h4>
+          <p>Consistency vs availability, cost vs performance, simplicity vs flexibility. Every architectural decision gains something and loses something else.</p>
+        </div>
+        <div class="principle-card">
+          <div class="principle-icon">💥</div>
+          <h4>Assume Failure</h4>
+          <p>Hardware fails, networks partition, humans make mistakes. Design for it, don't hope around it. Murphy's Law is real in distributed systems.</p>
+        </div>
+        <div class="principle-card">
+          <div class="principle-icon">🌱</div>
+          <h4>Start Simple, Evolve</h4>
+          <p>You don't build Netflix's architecture for an app with 10 users. Start small, measure real bottlenecks, then solve actual problems.</p>
+        </div>
+      </div>
+
+      <!-- Alien Bank Example -->
+      <h3 class="subsection-heading">👽 The "Alien Bank" Example</h3>
+      <div class="story-box">
+        <div class="story-header">
+          <span class="story-icon">🏦</span>
+          <span>A Real-World Analogy to Understand System Design</span>
+        </div>
+        <p>Imagine aliens land on Earth and ask you to build them a bank. You don't know:</p>
+        <div class="story-unknowns">
+          <div class="unknown-item"><span>❓</span> How many aliens (10? 10 billion?)</div>
+          <div class="unknown-item"><span>❓</span> How often they transact</div>
+          <div class="unknown-item"><span>❓</span> What "money" means to them</div>
+          <div class="unknown-item"><span>❓</span> What regulations apply</div>
+        </div>
+        <p>This is <strong>exactly</strong> how real system design starts — ambiguous, under-specified. The first job is <strong>not</strong> to say "I'll use Kafka and Redis!" — it's to ask clarifying questions.</p>
+
+        <div class="questions-flow">
+          <div class="q-box">How many users?</div>
+          <div class="q-arrow">→</div>
+          <div class="q-box">Read-heavy or write-heavy?</div>
+          <div class="q-arrow">→</div>
+          <div class="q-box">Consistency needs?</div>
+          <div class="q-arrow">→</div>
+          <div class="q-box">Expected scale in 1–5 years?</div>
+        </div>
+        <div class="highlight-box">
+          <strong>Core Principle:</strong> Requirements first. Technology second. Always.
+        </div>
+      </div>
+
+      <!-- Trade-off Table -->
+      <h3 class="subsection-heading">📊 The Trade-off Matrix</h3>
+      <div class="table-wrapper">
+        <table class="data-table">
+          <thead>
+            <tr><th>Design Choice</th><th>You Gain ✅</th><th>You Lose ❌</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Add a Cache</td><td>Speed (faster reads)</td><td>Freshness / Consistency</td></tr>
+            <tr><td>Add DB Replicas</td><td>Read Scalability</td><td>Write Consistency Complexity</td></tr>
+            <tr><td>Shard the Database</td><td>Write Scalability</td><td>Cross-shard Query Complexity</td></tr>
+            <tr><td>Use Async Messaging</td><td>Resilience, Decoupling</td><td>Immediate Consistency</td></tr>
+            <tr><td>Add More Servers</td><td>Availability</td><td>Operational Cost &amp; Complexity</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 2: CORE COMPONENTS ===== -->
+  <section class="topic-section alt-bg" id="s2">
+    <div class="container">
+      <div class="section-label">Section 02</div>
+      <h2 class="section-heading">Core Components of System Design</h2>
+      <p class="section-intro">Every large system is built from small, well-understood building blocks. Here are the six essential ones you'll find in virtually every modern system.</p>
+
+      <!-- Architecture Diagram -->
+      <h3 class="subsection-heading">🏗️ High-Level System Architecture</h3>
+      <div class="arch-diagram">
+        <div class="arch-clients">
+          <div class="arch-node client-node">🌐 Web Browser</div>
+          <div class="arch-node client-node">📱 Mobile App</div>
+          <div class="arch-node client-node">🖥️ Desktop App</div>
+        </div>
+        <div class="arch-arrow-down">↓ HTTPS Requests</div>
+        <div class="arch-lb">
+          <div class="arch-node lb-node">⚖️ Load Balancer</div>
+        </div>
+        <div class="arch-arrow-down">↓ Distributes Traffic</div>
+        <div class="arch-servers">
+          <div class="arch-node server-node">🖧 Server 1</div>
+          <div class="arch-node server-node">🖧 Server 2</div>
+          <div class="arch-node server-node">🖧 Server 3</div>
+        </div>
+        <div class="arch-mid-row">
+          <div class="arch-branch">
+            <div class="arch-arrow-down">↓</div>
+            <div class="arch-node cache-node">⚡ Cache (Redis)</div>
+          </div>
+          <div class="arch-branch">
+            <div class="arch-arrow-down">↓</div>
+            <div class="arch-node queue-node">📨 Message Queue</div>
+          </div>
+          <div class="arch-branch">
+            <div class="arch-arrow-down">↓</div>
+            <div class="arch-node db-node">🗄️ Database</div>
+          </div>
+        </div>
+        <div class="arch-monitor">
+          <div class="arch-node monitor-node">📊 Monitoring &amp; Logs</div>
+        </div>
+      </div>
+
+      <!-- Components Detail -->
+      <div class="components-list">
+
+        <div class="component-item">
+          <div class="component-header">
+            <span class="component-icon">💻</span>
+            <h3>1. Client Applications</h3>
+          </div>
+          <div class="component-body">
+            <p>The <strong>entry point</strong> of any system — what users directly interact with. This includes web browsers, mobile apps (iOS/Android), desktop apps, or even other backend services talking to each other.</p>
+            <div class="beginner-note">
+              <span>🍎</span> <strong>Real Life Analogy:</strong> A client is like a customer walking into a restaurant. They tell the waiter (server) what they want, and the waiter fetches it. The customer never goes into the kitchen directly.
+            </div>
+            <div class="tag-list">
+              <span class="tag">Web Browsers</span>
+              <span class="tag">Mobile Apps</span>
+              <span class="tag">Desktop Apps</span>
+              <span class="tag">Service-to-Service</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="component-item">
+          <div class="component-header">
+            <span class="component-icon">⚙️</span>
+            <h3>2. Backend Servers</h3>
+          </div>
+          <div class="component-body">
+            <p>Where <strong>business logic lives</strong>. Backend servers receive requests from clients, apply business rules and validation, talk to databases/caches/queues, and return responses.</p>
+            <div class="two-col">
+              <div class="col-card mono-card">
+                <h4>Monolithic Architecture</h4>
+                <div class="mono-diagram">
+                  <div class="mono-box">
+                    <div class="mono-inner">User Auth</div>
+                    <div class="mono-inner">Orders</div>
+                    <div class="mono-inner">Payments</div>
+                    <div class="mono-inner">Emails</div>
+                  </div>
+                  <div class="mono-label">One Big Application</div>
+                </div>
+                <p>✅ Simple to build initially<br/>❌ Hard to scale specific parts</p>
+              </div>
+              <div class="col-card micro-card">
+                <h4>Microservices Architecture</h4>
+                <div class="micro-diagram">
+                  <div class="micro-box">Auth</div>
+                  <div class="micro-box">Orders</div>
+                  <div class="micro-box">Payments</div>
+                  <div class="micro-box">Emails</div>
+                </div>
+                <div class="micro-label">Independent Services</div>
+                <p>✅ Scale each part independently<br/>❌ More complex to manage</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="component-item">
+          <div class="component-header">
+            <span class="component-icon">🗄️</span>
+            <h3>3. Databases</h3>
+          </div>
+          <div class="component-body">
+            <p>Persistent storage — where data lives even after the server restarts. Unlike servers (which can be cloned easily since they're stateless), <strong>databases are the hardest component to scale</strong> because they hold state.</p>
+            <div class="beginner-note">
+              <span>📦</span> <strong>Think of it as:</strong> A database is like a warehouse. SQL databases are like a well-organized warehouse with labeled shelves and strict rules. NoSQL is like a flexible storage unit where each box can hold anything.
+            </div>
+            <div class="db-types">
+              <div class="db-type sql-type">
+                <h5>SQL (Relational)</h5>
+                <p>Tables, rows, columns. Strict schema. Strong consistency. Good for relationships and transactions.</p>
+                <div class="example-tags"><span class="etag">PostgreSQL</span><span class="etag">MySQL</span></div>
+              </div>
+              <div class="db-type nosql-type">
+                <h5>NoSQL (Non-Relational)</h5>
+                <p>Flexible schema. Horizontal scale. Various data models. Good for massive scale or unstructured data.</p>
+                <div class="example-tags"><span class="etag">MongoDB</span><span class="etag">Cassandra</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="component-item">
+          <div class="component-header">
+            <span class="component-icon">⚖️</span>
+            <h3>4. Load Balancers</h3>
+          </div>
+          <div class="component-body">
+            <p>Distribute incoming traffic across multiple backend servers so no single server is overwhelmed. Also provide automatic failover — if one server dies, traffic is routed to healthy ones.</p>
+            <div class="lb-visual">
+              <div class="lb-incoming">
+                <div class="request-dot">Req</div>
+                <div class="request-dot">Req</div>
+                <div class="request-dot">Req</div>
+                <div class="request-dot">Req</div>
+                <div class="request-dot">Req</div>
+                <div class="request-dot">Req</div>
+              </div>
+              <div class="lb-center">⚖️<br/><small>Load Balancer</small></div>
+              <div class="lb-servers">
+                <div class="lb-server">Server A<br/><span class="load-bar" style="width:60%"></span></div>
+                <div class="lb-server">Server B<br/><span class="load-bar" style="width:30%"></span></div>
+                <div class="lb-server">Server C<br/><span class="load-bar" style="width:45%"></span></div>
+              </div>
+            </div>
+            <div class="layer-cards">
+              <div class="layer-card">
+                <strong>L4 (Transport Layer)</strong>
+                <p>Routes based on IP/port. Fast, less intelligent. Like routing a phone call without knowing what's being said.</p>
+              </div>
+              <div class="layer-card">
+                <strong>L7 (Application Layer)</strong>
+                <p>Routes based on URL, headers, cookies. More flexible. Like a receptionist who reads the letter before deciding which department to send it to.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="component-item">
+          <div class="component-header">
+            <span class="component-icon">📨</span>
+            <h3>5. Message Queues</h3>
+          </div>
+          <div class="component-body">
+            <p>Enable <strong>asynchronous communication</strong> between components. A producer puts a message on the queue; a consumer processes it later, independently. This <strong>decouples services in time</strong>.</p>
+            <div class="queue-diagram">
+              <div class="queue-producer">
+                <div class="q-node producer-node">📦 Order Service<br/><small>(Producer)</small></div>
+                <p>Places order, drops message on queue. Doesn't wait for email!</p>
+              </div>
+              <div class="queue-middle">
+                <div class="queue-visual">
+                  <div class="queue-msg">📧 Send Email</div>
+                  <div class="queue-msg">📧 Send Email</div>
+                  <div class="queue-msg">📧 Send Email</div>
+                </div>
+                <div class="queue-label">Message Queue</div>
+              </div>
+              <div class="queue-consumer">
+                <div class="q-node consumer-node">📬 Email Service<br/><small>(Consumer)</small></div>
+                <p>Picks up messages when ready. Even if temporarily down, messages wait!</p>
+              </div>
+            </div>
+            <div class="example-tags" style="margin-top:1rem;">
+              <span class="etag">Kafka</span><span class="etag">RabbitMQ</span><span class="etag">AWS SQS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="component-item">
+          <div class="component-header">
+            <span class="component-icon">📊</span>
+            <h3>6. Monitoring and Logs</h3>
+          </div>
+          <div class="component-body">
+            <p>The <strong>nervous system</strong> of production software. Without it, you're flying blind. Good monitoring answers three questions fast:</p>
+            <div class="monitor-questions">
+              <div class="monitor-q">🔴 Is something wrong?</div>
+              <div class="monitor-q">🟡 What's wrong?</div>
+              <div class="monitor-q">🟢 Why is it wrong?</div>
+            </div>
+            <div class="monitor-types">
+              <div class="monitor-type">
+                <h5>📋 Logs</h5>
+                <p>Detailed, timestamped records of what happened. Like a ship's log — every event recorded.</p>
+                <code class="log-example">[2024-01-15 10:23:45] ERROR: Payment failed for user_id=123<br/>[2024-01-15 10:23:46] INFO: Retry attempt 1/3</code>
+              </div>
+              <div class="monitor-type">
+                <h5>📈 Metrics</h5>
+                <p>Aggregated numerical data over time — CPU%, request count, latency. Like vital signs on a patient monitor.</p>
+              </div>
+              <div class="monitor-type">
+                <h5>🚨 Alerts</h5>
+                <p>Automated notifications when metrics cross thresholds. Like a smoke alarm — you don't watch for smoke, you get notified.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 3: DATA vs COMPUTE ===== -->
+  <section class="topic-section" id="s3">
+    <div class="container">
+      <div class="section-label">Section 03</div>
+      <h2 class="section-heading">Data-Intensive vs Compute-Intensive Applications</h2>
+      <p class="section-intro">One of the most important distinctions in system design. Knowing which type your system is shapes every architectural decision.</p>
+
+      <div class="two-type-comparison">
+        <div class="type-card data-card">
+          <div class="type-header">
+            <span class="type-icon">💾</span>
+            <h3>Data-Intensive</h3>
+          </div>
+          <p class="type-tagline">Bottleneck = <strong>Volume, Velocity, or Complexity of Data</strong></p>
+          <p>The challenge is NOT how much computing power you have — it's how much data you're moving, storing, and serving.</p>
+          <h4>Key Challenges:</h4>
+          <ul>
+            <li>Storing huge amounts of data efficiently</li>
+            <li>Serving it with low latency at high throughput</li>
+            <li>Keeping data consistent across replicas/shards</li>
+            <li>Handling complex queries across large datasets</li>
+          </ul>
+          <h4>Real Examples:</h4>
+          <div class="example-tags">
+            <span class="etag">Instagram (billions of photos)</span>
+            <span class="etag">Twitter/X (timelines)</span>
+            <span class="etag">Banking (transactions)</span>
+            <span class="etag">E-commerce catalogs</span>
+          </div>
+          <h4>Solutions:</h4>
+          <div class="solution-tags">
+            <span class="stag">Caching</span>
+            <span class="stag">Replication</span>
+            <span class="stag">Sharding</span>
+            <span class="stag">CDNs</span>
+          </div>
+        </div>
+
+        <div class="vs-divider">VS</div>
+
+        <div class="type-card compute-card">
+          <div class="type-header">
+            <span class="type-icon">⚡</span>
+            <h3>Compute-Intensive</h3>
+          </div>
+          <p class="type-tagline">Bottleneck = <strong>Raw Processing Power (CPU/GPU)</strong></p>
+          <p>The challenge is the heavy mathematical operations required per unit of work — crunching numbers, not storing them.</p>
+          <h4>Key Challenges:</h4>
+          <ul>
+            <li>Heavy mathematical operations per request</li>
+            <li>Matrix multiplications, encoding algorithms</li>
+            <li>Often parallelizable across many cores</li>
+            <li>Bottleneck is compute throughput, not storage</li>
+          </ul>
+          <h4>Real Examples:</h4>
+          <div class="example-tags">
+            <span class="etag">Video Encoding (YouTube)</span>
+            <span class="etag">ML Training (GPT)</span>
+            <span class="etag">3D Rendering (Pixar)</span>
+            <span class="etag">Cryptography</span>
+          </div>
+          <h4>Solutions:</h4>
+          <div class="solution-tags">
+            <span class="stag">Worker Pools</span>
+            <span class="stag">Job Queues</span>
+            <span class="stag">GPU Clusters</span>
+            <span class="stag">Auto-scaling</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Instagram Case Study -->
+      <h3 class="subsection-heading">📸 Instagram: A Mixed System</h3>
+      <div class="instagram-case">
+        <p>Instagram is a great example showing that <strong>real systems are rarely purely one or the other</strong>.</p>
+        <div class="instagram-grid">
+          <div class="ig-part data-part">
+            <h4>💾 Data-Intensive Parts</h4>
+            <ul>
+              <li>Storing billions of photos</li>
+              <li>Follow graphs (who follows whom)</li>
+              <li>Likes, comments, metadata</li>
+              <li>Feed generation</li>
+              <li>Serving media at global scale (CDN)</li>
+            </ul>
+          </div>
+          <div class="ig-part compute-part">
+            <h4>⚡ Compute-Intensive Parts</h4>
+            <ul>
+              <li>Image resizing and filters</li>
+              <li>Video transcoding</li>
+              <li>ML models for feed ranking</li>
+              <li>Recommendation algorithms</li>
+              <li>Object detection in photos</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- CPU vs GPU -->
+      <h3 class="subsection-heading">🖥️ CPU-Bound vs GPU-Bound</h3>
+      <div class="cpu-gpu-comparison">
+        <div class="hw-card cpu-hw">
+          <h4>🧠 CPU-Bound</h4>
+          <div class="cpu-visual">
+            <div class="cpu-core">Core 1</div>
+            <div class="cpu-core">Core 2</div>
+            <div class="cpu-core">Core 3</div>
+            <div class="cpu-core">Core 4</div>
+          </div>
+          <p>A few powerful, flexible cores. Great for <strong>sequential, branch-heavy logic</strong>.</p>
+          <ul>
+            <li>General-purpose business logic</li>
+            <li>I/O orchestration</li>
+            <li>Request routing</li>
+            <li>Business rule evaluation</li>
+          </ul>
+          <p><strong>Scale by:</strong> Adding more machines</p>
+        </div>
+        <div class="hw-card gpu-hw">
+          <h4>🎮 GPU-Bound</h4>
+          <div class="gpu-visual">
+            <div class="gpu-grid">
+              <span class="g">·</span><span class="g">·</span><span class="g">·</span><span class="g">·</span><span class="g">·</span>
+              <span class="g">·</span><span class="g">·</span><span class="g">·</span><span class="g">·</span><span class="g">·</span>
+              <span class="g">·</span><span class="g">·</span><span class="g">·</span><span class="g">·</span><span class="g">·</span>
+              <span class="g">·</span><span class="g">·</span><span class="g">·</span><span class="g">·</span><span class="g">·</span>
+              <span class="g">·</span><span class="g">·</span><span class="g">·</span><span class="g">·</span><span class="g">·</span>
+            </div>
+            <p>Thousands of tiny cores</p>
+          </div>
+          <p>Thousands of small cores. Great for <strong>massively parallel, uniform operations</strong>.</p>
+          <ul>
+            <li>Matrix multiplications (ML)</li>
+            <li>Pixel processing (images)</li>
+            <li>Video encoding</li>
+            <li>Neural network layers</li>
+          </ul>
+          <p><strong>Scale by:</strong> Adding more GPU units</p>
+        </div>
+      </div>
+
+      <!-- Async Worker Pattern -->
+      <h3 class="subsection-heading">🔄 The Async Worker Pattern (Used for Both!)</h3>
+      <div class="async-flow">
+        <div class="async-step">
+          <div class="step-icon">📥</div>
+          <div class="step-text">Receive Job Request</div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="async-step">
+          <div class="step-icon">📋</div>
+          <div class="step-text">Queue the Job</div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="async-step">
+          <div class="step-icon">⚙️</div>
+          <div class="step-text">Dispatch to Worker Pool (CPU/GPU)</div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="async-step">
+          <div class="step-icon">💾</div>
+          <div class="step-text">Store Result</div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="async-step">
+          <div class="step-icon">🔔</div>
+          <div class="step-text">Notify Client</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 4: FUNCTIONAL vs NON-FUNCTIONAL ===== -->
+  <section class="topic-section alt-bg" id="s4">
+    <div class="container">
+      <div class="section-label">Section 04</div>
+      <h2 class="section-heading">Functional vs Non-Functional Requirements</h2>
+
+      <div class="req-split">
+        <div class="req-card func-req">
+          <h3>⚙️ Functional Requirements</h3>
+          <p class="req-subtitle">WHAT the system must do</p>
+          <p>These come directly from the product spec and user stories. They describe the actual features.</p>
+          <div class="req-examples">
+            <div class="req-ex">✅ Users can create a post</div>
+            <div class="req-ex">✅ Users can transfer money</div>
+            <div class="req-ex">✅ Users can search products</div>
+            <div class="req-ex">✅ Users can upload videos</div>
+          </div>
+          <div class="beginner-note mt">
+            <span>📝</span> Think of these as the <strong>menu at a restaurant</strong> — the list of dishes they serve.
+          </div>
+        </div>
+
+        <div class="req-card nonfunc-req">
+          <h3>📐 Non-Functional Requirements</h3>
+          <p class="req-subtitle">HOW WELL the system must do it</p>
+          <p>These shape the architecture <strong>more</strong> than functional requirements. Most system design interviews live here!</p>
+          <div class="req-examples nf">
+            <div class="req-ex">📈 Scalability — handle growth</div>
+            <div class="req-ex">🟢 Availability — system stays up</div>
+            <div class="req-ex">💪 Reliability — correct behavior</div>
+            <div class="req-ex">⚡ Performance — fast responses</div>
+            <div class="req-ex">🔒 Security — protect data</div>
+            <div class="req-ex">🔧 Maintainability — easy to change</div>
+            <div class="req-ex">🔍 Observability — understand internals</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- NFR Deep Dive -->
+      <h3 class="subsection-heading">🔍 Non-Functional Requirements Explained</h3>
+      <div class="nfr-grid">
+
+        <div class="nfr-card">
+          <div class="nfr-icon">📈</div>
+          <h4>Scalability</h4>
+          <p>The system's ability to handle growth — more users, more data, more traffic — <strong>without a redesign</strong>.</p>
+          <div class="nfr-example">
+            <strong>Example:</strong> WhatsApp scaled from 0 to 2 billion users. A poorly designed system would need to be rebuilt at each milestone.
+          </div>
+          <div class="nfr-how">
+            <strong>Achieved via:</strong> Horizontal scaling, partitioning, caching, load balancing
+          </div>
+        </div>
+
+        <div class="nfr-card">
+          <div class="nfr-icon">🟢</div>
+          <h4>Availability</h4>
+          <p>The percentage of time the system is operational and responsive.</p>
+          <div class="availability-table">
+            <table>
+              <tr><th>Availability</th><th>Downtime per Year</th></tr>
+              <tr><td>99%</td><td>~87 hours</td></tr>
+              <tr><td>99.9%</td><td>~8.7 hours</td></tr>
+              <tr><td>99.99%</td><td>~52 minutes</td></tr>
+              <tr class="highlight-row"><td>99.999% ("Five 9s")</td><td>~5 minutes</td></tr>
+            </table>
+          </div>
+          <div class="nfr-how"><strong>Achieved via:</strong> Redundancy, failover, no single point of failure</div>
+        </div>
+
+        <div class="nfr-card">
+          <div class="nfr-icon">💪</div>
+          <h4>Reliability</h4>
+          <p>The system does the <strong>correct thing</strong> consistently, even under failure conditions. <em>Not the same as availability!</em></p>
+          <div class="rel-vs-avail">
+            <div class="rav-item">
+              <strong>Available but Unreliable:</strong> System is UP but returns wrong data (e.g., stale bank balance)
+            </div>
+            <div class="rav-item">
+              <strong>Unavailable but Reliable:</strong> System is DOWN but never corrupts data
+            </div>
+          </div>
+        </div>
+
+        <div class="nfr-card">
+          <div class="nfr-icon">⚡</div>
+          <h4>Performance</h4>
+          <p>How fast the system responds (latency) and how much it can process (throughput).</p>
+          <div class="perf-metrics">
+            <div class="perf-m">
+              <strong>p50 (Median)</strong>: 50% of requests are faster than this. "Normal" experience.
+            </div>
+            <div class="perf-m">
+              <strong>p95</strong>: 95% of requests are faster. "Slow" experience for 5%.
+            </div>
+            <div class="perf-m">
+              <strong>p99</strong>: The worst 1% of requests. Usually the ones your angriest users experience.
+            </div>
+          </div>
+          <div class="beginner-note mt">
+            <span>⚠️</span> Always track <strong>percentiles</strong>, not averages! Averages hide painful outliers.
+          </div>
+        </div>
+
+        <div class="nfr-card">
+          <div class="nfr-icon">🔍</div>
+          <h4>Observability</h4>
+          <p>The ability to understand the internal state of a system from its <strong>external outputs</strong>.</p>
+          <div class="obs-vs-mon">
+            <div class="ovm-item">
+              <strong>Monitoring:</strong> You know in advance what could go wrong, and you set up dashboards for those. "Is CPU over 90%?"
+            </div>
+            <div class="ovm-item">
+              <strong>Observability:</strong> You have enough data (logs, metrics, traces) to <em>ask new questions</em> you didn't anticipate when debugging.
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="interview-tip">
+        <span class="tip-icon">💡</span>
+        <div>
+          <strong>Interview/Design Tip:</strong> Always state your functional requirements briefly, then spend most of your time discussing <strong>non-functional requirements and their trade-offs</strong> — that's where the real design decisions happen.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 5: DNS ===== -->
+  <section class="topic-section" id="s5">
+    <div class="container">
+      <div class="section-label">Section 05</div>
+      <h2 class="section-heading">DNS — Domain Name System</h2>
+      <p class="section-intro">Ever wondered how typing "google.com" in your browser actually connects you to Google's servers? That's DNS — the internet's phone book.</p>
+
+      <div class="beginner-note big-note">
+        <span>📖</span>
+        <div>
+          <strong>Simple Explanation:</strong> Computers communicate using IP addresses like <code>142.250.80.46</code>, not names like "google.com". DNS translates the human-friendly name into the machine-friendly IP address. Like how a phone book translates "John Smith" into a phone number.
+        </div>
+      </div>
+
+      <!-- DNS Hierarchy -->
+      <h3 class="subsection-heading">🏛️ The DNS Hierarchy</h3>
+      <div class="dns-hierarchy">
+        <div class="dns-level root-level">
+          <div class="dns-node">
+            <div class="dns-icon">🌐</div>
+            <div class="dns-title">Root Servers</div>
+            <div class="dns-desc">Top of the hierarchy. 13 logical clusters worldwide. Knows which TLD server to ask next.</div>
+          </div>
+        </div>
+        <div class="dns-connector">↓</div>
+        <div class="dns-level tld-level">
+          <div class="dns-node">
+            <div class="dns-icon">📂</div>
+            <div class="dns-title">TLD Servers</div>
+            <div class="dns-desc">Handles .com, .org, .net, .io. Knows which Nameserver manages example.com.</div>
+          </div>
+        </div>
+        <div class="dns-connector">↓</div>
+        <div class="dns-level ns-level">
+          <div class="dns-node">
+            <div class="dns-icon">📋</div>
+            <div class="dns-title">Authoritative Nameserver</div>
+            <div class="dns-desc">Holds the actual DNS records. Returns the final IP address. The source of truth for a domain.</div>
+          </div>
+        </div>
+        <div class="dns-connector">↓</div>
+        <div class="dns-level ip-level">
+          <div class="dns-node ip-node">
+            <div class="dns-icon">🏠</div>
+            <div class="dns-title">IP Address</div>
+            <div class="dns-desc">e.g., 142.250.80.46 — the actual destination your browser connects to.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DNS Resolution Step by Step -->
+      <h3 class="subsection-heading">🔄 DNS Resolution — Step by Step</h3>
+      <div class="dns-steps">
+        <div class="dns-step">
+          <div class="step-num">1</div>
+          <div class="step-content">
+            <strong>Browser Cache Check</strong>
+            <p>Has this domain been resolved recently? If yes → use cached IP. Skip all the steps below!</p>
+          </div>
+        </div>
+        <div class="dns-step">
+          <div class="step-num">2</div>
+          <div class="step-content">
+            <strong>OS Cache Check</strong>
+            <p>Same check at the operating system level. Check the local "hosts file" too.</p>
+          </div>
+        </div>
+        <div class="dns-step">
+          <div class="step-num">3</div>
+          <div class="step-content">
+            <strong>Recursive Resolver</strong>
+            <p>Your request goes to a DNS resolver (ISP or public like Google's 8.8.8.8). This resolver does the heavy lifting on your behalf.</p>
+          </div>
+        </div>
+        <div class="dns-step">
+          <div class="step-num">4</div>
+          <div class="step-content">
+            <strong>Root Server Query</strong>
+            <p>Resolver asks root server: "Where do I find .com domains?" Root replies with the TLD server address.</p>
+          </div>
+        </div>
+        <div class="dns-step">
+          <div class="step-num">5</div>
+          <div class="step-content">
+            <strong>TLD Server Query</strong>
+            <p>Resolver asks TLD server: "Who's authoritative for example.com?" TLD replies with the nameserver address.</p>
+          </div>
+        </div>
+        <div class="dns-step">
+          <div class="step-num">6</div>
+          <div class="step-content">
+            <strong>Authoritative Nameserver</strong>
+            <p>Resolver asks the nameserver: "What's the IP for www.example.com?" It replies with the actual IP!</p>
+          </div>
+        </div>
+        <div class="dns-step">
+          <div class="step-num">7</div>
+          <div class="step-content">
+            <strong>Cache and Return</strong>
+            <p>The resolver caches this result (per TTL) and returns the IP to your browser. Future requests are instant!</p>
+          </div>
+        </div>
+        <div class="dns-step">
+          <div class="step-num">8</div>
+          <div class="step-content">
+            <strong>Browser Connects</strong>
+            <p>Your browser opens a TCP connection (and TLS handshake for HTTPS) to that IP and sends the actual HTTP request.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- DNS Record Types -->
+      <h3 class="subsection-heading">📋 Common DNS Record Types</h3>
+      <div class="table-wrapper">
+        <table class="data-table">
+          <thead>
+            <tr><th>Record Type</th><th>Purpose</th><th>Example</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><code>A</code></td><td>Maps domain to IPv4 address</td><td>example.com → 93.184.216.34</td></tr>
+            <tr><td><code>AAAA</code></td><td>Maps domain to IPv6 address</td><td>example.com → 2606:2800:220:1:...</td></tr>
+            <tr><td><code>CNAME</code></td><td>Alias — maps domain to another domain</td><td>www.example.com → example.com</td></tr>
+            <tr><td><code>MX</code></td><td>Mail server for the domain</td><td>example.com → mail.example.com</td></tr>
+            <tr><td><code>TXT</code></td><td>Arbitrary text (SPF, verification)</td><td>"v=spf1 include:..."</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 6: APIs & COMMUNICATION ===== -->
+  <section class="topic-section alt-bg" id="s6">
+    <div class="container">
+      <div class="section-label">Section 06</div>
+      <h2 class="section-heading">APIs & Communication Protocols</h2>
+      <p class="section-intro">An API is a contract between two software components. Choosing the right communication protocol is crucial — different protocols are tools for different jobs.</p>
+
+      <div class="beginner-note big-note">
+        <span>🤝</span>
+        <div>
+          <strong>What is an API?</strong> Imagine ordering food at a restaurant. The menu is the API — it tells you what you can order (available requests) and what you'll get back (responses). You don't need to know how the kitchen works. The API abstracts the complexity.
+        </div>
+      </div>
+
+      <!-- Protocol Cards -->
+      <h3 class="subsection-heading">🌐 Communication Protocols</h3>
+      <div class="protocol-grid">
+
+        <div class="protocol-card rest-p">
+          <div class="protocol-badge">Most Common</div>
+          <div class="protocol-icon">🌍</div>
+          <h4>REST</h4>
+          <p class="protocol-full">Representational State Transfer</p>
+          <p>Uses standard HTTP methods (GET, POST, PUT, DELETE) with JSON payloads. Stateless, resource-based, widely understood.</p>
+          <div class="protocol-details">
+            <div class="pd-section">
+              <strong>✅ Best For:</strong>
+              <ul><li>Public APIs</li><li>CRUD-heavy apps</li><li>Broad client compatibility</li></ul>
+            </div>
+            <div class="pd-section">
+              <strong>❌ Avoid When:</strong>
+              <ul><li>Complex nested data needs</li><li>Real-time updates needed</li></ul>
+            </div>
+          </div>
+          <div class="protocol-example">
+            <code>GET /api/users/123</code>
+            <code>→ {"id": 123, "name": "Alice"}</code>
+          </div>
+        </div>
+
+        <div class="protocol-card graphql-p">
+          <div class="protocol-badge">Flexible</div>
+          <div class="protocol-icon">🕸️</div>
+          <h4>GraphQL</h4>
+          <p class="protocol-full">Query Language for APIs</p>
+          <p>Client specifies <em>exactly</em> what data it needs in a single request. Solves REST's over-fetching and under-fetching problems.</p>
+          <div class="protocol-details">
+            <div class="pd-section">
+              <strong>✅ Best For:</strong>
+              <ul><li>Complex frontends</li><li>Mobile apps (varied data needs)</li><li>Aggregating multiple services</li></ul>
+            </div>
+            <div class="pd-section">
+              <strong>❌ Avoid When:</strong>
+              <ul><li>Simple APIs</li><li>HTTP caching is critical</li></ul>
+            </div>
+          </div>
+          <div class="protocol-example">
+            <code>query { user(id: 123) { name, email } }</code>
+          </div>
+        </div>
+
+        <div class="protocol-card grpc-p">
+          <div class="protocol-badge">High Performance</div>
+          <div class="protocol-icon">⚡</div>
+          <h4>gRPC</h4>
+          <p class="protocol-full">Google Remote Procedure Call</p>
+          <p>Uses Protocol Buffers (binary) over HTTP/2. Much faster and smaller payloads than JSON. Supports streaming.</p>
+          <div class="protocol-details">
+            <div class="pd-section">
+              <strong>✅ Best For:</strong>
+              <ul><li>Internal microservice communication</li><li>Low-latency, high-throughput</li><li>Streaming data</li></ul>
+            </div>
+            <div class="pd-section">
+              <strong>❌ Avoid When:</strong>
+              <ul><li>Public browser APIs</li><li>Human readability matters</li></ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="protocol-card ws-p">
+          <div class="protocol-badge">Real-Time</div>
+          <div class="protocol-icon">🔌</div>
+          <h4>WebSockets</h4>
+          <p class="protocol-full">Persistent Full-Duplex Connection</p>
+          <p>Both client and server can push data anytime. Unlike REST (request-driven), WebSockets are event-driven — data flows both ways simultaneously.</p>
+          <div class="protocol-details">
+            <div class="pd-section">
+              <strong>✅ Best For:</strong>
+              <ul><li>Chat applications</li><li>Live notifications</li><li>Multiplayer games</li><li>Collaborative editing</li></ul>
+            </div>
+            <div class="pd-section">
+              <strong>❌ Avoid When:</strong>
+              <ul><li>Simple request/response</li></ul>
+            </div>
+          </div>
+          <div class="ws-visual">
+            <div class="ws-side">Client</div>
+            <div class="ws-middle">
+              <div class="ws-arrow up-arrow">← Data</div>
+              <div class="ws-line"></div>
+              <div class="ws-arrow down-arrow">→ Data</div>
+            </div>
+            <div class="ws-side">Server</div>
+          </div>
+        </div>
+
+        <div class="protocol-card soap-p">
+          <div class="protocol-badge">Enterprise Legacy</div>
+          <div class="protocol-icon">📜</div>
+          <h4>SOAP</h4>
+          <p class="protocol-full">Simple Object Access Protocol</p>
+          <p>Older, strict, XML-based protocol with built-in standards for security and transactions. Verbose but reliable.</p>
+          <div class="protocol-details">
+            <div class="pd-section">
+              <strong>✅ Best For:</strong>
+              <ul><li>Banking, healthcare, government</li><li>Formal contracts needed</li><li>WS-Security required</li></ul>
+            </div>
+            <div class="pd-section">
+              <strong>❌ Avoid When:</strong>
+              <ul><li>Modern web/mobile apps</li></ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Quick Comparison Table -->
+      <h3 class="subsection-heading">📊 When to Use Which Protocol</h3>
+      <div class="table-wrapper">
+        <table class="data-table">
+          <thead>
+            <tr><th>Protocol</th><th>Best For</th><th>Avoid When</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>REST</td><td>Public APIs, simple CRUD, broad compatibility</td><td>Complex nested data needs</td></tr>
+            <tr><td>SOAP</td><td>Enterprise, formal contracts, legacy integration</td><td>Modern web/mobile apps (too heavy)</td></tr>
+            <tr><td>GraphQL</td><td>Complex, varied client data needs</td><td>Simple APIs, need for HTTP caching</td></tr>
+            <tr><td>gRPC</td><td>Internal microservice communication, high performance</td><td>Public-facing browser APIs</td></tr>
+            <tr><td>WebSockets</td><td>Real-time, bidirectional, low-latency updates</td><td>Simple request/response use cases</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 7: REST DEEP DIVE ===== -->
+  <section class="topic-section" id="s7">
+    <div class="container">
+      <div class="section-label">Section 07</div>
+      <h2 class="section-heading">REST API Deep Dive</h2>
+      <p class="section-intro">REST is the backbone of the modern web. Let's understand every part of it deeply.</p>
+
+      <!-- HTTP Methods -->
+      <h3 class="subsection-heading">🔧 HTTP Methods</h3>
+      <div class="http-methods">
+        <div class="http-method get-m">
+          <div class="method-badge">GET</div>
+          <div class="method-info">
+            <strong>Retrieve a resource</strong>
+            <p>Safe (no side effects) + Idempotent (same result every time)</p>
+            <code>GET /users/123 → Returns user data</code>
+          </div>
+        </div>
+        <div class="http-method post-m">
+          <div class="method-badge">POST</div>
+          <div class="method-info">
+            <strong>Create a new resource</strong>
+            <p>NOT idempotent — calling twice creates two resources!</p>
+            <code>POST /users → Creates a new user</code>
+          </div>
+        </div>
+        <div class="http-method put-m">
+          <div class="method-badge">PUT</div>
+          <div class="method-info">
+            <strong>Replace a resource entirely</strong>
+            <p>Idempotent — same call repeated = same end state</p>
+            <code>PUT /users/123 → Replaces entire user</code>
+          </div>
+        </div>
+        <div class="http-method patch-m">
+          <div class="method-badge">PATCH</div>
+          <div class="method-info">
+            <strong>Partially update a resource</strong>
+            <p>Only updates specific fields, not the whole resource</p>
+            <code>PATCH /users/123 → Updates only email</code>
+          </div>
+        </div>
+        <div class="http-method delete-m">
+          <div class="method-badge">DELETE</div>
+          <div class="method-info">
+            <strong>Remove a resource</strong>
+            <p>Idempotent — deleting an already-deleted resource still = "it's gone"</p>
+            <code>DELETE /users/123 → Removes user</code>
+          </div>
+        </div>
+      </div>
+
+      <!-- REST Endpoints Design -->
+      <h3 class="subsection-heading">🗂️ RESTful Endpoint Design</h3>
+      <div class="endpoints-visual">
+        <div class="endpoint-group">
+          <div class="endpoint-url">/users</div>
+          <div class="endpoint-methods-list">
+            <div class="em get-tag">GET → List all users</div>
+            <div class="em post-tag">POST → Create a user</div>
+          </div>
+        </div>
+        <div class="endpoint-group">
+          <div class="endpoint-url">/users/123</div>
+          <div class="endpoint-methods-list">
+            <div class="em get-tag">GET → Get user 123</div>
+            <div class="em put-tag">PUT → Replace user 123</div>
+            <div class="em patch-tag">PATCH → Partial update user 123</div>
+            <div class="em delete-tag">DELETE → Delete user 123</div>
+          </div>
+        </div>
+        <div class="endpoint-group">
+          <div class="endpoint-url">/users/123/orders</div>
+          <div class="endpoint-methods-list">
+            <div class="em get-tag">GET → Get orders for user 123</div>
+            <div class="em post-tag">POST → Create order for user 123</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- HTTP Status Codes -->
+      <h3 class="subsection-heading">🚦 HTTP Status Codes</h3>
+      <div class="status-codes">
+        <div class="status-group">
+          <div class="status-header success-h">2xx — Success ✅</div>
+          <div class="status-item"><code>200</code> OK — Standard success</div>
+          <div class="status-item"><code>201</code> Created — Resource created (after POST)</div>
+          <div class="status-item"><code>204</code> No Content — Success, but nothing to return</div>
+        </div>
+        <div class="status-group">
+          <div class="status-header redirect-h">3xx — Redirection 🔀</div>
+          <div class="status-item"><code>301</code> Moved Permanently</div>
+          <div class="status-item"><code>304</code> Not Modified (use your cache)</div>
+        </div>
+        <div class="status-group">
+          <div class="status-header client-h">4xx — Client Error ❌</div>
+          <div class="status-item"><code>400</code> Bad Request — You sent invalid data</div>
+          <div class="status-item"><code>401</code> Unauthorized — Not logged in</div>
+          <div class="status-item"><code>403</code> Forbidden — Logged in but no permission</div>
+          <div class="status-item"><code>404</code> Not Found — Resource doesn't exist</div>
+          <div class="status-item"><code>409</code> Conflict — Data conflict (duplicate email)</div>
+          <div class="status-item"><code>429</code> Too Many Requests — Rate limited</div>
+        </div>
+        <div class="status-group">
+          <div class="status-header server-h">5xx — Server Error 🔥</div>
+          <div class="status-item"><code>500</code> Internal Server Error — Server bug</div>
+          <div class="status-item"><code>502</code> Bad Gateway — Upstream service failed</div>
+          <div class="status-item"><code>503</code> Service Unavailable — Server overloaded</div>
+          <div class="status-item"><code>504</code> Gateway Timeout — Upstream too slow</div>
+        </div>
+      </div>
+
+      <!-- API Best Practices -->
+      <h3 class="subsection-heading">✨ API Design Best Practices</h3>
+      <div class="best-practices">
+        <div class="bp-item good">✅ Use nouns, not verbs: <code>/orders</code> not <code>/getOrders</code></div>
+        <div class="bp-item good">✅ Version your API: <code>/v1/users</code> for safe evolution</div>
+        <div class="bp-item good">✅ Return proper status codes — never return 200 OK with an error body</div>
+        <div class="bp-item good">✅ Support pagination for large collections</div>
+        <div class="bp-item good">✅ Use rate limiting to prevent abuse</div>
+        <div class="bp-item good">✅ Document with OpenAPI/Swagger</div>
+        <div class="bp-item bad">❌ Don't use verbs in URLs: <code>/getUser</code>, <code>/deleteUser</code></div>
+        <div class="bp-item bad">❌ Don't return 200 OK with error messages in the body</div>
+        <div class="bp-item bad">❌ Don't expose internal implementation details in URLs</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 8: SQL DATABASES ===== -->
+  <section class="topic-section alt-bg" id="s8">
+    <div class="container">
+      <div class="section-label">Section 08</div>
+      <h2 class="section-heading">SQL Databases (Relational Databases)</h2>
+
+      <div class="beginner-note big-note">
+        <span>📊</span>
+        <div>
+          <strong>Think of a SQL database like a spreadsheet application.</strong> You have multiple sheets (tables), each with defined columns. Every row must follow the column structure. And you can look up data across sheets by referencing shared IDs (relationships).
+        </div>
+      </div>
+
+      <!-- Table Visualization -->
+      <h3 class="subsection-heading">📋 Tables, Rows, and Columns</h3>
+      <div class="sql-visual">
+        <div class="sql-table-visual">
+          <div class="sv-label">users table</div>
+          <table class="sql-demo-table">
+            <thead>
+              <tr>
+                <th>user_id (PK)</th>
+                <th>name</th>
+                <th>email</th>
+                <th>created_at</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td>Alice</td><td>alice@example.com</td><td>2024-01-01</td></tr>
+              <tr><td>2</td><td>Bob</td><td>bob@example.com</td><td>2024-01-02</td></tr>
+              <tr><td>3</td><td>Charlie</td><td>charlie@example.com</td><td>2024-01-03</td></tr>
+            </tbody>
+          </table>
+          <div class="table-labels">
+            <span class="tl col-label">↑ Column (field)</span>
+            <span class="tl row-label">← Row (record)</span>
+            <span class="tl pk-label">PK = Primary Key</span>
+          </div>
+        </div>
+
+        <div class="sql-table-visual">
+          <div class="sv-label">orders table</div>
+          <table class="sql-demo-table">
+            <thead>
+              <tr>
+                <th>order_id (PK)</th>
+                <th>user_id (FK)</th>
+                <th>amount</th>
+                <th>status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>101</td><td>1</td><td>$29.99</td><td>shipped</td></tr>
+              <tr><td>102</td><td>1</td><td>$15.00</td><td>pending</td></tr>
+              <tr><td>103</td><td>2</td><td>$99.00</td><td>delivered</td></tr>
+            </tbody>
+          </table>
+          <div class="fk-note">↑ FK links to users.user_id</div>
+        </div>
+      </div>
+
+      <!-- Relationships -->
+      <h3 class="subsection-heading">🔗 Relationship Types</h3>
+      <div class="relationships-grid">
+
+        <div class="rel-card">
+          <div class="rel-type">1 : 1</div>
+          <h4>One-to-One</h4>
+          <div class="rel-visual">
+            <div class="rel-box">User</div>
+            <div class="rel-line">——</div>
+            <div class="rel-box">Profile</div>
+          </div>
+          <p>One user has exactly one profile. One profile belongs to exactly one user.</p>
+          <div class="rel-example">e.g., user ↔ user_settings</div>
+        </div>
+
+        <div class="rel-card">
+          <div class="rel-type">1 : N</div>
+          <h4>One-to-Many</h4>
+          <div class="rel-visual">
+            <div class="rel-box">User</div>
+            <div class="rel-line">——</div>
+            <div class="rel-many">
+              <div class="rel-box small">Order 1</div>
+              <div class="rel-box small">Order 2</div>
+              <div class="rel-box small">Order N</div>
+            </div>
+          </div>
+          <p>One user can have many orders. Each order belongs to exactly one user.</p>
+          <div class="rel-example">e.g., user → orders, author → posts</div>
+        </div>
+
+        <div class="rel-card">
+          <div class="rel-type">N : N</div>
+          <h4>Many-to-Many</h4>
+          <div class="rel-visual many-many">
+            <div class="rel-col">
+              <div class="rel-box">Student A</div>
+              <div class="rel-box">Student B</div>
+            </div>
+            <div class="junction-box">Enrollments<br/>(Junction Table)</div>
+            <div class="rel-col">
+              <div class="rel-box">Math</div>
+              <div class="rel-box">Physics</div>
+            </div>
+          </div>
+          <p>Students can enroll in many courses. Courses can have many students. Requires a <strong>junction table</strong>.</p>
+          <div class="rel-example">e.g., students ↔ courses, users ↔ roles</div>
+        </div>
+
+      </div>
+
+      <!-- Joins -->
+      <h3 class="subsection-heading">🔗 Understanding Joins</h3>
+      <div class="joins-visual">
+        <div class="join-card">
+          <h4>INNER JOIN</h4>
+          <div class="join-diagram inner-join"></div>
+          <p>Only rows that have matches in <strong>both</strong> tables. Users without orders are excluded.</p>
+          <code>SELECT u.name, o.amount FROM users u INNER JOIN orders o ON u.id = o.user_id</code>
+        </div>
+        <div class="join-card">
+          <h4>LEFT JOIN</h4>
+          <div class="join-diagram left-join"></div>
+          <p>All rows from the left table, matched rows from the right (NULL if no match). Includes users with no orders.</p>
+          <code>SELECT u.name, o.amount FROM users u LEFT JOIN orders o ON u.id = o.user_id</code>
+        </div>
+        <div class="join-card">
+          <h4>FULL OUTER JOIN</h4>
+          <div class="join-diagram full-join"></div>
+          <p>All rows from both tables, matched where possible (NULLs where no match).</p>
+          <code>SELECT u.name, o.amount FROM users u FULL OUTER JOIN orders o ON u.id = o.user_id</code>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 9: NOSQL ===== -->
+  <section class="topic-section" id="s9">
+    <div class="container">
+      <div class="section-label">Section 09</div>
+      <h2 class="section-heading">NoSQL Databases</h2>
+      <p class="section-intro">As internet-scale companies (Amazon, Google, Facebook) grew, traditional relational databases hit their limits. NoSQL was born out of necessity.</p>
+
+      <h3 class="subsection-heading">❓ Why NoSQL Was Needed</h3>
+      <div class="why-nosql">
+        <div class="why-item">
+          <span class="why-icon">📏</span>
+          <div>
+            <strong>Rigid Schemas:</strong> Every row must fit the same structure. What if a product has different attributes (a book has "author", a laptop has "RAM")? SQL requires painful schema migrations.
+          </div>
+        </div>
+        <div class="why-item">
+          <span class="why-icon">📈</span>
+          <div>
+            <strong>Horizontal Scaling:</strong> Traditional SQL databases scale vertically (bigger machine). But machines have limits. You need to scale horizontally (more machines).
+          </div>
+        </div>
+        <div class="why-item">
+          <span class="why-icon">⚡</span>
+          <div>
+            <strong>High Write Throughput:</strong> Social media feeds, IoT sensor data, logs — millions of writes per second. SQL databases with complex transactions can't keep up.
+          </div>
+        </div>
+      </div>
+
+      <!-- NoSQL Types -->
+      <h3 class="subsection-heading">🗂️ Types of NoSQL Databases</h3>
+      <div class="nosql-types">
+
+        <div class="nosql-card kv-card">
+          <div class="nosql-header">
+            <span class="nosql-icon">🔑</span>
+            <h4>Key-Value Stores</h4>
+          </div>
+          <p>The simplest model — like a giant hash map. A unique key maps to a value (anything — text, JSON, binary).</p>
+          <div class="nosql-visual">
+            <div class="kv-pair"><span class="kv-key">"session:abc123"</span> → <span class="kv-val">{"user_id": 99, "role": "admin"}</span></div>
+            <div class="kv-pair"><span class="kv-key">"user:product"</span> → <span class="kv-val">{"item": "laptop", "price": 999}</span></div>
+          </div>
+          <p><strong>✅ Best for:</strong> Caching, session storage, simple lookups</p>
+          <div class="example-tags"><span class="etag">Redis</span><span class="etag">DynamoDB</span><span class="etag">Memcached</span></div>
+        </div>
+
+        <div class="nosql-card doc-card">
+          <div class="nosql-header">
+            <span class="nosql-icon">📄</span>
+            <h4>Document Databases</h4>
+          </div>
+          <p>Stores semi-structured data as documents (JSON/BSON). Each document can have different fields — great for varied data.</p>
+          <div class="nosql-visual">
+            <div class="doc-example">
+              <div class="doc-brace">{</div>
+              <div class="doc-field">  "_id": "user_123",</div>
+              <div class="doc-field">  "name": "Alice",</div>
+              <div class="doc-field">  "tags": ["premium", "verified"],</div>
+              <div class="doc-field">  "address": { "city": "NYC" }</div>
+              <div class="doc-brace">}</div>
+            </div>
+          </div>
+          <p><strong>✅ Best for:</strong> Content management, catalogs, user profiles</p>
+          <div class="example-tags"><span class="etag">MongoDB</span><span class="etag">Couchbase</span></div>
+        </div>
+
+        <div class="nosql-card graph-card">
+          <div class="nosql-header">
+            <span class="nosql-icon">🕸️</span>
+            <h4>Graph Databases</h4>
+          </div>
+          <p>Optimized for densely connected data. Nodes (entities) and edges (relationships). Traversing relationships is native and fast.</p>
+          <div class="nosql-visual graph-visual">
+            <div class="graph-node gn1">Alice</div>
+            <div class="graph-edge">→ FRIENDS →</div>
+            <div class="graph-node gn2">Bob</div>
+            <div class="graph-edge2">↓ LIKES ↓</div>
+            <div class="graph-node gn3">Post</div>
+          </div>
+          <p><strong>✅ Best for:</strong> Social networks, recommendations, fraud detection</p>
+          <div class="example-tags"><span class="etag">Neo4j</span><span class="etag">Amazon Neptune</span></div>
+        </div>
+
+        <div class="nosql-card col-card">
+          <div class="nosql-header">
+            <span class="nosql-icon">📊</span>
+            <h4>Columnar Databases</h4>
+          </div>
+          <p>Stores data by column instead of row. When you only need a few columns from millions of rows, this is dramatically faster — it doesn't read the whole row.</p>
+          <div class="nosql-visual">
+            <div class="col-visual">
+              <div class="col-label">Row Storage (Traditional):</div>
+              <div class="row-storage">
+                <span class="row-cell">1 Alice 30</span>
+                <span class="row-cell">2 Bob 25</span>
+                <span class="row-cell">3 Carol 35</span>
+              </div>
+              <div class="col-label">Column Storage:</div>
+              <div class="col-storage">
+                <span class="col-cell-id">IDs: 1,2,3</span>
+                <span class="col-cell-name">Names: Alice,Bob,Carol</span>
+                <span class="col-cell-age">Ages: 30,25,35</span>
+              </div>
+            </div>
+          </div>
+          <p><strong>✅ Best for:</strong> Analytics, time-series data, write-heavy workloads at massive scale</p>
+          <div class="example-tags"><span class="etag">Cassandra</span><span class="etag">HBase</span><span class="etag">ClickHouse</span></div>
+        </div>
+
+      </div>
+
+      <!-- SQL vs NoSQL -->
+      <h3 class="subsection-heading">⚖️ SQL vs NoSQL — The Full Comparison</h3>
+      <div class="table-wrapper">
+        <table class="data-table">
+          <thead>
+            <tr><th>Aspect</th><th>SQL</th><th>NoSQL</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Schema</td><td>Fixed, strict — all rows must match</td><td>Flexible, dynamic — each doc can differ</td></tr>
+            <tr><td>Scaling</td><td>Vertical (mostly), harder to shard</td><td>Horizontal by design</td></tr>
+            <tr><td>Consistency</td><td>Strong (ACID transactions)</td><td>Often eventual (BASE model)</td></tr>
+            <tr><td>Relationships</td><td>Native joins between tables</td><td>Denormalized/embedded, or graph-native</td></tr>
+            <tr><td>Best For</td><td>Transactional, structured data, banking</td><td>Massive scale, flexible/unstructured data</td></tr>
+            <tr><td>Query Language</td><td>SQL — standardized, powerful</td><td>Varies by database</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 10: CACHING ===== -->
+  <section class="topic-section alt-bg" id="s10">
+    <div class="container">
+      <div class="section-label">Section 10</div>
+      <h2 class="section-heading">Caching</h2>
+
+      <div class="beginner-note big-note">
+        <span>🧠</span>
+        <div>
+          <strong>Real-Life Analogy:</strong> Imagine you're a student who needs a calculator. Instead of walking to the supply room every time (database), you keep one on your desk (cache). First time is slow, every time after is instant. That's caching.
+        </div>
+      </div>
+
+      <!-- Cache Hit vs Miss -->
+      <h3 class="subsection-heading">🎯 Cache Hit vs Cache Miss</h3>
+      <div class="cache-flow">
+        <div class="cache-scenario hit-scenario">
+          <div class="cs-title">🟢 Cache HIT (Fast Path)</div>
+          <div class="cs-flow">
+            <div class="cs-step">Client requests data</div>
+            <div class="cs-arrow">→</div>
+            <div class="cs-step highlight-step">Cache has it! ✅</div>
+            <div class="cs-arrow">→</div>
+            <div class="cs-step">Return to client (< 1ms!)</div>
+          </div>
+        </div>
+        <div class="cache-scenario miss-scenario">
+          <div class="cs-title">🔴 Cache MISS (Slow Path)</div>
+          <div class="cs-flow">
+            <div class="cs-step">Client requests data</div>
+            <div class="cs-arrow">→</div>
+            <div class="cs-step miss-step">Cache misses ❌</div>
+            <div class="cs-arrow">→</div>
+            <div class="cs-step">Fetch from DB (~10-100ms)</div>
+            <div class="cs-arrow">→</div>
+            <div class="cs-step">Store in cache</div>
+            <div class="cs-arrow">→</div>
+            <div class="cs-step">Return to client</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Caching Strategies -->
+      <h3 class="subsection-heading">📐 Caching Strategies</h3>
+      <div class="cache-strategies">
+
+        <div class="cs-card">
+          <h4>Read-Through Cache</h4>
+          <div class="cs-diagram">
+            <div class="csd-step">App</div>
+            <div class="csd-arrow">→ always →</div>
+            <div class="csd-step highlight">Cache</div>
+            <div class="csd-arrow">→ on miss →</div>
+            <div class="csd-step">DB</div>
+          </div>
+          <p>App always talks to the cache. On a miss, the <strong>cache itself</strong> fetches from DB, stores it, returns it.</p>
+          <div class="strategy-pros-cons">
+            <span class="pro">✅ Simple app code</span>
+            <span class="con">❌ First request always slow (cold start)</span>
+          </div>
+        </div>
+
+        <div class="cs-card">
+          <h4>Write-Through Cache</h4>
+          <div class="cs-diagram">
+            <div class="csd-step">App Write</div>
+            <div class="csd-arrow">→</div>
+            <div class="csd-step highlight">Cache</div>
+            <div class="csd-arrow">→ sync →</div>
+            <div class="csd-step">DB</div>
+          </div>
+          <p>Writes go to cache first, which <strong>synchronously</strong> writes to DB too. Keeps them in sync.</p>
+          <div class="strategy-pros-cons">
+            <span class="pro">✅ Cache always fresh</span>
+            <span class="con">❌ Adds write latency</span>
+          </div>
+        </div>
+
+        <div class="cs-card">
+          <h4>Write-Around Cache</h4>
+          <div class="cs-diagram">
+            <div class="csd-step">App Write</div>
+            <div class="csd-arrow">→ bypasses →</div>
+            <div class="csd-step">DB (directly)</div>
+          </div>
+          <p>Writes go directly to DB, bypassing cache. Cache only populated on reads.</p>
+          <div class="strategy-pros-cons">
+            <span class="pro">✅ Good for infrequent reads</span>
+            <span class="con">❌ Next read will miss</span>
+          </div>
+        </div>
+
+        <div class="cs-card">
+          <h4>Write-Back Cache</h4>
+          <div class="cs-diagram">
+            <div class="csd-step">App Write</div>
+            <div class="csd-arrow">→</div>
+            <div class="csd-step highlight">Cache</div>
+            <div class="csd-arrow">→ async later →</div>
+            <div class="csd-step">DB</div>
+          </div>
+          <p>Writes go to cache first, DB updated <strong>asynchronously</strong> later. Super fast writes.</p>
+          <div class="strategy-pros-cons">
+            <span class="pro">✅ Very fast writes</span>
+            <span class="con">❌ Risk data loss if cache crashes!</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Eviction Policies -->
+      <h3 class="subsection-heading">🗑️ Cache Eviction Policies</h3>
+      <p>When the cache is full, which entry gets removed to make room for a new one?</p>
+      <div class="eviction-cards">
+        <div class="eviction-card lru">
+          <h4>LRU</h4>
+          <p>Least Recently Used</p>
+          <p>Evict the item not accessed for the longest time.</p>
+          <div class="ev-badge popular-badge">Most Common</div>
+        </div>
+        <div class="eviction-card lfu">
+          <h4>LFU</h4>
+          <p>Least Frequently Used</p>
+          <p>Evict the item accessed the fewest times overall.</p>
+        </div>
+        <div class="eviction-card fifo">
+          <h4>FIFO</h4>
+          <p>First In, First Out</p>
+          <p>Evict the oldest inserted item, regardless of usage.</p>
+        </div>
+        <div class="eviction-card mru">
+          <h4>MRU</h4>
+          <p>Most Recently Used</p>
+          <p>Evict the most recently used item (niche use cases).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 11: LOAD BALANCER ===== -->
+  <section class="topic-section" id="s11">
+    <div class="container">
+      <div class="section-label">Section 11</div>
+      <h2 class="section-heading">Load Balancer</h2>
+
+      <div class="beginner-note big-note">
+        <span>🏪</span>
+        <div>
+          <strong>Think of it like a grocery store:</strong> If a store has 10 checkout lanes, a load balancer is the person at the front who directs you to "Lane 3 is open!" instead of everyone rushing to Lane 1.
+        </div>
+      </div>
+
+      <!-- LB Algorithms -->
+      <h3 class="subsection-heading">🔄 Load Balancing Algorithms</h3>
+      <div class="lb-algorithms">
+
+        <div class="lba-card">
+          <div class="lba-header">
+            <span class="lba-icon">🔄</span>
+            <h4>Round Robin</h4>
+          </div>
+          <div class="rr-visual">
+            <div class="rr-requests">
+              <span class="rr-req">Req 1 →</span>
+              <span class="rr-req">Req 2 →</span>
+              <span class="rr-req">Req 3 →</span>
+              <span class="rr-req">Req 4 →</span>
+              <span class="rr-req">Req 5 →</span>
+              <span class="rr-req">Req 6 →</span>
+            </div>
+            <div class="rr-servers">
+              <div class="rr-server">S1 (1,4)</div>
+              <div class="rr-server">S2 (2,5)</div>
+              <div class="rr-server">S3 (3,6)</div>
+            </div>
+          </div>
+          <p>Requests distributed sequentially in a loop. Simple, works when all servers have equal capacity.</p>
+        </div>
+
+        <div class="lba-card">
+          <div class="lba-header">
+            <span class="lba-icon">📉</span>
+            <h4>Least Connections</h4>
+          </div>
+          <div class="lc-visual">
+            <div class="lc-server">Server A<br/><div class="lc-bar" style="width:80%">8 conns</div></div>
+            <div class="lc-server selected">Server B ←<br/><div class="lc-bar" style="width:20%">2 conns</div></div>
+            <div class="lc-server">Server C<br/><div class="lc-bar" style="width:50%">5 conns</div></div>
+          </div>
+          <p>Routes to the server with <em>fewest active connections</em>. Better when requests have variable processing time.</p>
+        </div>
+
+        <div class="lba-card">
+          <div class="lba-header">
+            <span class="lba-icon">⚖️</span>
+            <h4>Weighted Round Robin</h4>
+          </div>
+          <p>Like round robin, but more powerful servers get proportionally more requests.</p>
+          <div class="weight-visual">
+            <div class="wv-server">Server A (weight=3) → 3 out of 6 requests</div>
+            <div class="wv-server">Server B (weight=2) → 2 out of 6 requests</div>
+            <div class="wv-server">Server C (weight=1) → 1 out of 6 requests</div>
+          </div>
+        </div>
+
+        <div class="lba-card">
+          <div class="lba-header">
+            <span class="lba-icon">#️⃣</span>
+            <h4>IP Hash</h4>
+          </div>
+          <p>Client's IP address is hashed → always routes to the same server. Great for "sticky sessions" without shared session storage.</p>
+          <code class="hash-example">hash(192.168.1.100) % 3 = Server 2 (always)</code>
+          <p class="mt-sm"><strong>Use case:</strong> Shopping cart stored on server memory needs same-server routing.</p>
+        </div>
+
+        <div class="lba-card">
+          <div class="lba-header">
+            <span class="lba-icon">🌍</span>
+            <h4>Geo-Based Routing</h4>
+          </div>
+          <p>Routes requests to the server/data center <em>geographically closest</em> to the client, reducing latency.</p>
+          <div class="geo-visual">
+            <div class="geo-user">👤 User in India</div>
+            <div class="geo-arrow">→</div>
+            <div class="geo-dc">🏢 Asia-Pacific DC</div>
+            <div class="geo-note">(instead of US data center)</div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Health Checks -->
+      <h3 class="subsection-heading">❤️ Health Checks</h3>
+      <div class="health-check-visual">
+        <div class="hc-lb">⚖️ Load Balancer</div>
+        <div class="hc-checks">
+          <div class="hc-arrow">→ GET /health every 5s →</div>
+        </div>
+        <div class="hc-servers">
+          <div class="hc-server healthy">🟢 Server A<br/><small>200 OK → In rotation</small></div>
+          <div class="hc-server unhealthy">🔴 Server B<br/><small>Timeout → REMOVED from rotation</small></div>
+          <div class="hc-server healthy">🟢 Server C<br/><small>200 OK → In rotation</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 12: REPLICATION ===== -->
+  <section class="topic-section alt-bg" id="s12">
+    <div class="container">
+      <div class="section-label">Section 12</div>
+      <h2 class="section-heading">Replication</h2>
+      <p class="section-intro">Replication means keeping copies of the same data on multiple machines — for availability and read scalability. If one machine dies, you still have your data.</p>
+
+      <div class="replication-types">
+
+        <div class="rep-card">
+          <h3>👑 Single Leader Replication</h3>
+          <div class="rep-diagram single-leader">
+            <div class="rep-node leader-node">Leader<br/>(Primary)<br/>📝 Reads + Writes</div>
+            <div class="rep-arrows">
+              <div class="rep-arrow">→</div>
+              <div class="rep-arrow">→</div>
+            </div>
+            <div class="rep-followers">
+              <div class="rep-node follower-node">Follower 1<br/>📖 Reads only</div>
+              <div class="rep-node follower-node">Follower 2<br/>📖 Reads only</div>
+            </div>
+          </div>
+          <p>One node accepts all writes. Changes propagate to followers which serve reads.</p>
+          <div class="rep-pros-cons">
+            <span class="pro">✅ Simple, widely used</span>
+            <span class="con">❌ Leader is single point of failure for writes</span>
+          </div>
+          <div class="example-tags"><span class="etag">Traditional MySQL/Postgres</span></div>
+        </div>
+
+        <div class="rep-card">
+          <h3>👥 Multi-Leader Replication</h3>
+          <div class="rep-diagram multi-leader">
+            <div class="rep-node leader-node">Leader 1<br/>(NYC) 📝</div>
+            <div class="rep-sync">⟺ sync ⟺</div>
+            <div class="rep-node leader-node">Leader 2<br/>(London) 📝</div>
+          </div>
+          <p>Multiple nodes accept writes independently. Useful for multi-datacenter setups (low write latency per region).</p>
+          <div class="rep-pros-cons">
+            <span class="pro">✅ Low latency across regions</span>
+            <span class="con">❌ Write conflicts possible! Needs conflict resolution</span>
+          </div>
+        </div>
+
+        <div class="rep-card">
+          <h3>🌐 Leaderless Replication</h3>
+          <div class="rep-diagram leaderless">
+            <div class="rep-node any-node">Node 1</div>
+            <div class="rep-node any-node">Node 2</div>
+            <div class="rep-node any-node">Node 3</div>
+            <div class="quorum-note">Write to 2/3 = success (Quorum!)</div>
+          </div>
+          <p>No single leader. Clients write to multiple replicas directly. Reads query multiple replicas and take the most recent.</p>
+          <div class="rep-pros-cons">
+            <span class="pro">✅ Highly available, no single point of failure</span>
+            <span class="con">❌ Consistency requires careful quorum management</span>
+          </div>
+          <div class="example-tags"><span class="etag">Cassandra</span><span class="etag">Amazon Dynamo</span></div>
+        </div>
+
+      </div>
+
+      <!-- Sync vs Async -->
+      <h3 class="subsection-heading">⏱️ Synchronous vs Asynchronous Replication</h3>
+      <div class="sync-async-compare">
+        <div class="sa-card sync-sa">
+          <h4>🔒 Synchronous</h4>
+          <div class="sa-flow">
+            <div class="sa-step">Client writes</div>
+            <div class="sa-arrow">→</div>
+            <div class="sa-step">Leader writes</div>
+            <div class="sa-arrow">→</div>
+            <div class="sa-step">Replica confirms</div>
+            <div class="sa-arrow">→</div>
+            <div class="sa-step">Leader responds ✅</div>
+          </div>
+          <p>Leader <strong>waits</strong> for replica confirmation before responding.</p>
+          <div class="sa-tradeoff">
+            <span class="pro">✅ No data loss if leader fails</span>
+            <span class="con">❌ Slower writes, blocks on slow replica</span>
+          </div>
+        </div>
+        <div class="sa-card async-sa">
+          <h4>⚡ Asynchronous</h4>
+          <div class="sa-flow">
+            <div class="sa-step">Client writes</div>
+            <div class="sa-arrow">→</div>
+            <div class="sa-step">Leader writes + responds ✅</div>
+            <div class="sa-arrow">→</div>
+            <div class="sa-step">Replica catches up (later)</div>
+          </div>
+          <p>Leader responds immediately, replicas catch up asynchronously.</p>
+          <div class="sa-tradeoff">
+            <span class="pro">✅ Fast writes</span>
+            <span class="con">❌ Leader crash before replica sync = data loss!</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quorum -->
+      <h3 class="subsection-heading">🗳️ Quorum Explained</h3>
+      <div class="quorum-explainer">
+        <div class="quorum-formula">
+          <span class="qf-part">W</span>
+          <span class="qf-plus">+</span>
+          <span class="qf-part">R</span>
+          <span class="qf-gt">&gt;</span>
+          <span class="qf-part">N</span>
+        </div>
+        <div class="quorum-legend">
+          <div class="ql-item"><strong>N</strong> = Total number of replicas</div>
+          <div class="ql-item"><strong>W</strong> = Number of replicas that must acknowledge a write</div>
+          <div class="ql-item"><strong>R</strong> = Number of replicas that must respond to a read</div>
+        </div>
+        <p>If this inequality holds, reads are <strong>guaranteed</strong> to see the most recent write because the read and write sets must overlap by at least one replica.</p>
+        <div class="quorum-example">
+          <strong>Example:</strong> N=3, W=2, R=2 → 2+2 &gt; 3 ✅ Strong consistency guaranteed!<br/>
+          The read set (2 nodes) and write set (2 nodes) must share at least 1 node with fresh data.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 13: SHARDING ===== -->
+  <section class="topic-section" id="s13">
+    <div class="container">
+      <div class="section-label">Section 13</div>
+      <h2 class="section-heading">Partitioning (Sharding)</h2>
+
+      <div class="beginner-note big-note">
+        <span>📚</span>
+        <div>
+          <strong>Library Analogy:</strong> If you have 10 million books in one library, it becomes impossible to manage. Sharding is like splitting that library into multiple branches — Branch A has A-M, Branch B has N-Z. Now each branch is manageable, and you can find books faster.
+        </div>
+      </div>
+
+      <p class="section-intro">Partitioning splits a large dataset across multiple machines so no single machine holds (or serves) all the data. This is how you scale writes and storage horizontally.</p>
+
+      <h3 class="subsection-heading">🔢 Partition Strategies</h3>
+      <div class="shard-strategies">
+
+        <div class="shard-card">
+          <h4>📏 Range Partitioning</h4>
+          <div class="shard-visual range-visual">
+            <div class="shard-box">Shard 1<br/><small>Users A → M</small></div>
+            <div class="shard-box">Shard 2<br/><small>Users N → Z</small></div>
+          </div>
+          <p>Data split based on ranges of a key value.</p>
+          <div class="shard-pros-cons">
+            <span class="pro">✅ Great for range queries (e.g., "all orders from Jan")</span>
+            <span class="con">❌ Risk of hotspots if data isn't evenly distributed (e.g., all new users have sequential IDs → shard 2 overloaded)</span>
+          </div>
+        </div>
+
+        <div class="shard-card">
+          <h4>#️⃣ Hash Partitioning</h4>
+          <div class="shard-visual hash-visual">
+            <div class="hash-key">user_id=123 → hash() → 42 % 3 = 0</div>
+            <div class="hash-result">
+              <div class="shard-box selected-shard">Shard 0 ← goes here</div>
+              <div class="shard-box">Shard 1</div>
+              <div class="shard-box">Shard 2</div>
+            </div>
+          </div>
+          <p>The key is hashed. The hash determines which shard the data goes to.</p>
+          <div class="shard-pros-cons">
+            <span class="pro">✅ Distributes data very evenly</span>
+            <span class="con">❌ Range queries become inefficient (scattered across shards)</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Hotspots -->
+      <h3 class="subsection-heading">🔥 Hotspots — The Real Danger</h3>
+      <div class="hotspot-visual">
+        <div class="hs-normal">
+          <div class="hs-title">Normal Distribution ✅</div>
+          <div class="hs-shards">
+            <div class="hs-shard" style="height:60px">Shard 1<br/><small>avg</small></div>
+            <div class="hs-shard" style="height:55px">Shard 2<br/><small>avg</small></div>
+            <div class="hs-shard" style="height:65px">Shard 3<br/><small>avg</small></div>
+          </div>
+        </div>
+        <div class="hs-hot">
+          <div class="hs-title">Hotspot Problem 🔥</div>
+          <div class="hs-shards">
+            <div class="hs-shard hot-shard" style="height:150px">Shard 1<br/><small>🔥 Overloaded!</small><br/><small>(Celebrity account)</small></div>
+            <div class="hs-shard" style="height:30px">Shard 2<br/><small>low</small></div>
+            <div class="hs-shard" style="height:30px">Shard 3<br/><small>low</small></div>
+          </div>
+        </div>
+      </div>
+      <div class="hotspot-solutions">
+        <strong>Mitigation strategies:</strong>
+        <ul>
+          <li>Add randomness/salting to keys to distribute hot data</li>
+          <li>Use better hash distribution (consistent hashing)</li>
+          <li>Split hot partitions further</li>
+          <li>Cache hot data separately (CDN for celebrities' posts)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 14: CAP THEOREM ===== -->
+  <section class="topic-section alt-bg" id="s14">
+    <div class="container">
+      <div class="section-label">Section 14</div>
+      <h2 class="section-heading">CAP Theorem</h2>
+      <p class="section-intro">One of the most fundamental concepts in distributed systems. In the face of a network partition, you can only choose two of three properties.</p>
+
+      <!-- CAP Triangle -->
+      <div class="cap-triangle-section">
+        <div class="cap-triangle">
+          <div class="cap-vertex cap-c">
+            <div class="cap-letter">C</div>
+            <div class="cap-name">Consistency</div>
+            <div class="cap-desc">Every read gets the most recent write (or an error)</div>
+          </div>
+          <div class="cap-vertex cap-a">
+            <div class="cap-letter">A</div>
+            <div class="cap-name">Availability</div>
+            <div class="cap-desc">Every request gets a response (may not be latest data)</div>
+          </div>
+          <div class="cap-vertex cap-p">
+            <div class="cap-letter">P</div>
+            <div class="cap-name">Partition Tolerance</div>
+            <div class="cap-desc">System continues operating despite network failures</div>
+          </div>
+        </div>
+        <div class="cap-note">
+          <strong>⚠️ The Key Insight:</strong> Network partitions <em>will</em> happen in any real distributed system. So <strong>P is non-negotiable</strong>. The real choice is between <strong>C and A</strong> when a partition occurs.
+        </div>
+      </div>
+
+      <!-- CP vs AP -->
+      <h3 class="subsection-heading">🎯 CP vs AP Systems</h3>
+      <div class="cap-systems">
+        <div class="cap-sys cp-sys">
+          <h4>CP Systems (Consistency + Partition Tolerance)</h4>
+          <div class="cap-sys-icon">🔒</div>
+          <p>When a network partition occurs, the system <strong>refuses to respond</strong> (or returns an error) rather than return stale/inconsistent data.</p>
+          <div class="cap-behavior">
+            <strong>During a Partition:</strong>
+            <div class="behavior-box">
+              <div class="b-step">Node B can't reach Node A</div>
+              <div class="b-arrow">→</div>
+              <div class="b-step">Node B returns ERROR or waits</div>
+              <div class="b-result">No stale data served, but may be unavailable</div>
+            </div>
+          </div>
+          <div class="example-tags">
+            <span class="etag">HBase</span>
+            <span class="etag">ZooKeeper</span>
+            <span class="etag">Traditional RDBMS</span>
+            <span class="etag">MongoDB (certain configs)</span>
+          </div>
+          <p><strong>✅ Use when:</strong> Banking, financial transactions — data must be correct, not just available.</p>
+        </div>
+
+        <div class="cap-sys ap-sys">
+          <h4>AP Systems (Availability + Partition Tolerance)</h4>
+          <div class="cap-sys-icon">🌊</div>
+          <p>When a network partition occurs, the system <strong>still responds</strong> — even if the data might be slightly stale.</p>
+          <div class="cap-behavior">
+            <strong>During a Partition:</strong>
+            <div class="behavior-box">
+              <div class="b-step">Node B can't reach Node A</div>
+              <div class="b-arrow">→</div>
+              <div class="b-step">Node B serves its own (possibly stale) data</div>
+              <div class="b-result">Always available, but may have stale data</div>
+            </div>
+          </div>
+          <div class="example-tags">
+            <span class="etag">Cassandra</span>
+            <span class="etag">DynamoDB</span>
+            <span class="etag">CouchDB</span>
+          </div>
+          <p><strong>✅ Use when:</strong> Social feeds, shopping carts — slightly stale data is acceptable, uptime is critical.</p>
+        </div>
+      </div>
+
+      <div class="cap-nuance">
+        <strong>Important Nuance:</strong> CAP only applies <em>during</em> a network partition. Most of the time, when there's no partition, a well-designed system offers both consistency and availability. This is why many modern systems offer "tunable consistency" — Cassandra lets you choose consistency level per query.
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 15: MESSAGE QUEUES ===== -->
+  <section class="topic-section" id="s15">
+    <div class="container">
+      <div class="section-label">Section 15</div>
+      <h2 class="section-heading">Message Queues</h2>
+
+      <!-- Sync vs Async -->
+      <h3 class="subsection-heading">⏱️ Synchronous vs Asynchronous Processing</h3>
+      <div class="mq-compare">
+        <div class="mq-card sync-mq">
+          <h4>Synchronous (Blocking)</h4>
+          <div class="mq-flow">
+            <div class="mq-step">Client: "Place order"</div>
+            <div class="mq-wait">⏳ Waiting... waiting...</div>
+            <div class="mq-step">Server: process order</div>
+            <div class="mq-step">Server: send email</div>
+            <div class="mq-step">Server: update inventory</div>
+            <div class="mq-step">Client: "Order placed!" (5 seconds later)</div>
+          </div>
+          <p>Caller waits for the full operation to complete. Simple, but couples services — if email service is slow, the whole order placement is slow.</p>
+        </div>
+        <div class="mq-card async-mq">
+          <h4>Asynchronous (Non-Blocking)</h4>
+          <div class="mq-flow">
+            <div class="mq-step">Client: "Place order"</div>
+            <div class="mq-step fast">Server: saves order, drops messages on queue</div>
+            <div class="mq-step fast">Client: "Order placed!" (&lt;100ms)</div>
+            <div class="mq-step delayed">Queue → Email Service: sends email (1 min later)</div>
+            <div class="mq-step delayed">Queue → Inventory Service: updates stock (2 min later)</div>
+          </div>
+          <p>Caller fires and moves on. Services process independently. Email service being down doesn't affect order placement!</p>
+        </div>
+      </div>
+
+      <!-- Queue Types -->
+      <h3 class="subsection-heading">📦 Queue Types</h3>
+      <div class="queue-types">
+        <div class="qt-card">
+          <h4>📋 FIFO Queue</h4>
+          <div class="fifo-visual">
+            <div class="fifo-in">IN ↓</div>
+            <div class="fifo-queue">
+              <div class="fq-item">Msg 3 (newest)</div>
+              <div class="fq-item">Msg 2</div>
+              <div class="fq-item">Msg 1 (oldest)</div>
+            </div>
+            <div class="fifo-out">OUT → Msg 1 first</div>
+          </div>
+          <p>Messages processed in exact order received. Critical when order matters (bank transactions, log processing).</p>
+        </div>
+        <div class="qt-card">
+          <h4>⭐ Priority Queue</h4>
+          <div class="pq-visual">
+            <div class="pq-item high-pri">🔴 HIGH: Critical Alert</div>
+            <div class="pq-item high-pri">🔴 HIGH: Payment Error</div>
+            <div class="pq-item med-pri">🟡 MED: New Signup</div>
+            <div class="pq-item low-pri">🟢 LOW: Newsletter Email</div>
+          </div>
+          <p>Messages processed by priority, not arrival time. A free-tier task waits while a paid user's task gets processed immediately.</p>
+        </div>
+      </div>
+
+      <!-- Pub/Sub -->
+      <h3 class="subsection-heading">📢 Pub/Sub (Publish-Subscribe)</h3>
+      <div class="pubsub-visual">
+        <div class="pub-side">
+          <div class="pub-producer">📦 Order Service<br/>(Publisher)</div>
+          <div class="pub-arrow">→ publishes to →</div>
+        </div>
+        <div class="topic-center">
+          <div class="topic-box">📨 Topic:<br/>"order.placed"</div>
+        </div>
+        <div class="sub-side">
+          <div class="sub-arrow">→ each subscriber gets a copy →</div>
+          <div class="subscribers">
+            <div class="sub-node">📬 Email Service</div>
+            <div class="sub-node">📊 Analytics Service</div>
+            <div class="sub-node">🏭 Inventory Service</div>
+            <div class="sub-node">🎁 Loyalty Service</div>
+          </div>
+        </div>
+      </div>
+      <div class="vs-traditional">
+        <div class="vst-item"><strong>Traditional Queue:</strong> 1 message → 1 consumer</div>
+        <div class="vst-arrow">vs</div>
+        <div class="vst-item"><strong>Pub/Sub:</strong> 1 message → ALL subscribers (fan-out)</div>
+      </div>
+
+      <!-- Push vs Pull -->
+      <h3 class="subsection-heading">🔄 Push vs Pull Model</h3>
+      <div class="push-pull-compare">
+        <div class="pp-card push-pp">
+          <h4>Push Model</h4>
+          <div class="pp-visual">
+            <div class="pp-broker">Broker</div>
+            <div class="pp-arrow">→ sends data proactively →</div>
+            <div class="pp-consumer">Consumer</div>
+          </div>
+          <p>The broker actively sends messages to consumers as they arrive. Lower latency, but can overwhelm slow consumers.</p>
+        </div>
+        <div class="pp-card pull-pp">
+          <h4>Pull Model (Kafka uses this)</h4>
+          <div class="pp-visual">
+            <div class="pp-consumer">Consumer</div>
+            <div class="pp-arrow">→ polls when ready →</div>
+            <div class="pp-broker">Broker</div>
+          </div>
+          <p>Consumers request messages when ready to process. Gives consumers control over their own load (backpressure-friendly).</p>
+        </div>
+      </div>
+
+      <!-- Poison Messages & Duplicates -->
+      <h3 class="subsection-heading">🐛 Poison Messages & Duplicate Handling</h3>
+      <div class="edge-cases">
+        <div class="ec-card">
+          <h4>☠️ Poison Messages</h4>
+          <p>Messages that <em>always</em> fail to process (malformed data, bug in consumer). Without protection, they block the queue forever.</p>
+          <div class="ec-solution">
+            <strong>Solution: Dead Letter Queue (DLQ)</strong>
+            <div class="dlq-visual">
+              <div class="dlq-step">Message fails</div>
+              <div class="dlq-arrow">→</div>
+              <div class="dlq-step">Retry 1... Retry 2... Retry 3...</div>
+              <div class="dlq-arrow">→</div>
+              <div class="dlq-step dlq-dest">Dead Letter Queue ☠️<br/><small>For manual inspection</small></div>
+            </div>
+          </div>
+        </div>
+        <div class="ec-card">
+          <h4>♻️ Duplicate Messages</h4>
+          <p>Distributed systems often provide "at-least-once" delivery — same message might arrive twice (retry after consumer crash before ack).</p>
+          <div class="ec-solution">
+            <strong>Solution: Idempotent Consumers</strong>
+            <p>Design consumers so processing the same message twice = same result as processing it once.</p>
+            <code>if message_id already processed → skip it</code>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 16: FAULT TOLERANCE ===== -->
+  <section class="topic-section alt-bg" id="s16">
+    <div class="container">
+      <div class="section-label">Section 16</div>
+      <h2 class="section-heading">Fault Tolerance</h2>
+      <p class="section-intro">The ability of a system to continue operating correctly even when parts of it fail. Murphy's Law applies doubly in distributed systems: if something can fail, it will fail.</p>
+
+      <h3 class="subsection-heading">💥 Types of Failures</h3>
+      <div class="fault-types">
+
+        <div class="fault-card hw-fault">
+          <div class="fault-icon">🖥️</div>
+          <h4>Hardware Failures</h4>
+          <p>Disks fail (they always eventually do), servers crash, network cards die, entire data centers lose power.</p>
+          <div class="fault-stats">
+            <strong>Real stat:</strong> At Google scale, thousands of hard drives fail every day — it's completely normal. Systems are designed to handle this without human intervention.
+          </div>
+          <div class="fault-mitigations">
+            <strong>Mitigations:</strong>
+            <ul>
+              <li>RAID (redundant disks)</li>
+              <li>Replicated servers across availability zones</li>
+              <li>Multi-region deployments</li>
+              <li>Automated failover</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="fault-card sw-fault">
+          <div class="fault-icon">🐛</div>
+          <h4>Software Failures</h4>
+          <p>Bugs, memory leaks, deadlocks, unhandled exceptions cascading into cascading failures (the "domino effect").</p>
+          <div class="fault-cascade">
+            <div class="fc-step">Service A slows down</div>
+            <div class="fc-arrow">→</div>
+            <div class="fc-step">Service B times out waiting for A</div>
+            <div class="fc-arrow">→</div>
+            <div class="fc-step">Service C queues fill up waiting for B</div>
+            <div class="fc-arrow">→</div>
+            <div class="fc-step">Entire system crashes 🔴</div>
+          </div>
+          <div class="fault-mitigations">
+            <strong>Mitigations:</strong>
+            <ul>
+              <li>Circuit Breakers (stop calling a failing service)</li>
+              <li>Timeouts and retries with exponential backoff</li>
+              <li>Canary deployments (gradual rollout)</li>
+              <li>Chaos engineering (deliberately break things to test)</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="fault-card human-fault">
+          <div class="fault-icon">👤</div>
+          <h4>Human Errors</h4>
+          <p>Misconfigurations, bad deploys, accidental deletions — statistically one of the <strong>most common causes</strong> of major outages.</p>
+          <div class="famous-examples">
+            <strong>Famous Examples:</strong>
+            <ul>
+              <li>GitLab accidentally deleted their production database (2017)</li>
+              <li>AWS S3 outage caused by a mistyped command (2017)</li>
+              <li>Facebook outage caused by a config change (2021, 6 hours)</li>
+            </ul>
+          </div>
+          <div class="fault-mitigations">
+            <strong>Mitigations:</strong>
+            <ul>
+              <li>Code review for infrastructure changes</li>
+              <li>Feature flags for safe rollouts</li>
+              <li>Infrastructure-as-Code (versioned, reviewable)</li>
+              <li>Automated rollback</li>
+              <li>Least-privilege access controls</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Graceful Degradation -->
+      <h3 class="subsection-heading">🌊 Graceful Degradation</h3>
+      <div class="graceful-visual">
+        <div class="gv-scenario bad-scenario">
+          <h4>❌ Without Graceful Degradation</h4>
+          <div class="gv-flow">
+            <div class="gv-step">Recommendation service fails</div>
+            <div class="gv-arrow">→</div>
+            <div class="gv-step error-step">ENTIRE HOMEPAGE FAILS 🔴</div>
+            <div class="gv-arrow">→</div>
+            <div class="gv-step">Users see blank page / error</div>
+          </div>
+        </div>
+        <div class="gv-scenario good-scenario">
+          <h4>✅ With Graceful Degradation</h4>
+          <div class="gv-flow">
+            <div class="gv-step">Recommendation service fails</div>
+            <div class="gv-arrow">→</div>
+            <div class="gv-step ok-step">Show generic "Popular items" instead 🟡</div>
+            <div class="gv-arrow">→</div>
+            <div class="gv-step">System stays operational, UX slightly degraded</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Circuit Breaker Pattern -->
+      <h3 class="subsection-heading">🔌 The Circuit Breaker Pattern</h3>
+      <div class="circuit-breaker">
+        <div class="cb-state closed-state">
+          <div class="cb-icon">✅</div>
+          <div class="cb-name">CLOSED (Normal)</div>
+          <div class="cb-desc">Requests flow through. Failures are counted.</div>
+        </div>
+        <div class="cb-arrow-box">
+          <div class="cb-transition">Failure threshold exceeded →</div>
+        </div>
+        <div class="cb-state open-state">
+          <div class="cb-icon">🚫</div>
+          <div class="cb-name">OPEN (Tripped)</div>
+          <div class="cb-desc">Requests fail immediately (no waiting!). Prevents cascade failures.</div>
+        </div>
+        <div class="cb-arrow-box">
+          <div class="cb-transition">After timeout, try again →</div>
+        </div>
+        <div class="cb-state halfopen-state">
+          <div class="cb-icon">🟡</div>
+          <div class="cb-name">HALF-OPEN (Testing)</div>
+          <div class="cb-desc">A few test requests. If successful, CLOSE. If fail, OPEN again.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 17: MONITORING ===== -->
+  <section class="topic-section" id="s17">
+    <div class="container">
+      <div class="section-label">Section 17</div>
+      <h2 class="section-heading">Monitoring & Observability</h2>
+
+      <div class="monitoring-pillars">
+        <div class="mp-card">
+          <div class="mp-icon">📋</div>
+          <h4>Logs</h4>
+          <p>Detailed, timestamped records of what happened. The most granular view.</p>
+          <code class="log-block">[2024-01-15 10:23:45.123] INFO  UserService - Login success user_id=123
+[2024-01-15 10:23:45.456] ERROR PaymentService - Card declined txn_id=456
+[2024-01-15 10:23:46.000] WARN  DB - Query slow 1200ms query=SELECT...</code>
+        </div>
+        <div class="mp-card">
+          <div class="mp-icon">📈</div>
+          <h4>Metrics</h4>
+          <p>Aggregated numerical data over time. Fast to query, great for dashboards and alerts.</p>
+          <div class="metrics-examples">
+            <div class="metric-item">requests_per_second: <span class="metric-val">1,234</span></div>
+            <div class="metric-item">error_rate: <span class="metric-val error-metric">2.3%</span></div>
+            <div class="metric-item">p99_latency: <span class="metric-val">234ms</span></div>
+            <div class="metric-item">cpu_usage: <span class="metric-val warn-metric">87%</span></div>
+          </div>
+        </div>
+        <div class="mp-card">
+          <div class="mp-icon">🔍</div>
+          <h4>Distributed Traces</h4>
+          <p>Track a single request as it flows through multiple services. The key to debugging microservice issues.</p>
+          <div class="trace-visual">
+            <div class="trace-span">API Gateway: 5ms</div>
+            <div class="trace-indent">
+              <div class="trace-span">Auth Service: 12ms</div>
+            </div>
+            <div class="trace-indent">
+              <div class="trace-span">Order Service: 45ms</div>
+              <div class="trace-indent">
+                <div class="trace-span slow-span">DB Query: 38ms ⚠️ (slow!)</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Key API Metrics -->
+      <h3 class="subsection-heading">📊 Key Metrics to Monitor</h3>
+      <div class="metrics-dashboard">
+        <div class="metric-card throughput-m">
+          <div class="md-icon">⚡</div>
+          <div class="md-name">Throughput</div>
+          <div class="md-value">12,450 req/s</div>
+          <p>Requests processed per unit time. Indicates load and capacity utilization.</p>
+        </div>
+        <div class="metric-card latency-m">
+          <div class="md-icon">⏱️</div>
+          <div class="md-name">Latency (p99)</div>
+          <div class="md-value warn-value">342ms</div>
+          <p>Time to respond. Always track percentiles (p50/p95/p99), not averages.</p>
+        </div>
+        <div class="metric-card error-m">
+          <div class="md-icon">❌</div>
+          <div class="md-name">Error Rate</div>
+          <div class="md-value error-value">0.08%</div>
+          <p>Percentage of requests resulting in errors. Spikes indicate bugs or outages.</p>
+        </div>
+        <div class="metric-card cpu-m">
+          <div class="md-icon">🖥️</div>
+          <div class="md-name">CPU Usage</div>
+          <div class="md-value">62%</div>
+          <p>Processing capacity consumed. Sustained 90%+ means time to scale.</p>
+        </div>
+        <div class="metric-card mem-m">
+          <div class="md-icon">🧠</div>
+          <div class="md-name">Memory Usage</div>
+          <div class="md-value">4.2 GB / 8 GB</div>
+          <p>RAM consumption. Memory leaks cause gradual performance degradation and crashes.</p>
+        </div>
+        <div class="metric-card disk-m">
+          <div class="md-icon">💽</div>
+          <div class="md-name">Disk I/O</div>
+          <div class="md-value">250 MB/s</div>
+          <p>Read/write throughput. Often an overlooked bottleneck in database-heavy systems.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 18: CASE STUDY ===== -->
+  <section class="topic-section case-study-section" id="s18">
+    <div class="container">
+      <div class="section-label">Section 18 — Final Case Study</div>
+      <h2 class="section-heading">System Design: Streaming App<br/><span class="case-sub">(YouTube / Netflix Style)</span></h2>
+      <p class="section-intro">Let's apply everything we've learned. This is how you'd approach designing a video streaming platform in a system design interview.</p>
+
+      <!-- Step 1: Requirements -->
+      <h3 class="subsection-heading">Step 1: Clarify Requirements</h3>
+      <div class="requirements-box">
+        <div class="req-column">
+          <h4>⚙️ Functional Requirements</h4>
+          <ul class="req-list">
+            <li>✅ Users can upload videos</li>
+            <li>✅ Videos get processed (multiple resolutions)</li>
+            <li>✅ Users can browse and search videos</li>
+            <li>✅ Users can watch videos (adaptive streaming)</li>
+            <li>✅ Comments and likes</li>
+            <li>✅ Recommendations feed</li>
+          </ul>
+        </div>
+        <div class="req-column">
+          <h4>📐 Non-Functional Requirements</h4>
+          <ul class="req-list">
+            <li>📈 Millions of concurrent viewers</li>
+            <li>⚡ Low-latency playback start (&lt;2 seconds)</li>
+            <li>🟢 High availability (99.99%)</li>
+            <li>🌍 Global reach (CDN needed)</li>
+            <li>💰 Cost-efficient storage for huge video files</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Step 2: Data vs Compute -->
+      <h3 class="subsection-heading">Step 2: Identify Data vs Compute Intensive Parts</h3>
+      <div class="identify-parts">
+        <div class="id-part data-id">
+          <h4>💾 Data-Intensive</h4>
+          <ul>
+            <li>Metadata storage (titles, views, likes)</li>
+            <li>Serving video files at scale</li>
+            <li>Search indexing</li>
+            <li>User watch history</li>
+          </ul>
+        </div>
+        <div class="id-part compute-id">
+          <h4>⚡ Compute-Intensive</h4>
+          <ul>
+            <li>Video transcoding (CPU/GPU heavy)</li>
+            <li>ML recommendation models</li>
+            <li>Real-time feed ranking</li>
+            <li>Object detection / content moderation</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Architecture Diagram -->
+      <h3 class="subsection-heading">Step 3: High-Level Architecture</h3>
+      <div class="streaming-arch">
+
+        <!-- Upload Path -->
+        <div class="arch-path upload-path">
+          <div class="path-title">📤 Upload & Processing Path</div>
+          <div class="path-flow">
+            <div class="path-node client-pn">📱 Client<br/>(Upload)</div>
+            <div class="path-arrow">→</div>
+            <div class="path-node upload-pn">📥 Upload Service<br/>(Backend)</div>
+            <div class="path-arrow">→</div>
+            <div class="path-node storage-pn">🗄️ Object Storage<br/>(Raw video)<br/>[e.g., S3]</div>
+            <div class="path-arrow">→</div>
+            <div class="path-node queue-pn">📨 Message Queue<br/>"process this video"</div>
+            <div class="path-arrow">→</div>
+            <div class="path-node worker-pn">⚙️ Transcoding<br/>Workers<br/>(GPU pool)</div>
+            <div class="path-arrow">→</div>
+            <div class="path-node cdn-pn">🌐 CDN<br/>(Processed chunks<br/>cached globally)</div>
+          </div>
+          <div class="path-note">
+            <strong>Key Insight:</strong> Transcoding is decoupled via a queue — upload spikes don't crash the system. Workers auto-scale based on queue depth.
+          </div>
+        </div>
+
+        <!-- Playback Path -->
+        <div class="arch-path playback-path">
+          <div class="path-title">▶️ Playback Path</div>
+          <div class="path-flow">
+            <div class="path-node client-pn">📱 Client<br/>(Watch)</div>
+            <div class="path-arrow">→</div>
+            <div class="path-node lb-pn">⚖️ Load<br/>Balancer</div>
+            <div class="path-arrow">→</div>
+            <div class="path-node api-pn">🖧 Backend API<br/>Server</div>
+            <div class="path-arrow">→</div>
+            <div class="path-node cache-pn">⚡ Redis Cache<br/>(Metadata)</div>
+            <div class="path-arrow">→</div>
+            <div class="path-node meta-pn">🗄️ Metadata DB<br/>(Sharded)</div>
+          </div>
+          <div class="cdn-path">
+            <div class="cdn-note">📱 Client ← streams video bytes directly from CDN edge ← 🌐 CDN<br/>(NOT through backend servers — CDN handles 99.9% of video bandwidth)</div>
+          </div>
+        </div>
+
+        <!-- Supporting Systems -->
+        <div class="arch-path support-path">
+          <div class="path-title">🛠️ Supporting Systems</div>
+          <div class="support-grid">
+            <div class="support-item">
+              <h5>🔍 Search</h5>
+              <p>Elasticsearch index built from video metadata, kept in sync via message queue/event stream</p>
+            </div>
+            <div class="support-item">
+              <h5>🎯 Recommendations</h5>
+              <p>ML models consuming watch-history data (data-intensive), results cached per user in Redis</p>
+            </div>
+            <div class="support-item">
+              <h5>📊 View Counts</h5>
+              <p>Extremely high write volume → message queue → stream processing (Kafka) → columnar analytics DB</p>
+            </div>
+            <div class="support-item">
+              <h5>📈 Monitoring</h5>
+              <p>Tracks CDN cache-hit rates, transcoding queue depth, playback start latency, error rates</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Trade-offs Made -->
+      <h3 class="subsection-heading">Step 4: Trade-offs Made (Be Explicit!)</h3>
+      <div class="tradeoffs-final">
+        <div class="tf-card">
+          <div class="tf-icon">🔄</div>
+          <h4>Eventual Consistency for View Counts</h4>
+          <p>View counts being off by a few seconds/minutes doesn't matter. Forcing strong consistency here would kill write throughput at scale.</p>
+          <div class="tf-choice">Chose: <strong>Availability</strong> over <strong>Consistency</strong> (CAP: AP)</div>
+        </div>
+        <div class="tf-card">
+          <div class="tf-icon">🔒</div>
+          <h4>Strong Consistency for Payments</h4>
+          <p>Subscription/payment data uses traditional SQL with ACID guarantees — wrong billing is unacceptable.</p>
+          <div class="tf-choice">Chose: <strong>Consistency</strong> over <strong>Availability</strong> (CAP: CP)</div>
+        </div>
+        <div class="tf-card">
+          <div class="tf-icon">💾</div>
+          <h4>Storage Cost vs Video Quality</h4>
+          <p>Videos stored in multiple resolutions (more storage cost) to serve adaptive bitrate streaming (better UX / less buffering).</p>
+          <div class="tf-choice">Chose: <strong>UX Quality</strong> over <strong>Storage Cost</strong></div>
+        </div>
+        <div class="tf-card">
+          <div class="tf-icon">💰</div>
+          <h4>CDN Cost vs Latency</h4>
+          <p>Paying for a global CDN is expensive, but serving all video traffic from origin servers would require exponentially more infrastructure.</p>
+          <div class="tf-choice">Chose: <strong>Performance + Scale</strong> over <strong>Operational Simplicity</strong></div>
+        </div>
+      </div>
+
+      <!-- The Core Lesson -->
+      <div class="core-lesson">
+        <div class="cl-icon">🎓</div>
+        <div class="cl-content">
+          <h3>The Core Lesson</h3>
+          <p>Every decision in this design traces back to Sections 1–17 of this guide: <strong>requirements drove the architecture</strong>, data-intensive vs compute-intensive workloads were separated, CAP-theorem trade-offs were made deliberately per data type, and every core component (LB, cache, queue, replication, sharding, CDN, monitoring) earned its place by solving a specific, real bottleneck — not because it's "best practice" in the abstract.</p>
+          <div class="cl-quote">
+            "This is the essence of system design: identify the real constraint, then pick the smallest set of components that solves it, accepting the trade-offs consciously."
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-title">System Design — The Complete Guide</div>
+        <p>Built for learners who want to understand the "why" behind every architectural decision.</p>
+        <a href="#top" class="back-to-top">↑ Back to Top</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

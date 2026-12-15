@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Kaur's Yoga — Find Your Center. Transform Your Life.</title>
+  <meta name="description" content="The Kaur's Yoga — a sanctuary of movement, breath and stillness. Premium yoga classes, workshops and retreats for every body and every journey." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Ambient Light Orbs -->
+  <div class="ambient-orb ambient-orb--1"></div>
+  <div class="ambient-orb ambient-orb--2"></div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo" id="nav-logo">
+        <span class="nav__logo-dot"></span>
+        <span class="nav__logo-text">The Kaur's Yoga</span>
+      </a>
+      <div class="nav__links" id="nav-links">
+        <a href="#about" class="nav__pill" id="nav-about">+ About</a>
+        <a href="#classes" class="nav__pill" id="nav-classes">+ Classes</a>
+        <a href="#philosophy" class="nav__pill" id="nav-philosophy">&#x2022; Philosophy</a>
+        <a href="#studio" class="nav__pill" id="nav-studio">&#x2022; Studio</a>
+        <a href="#schedule" class="nav__pill" id="nav-schedule">+ Schedule</a>
+        <a href="#quiz" class="nav__pill" id="nav-quiz">&#x2728; Routine Finder</a>
+        <button class="nav__pill nav__sound-toggle" id="sound-toggle" title="Toggle 432Hz Soundscape">
+          <span class="sound-icon">&#128362;</span> Ambient Audio
+        </button>
+        <a href="#contact" class="nav__pill nav__pill--cta" id="nav-book">&#x2022; Book Now</a>
+      </div>
+      <button class="nav__burger" id="nav-burger" aria-label="Toggle menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <!-- LEFT PANEL -->
+    <div class="hero__left" id="hero-left">
+      <div class="hero__left-inner">
+        <!-- Top meta row -->
+        <div class="hero__top-row" id="hero-tags">
+          <div class="hero__live-badge">
+            <span class="ember-dot"></span>
+            <span class="hero__live-text">Open Today &bull; Sector 17</span>
+          </div>
+          <div class="hero__top-tags">
+            <span class="ghost-tag">Est. 2018</span>
+            <span class="ghost-tag">Chandigarh &#x00B7; Punjab</span>
+          </div>
+        </div>
+
+        <!-- Headline -->
+        <h1 class="hero__display" id="hero-display">
+          <span class="hero__display-line">THE</span>
+          <span class="hero__display-line hero__display-line--accent">KAUR'S</span>
+          <span class="hero__display-line">YOGA</span>
+        </h1>
+
+        <!-- Tagline + CTA -->
+        <div class="hero__sub" id="hero-sub">
+          <p class="hero__tagline">Find your center.<br/>Transform your life.</p>
+          <div class="hero__cta-row">
+            <a href="#contact" class="hero__cta-btn" id="hero-cta-book">Book a Class</a>
+            <a href="#classes" class="hero__cta-ghost" id="hero-cta-classes">Explore &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Bottom stats bar -->
+        <div class="hero__stats-bar">
+          <div class="hero__stat-item">
+            <span class="hero__stat-num">2,400+</span>
+            <span class="hero__stat-lbl">Students</span>
+          </div>
+          <div class="hero__stat-div"></div>
+          <div class="hero__stat-item">
+            <span class="hero__stat-num">18</span>
+            <span class="hero__stat-lbl">Weekly Classes</span>
+          </div>
+          <div class="hero__stat-div"></div>
+          <div class="hero__stat-item">
+            <span class="hero__stat-num">7+</span>
+            <span class="hero__stat-lbl">Years Lineage</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT PANEL — Full-height image with warm sunset glow -->
+    <div class="hero__right" id="hero-right">
+      <div class="hero__img-frame">
+        <img src="hero_yoga_silhouette.png" alt="Warrior pose at dawn — The Kaur's Yoga" class="hero__img" id="hero-img" />
+        <div class="hero__img-overlay"></div>
+      </div>
+
+      <!-- Floating badge on image -->
+      <div class="hero__img-badge">
+        <span class="hero__img-badge-label">200+ RYT Certified Lineage</span>
+        <span class="ghost-tag">Chandigarh &bull; Punjab</span>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="hero__scroll" id="hero-scroll">
+        <div class="hero__scroll-line"></div>
+        <span class="hero__scroll-label">SCROLL</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- MANIFESTO STRIP -->
+  <div class="manifesto-strip" id="manifesto">
+    <div class="manifesto-strip__inner">
+      <span class="manifesto-strip__item">&#x2022; Breathe</span>
+      <span class="manifesto-strip__sep">&mdash;</span>
+      <span class="manifesto-strip__item">&#x2022; Move</span>
+      <span class="manifesto-strip__sep">&mdash;</span>
+      <span class="manifesto-strip__item">&#x2022; Surrender</span>
+      <span class="manifesto-strip__sep">&mdash;</span>
+      <span class="manifesto-strip__item">&#x2022; Grow</span>
+      <span class="manifesto-strip__sep">&mdash;</span>
+      <span class="manifesto-strip__item">&#x2022; Breathe</span>
+      <span class="manifesto-strip__sep">&mdash;</span>
+      <span class="manifesto-strip__item">&#x2022; Move</span>
+      <span class="manifesto-strip__sep">&mdash;</span>
+      <span class="manifesto-strip__item">&#x2022; Surrender</span>
+      <span class="manifesto-strip__sep">&mdash;</span>
+      <span class="manifesto-strip__item">&#x2022; Grow</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="section section--about" id="about">
+    <div class="section__container">
+      <div class="about__grid">
+        <div class="about__text-col">
+          <div class="about__label">
+            <span class="ember-dot"></span>
+            <span class="mono-label">About the practice</span>
+          </div>
+          <h2 class="about__heading">Where ancient<br/>wisdom meets<br/>modern life.</h2>
+          <p class="about__body">The Kaur's Yoga is more than a studio &mdash; it is a sacred lineage. Rooted in the ancient traditions of the Punjab, our practice honors the intelligence of the body, the clarity of the breath, and the deep stillness that exists beneath all movement.</p>
+          <p class="about__body">Every class is a ceremony of awakening. Every breath, a return to your highest self.</p>
+          <a href="#classes" class="ghost-link" id="about-cta">Explore all classes &rarr;</a>
+        </div>
+        <div class="about__image-col">
+          <div class="about__image-wrap" id="about-image">
+            <img src="yoga_meditation.png" alt="Meditative yoga practice in architectural space" class="about__image" />
+            <div class="about__image-caption">
+              <span class="mono-label">Studio Sanctuary &mdash; Morning Session</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="about__stats">
+        <div class="about__stat">
+          <span class="about__stat-num">7+</span>
+          <span class="about__stat-label mono-label">Years of practice</span>
+        </div>
+        <div class="about__stat-div"></div>
+        <div class="about__stat">
+          <span class="about__stat-num">2,400+</span>
+          <span class="about__stat-label mono-label">Students transformed</span>
+        </div>
+        <div class="about__stat-div"></div>
+        <div class="about__stat">
+          <span class="about__stat-num">18</span>
+          <span class="about__stat-label mono-label">Weekly classes</span>
+        </div>
+        <div class="about__stat-div"></div>
+        <div class="about__stat">
+          <span class="about__stat-num">4</span>
+          <span class="about__stat-label mono-label">Disciplines offered</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLASSES -->
+  <section class="section section--classes" id="classes">
+    <div class="section__container">
+      <div class="classes__header">
+        <div class="ghosted-title" aria-hidden="true">CLASSES</div>
+        <div class="classes__header-inner">
+          <div class="about__label">
+            <span class="ember-dot"></span>
+            <span class="mono-label">What we offer</span>
+          </div>
+          <h2 class="section__heading">The disciplines.</h2>
+          <p class="classes__subheading">Curated practices designed to awaken strength, restorative peace, and inner vitality.</p>
+
+          <!-- Class Filter Tabs -->
+          <div class="filter-pills" id="classes-filter">
+            <button class="filter-btn active" data-filter="all">All Disciplines</button>
+            <button class="filter-btn" data-filter="kundalini">Kundalini</button>
+            <button class="filter-btn" data-filter="vinyasa">Vinyasa Flow</button>
+            <button class="filter-btn" data-filter="yin">Yin &amp; Restorative</button>
+            <button class="filter-btn" data-filter="group">Community</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="classes__grid" id="classes-grid">
+
+        <article class="class-card" data-category="kundalini" id="class-kundalini">
+          <div class="class-card__image-wrap">
+            <img src="hero_yoga_silhouette.png" alt="Kundalini yoga warrior pose" class="class-card__image" />
+            <div class="class-card__overlay">
+              <div class="class-card__tags">
+                <span class="pill-tag">Kundalini</span>
+                <span class="pill-tag">All Levels</span>
+              </div>
+              <button class="class-card__quick-btn" data-class="kundalini">Quick View</button>
+            </div>
+          </div>
+          <div class="class-card__body">
+            <div class="class-card__meta">
+              <span class="ember-dot"></span>
+              <span class="mono-label">60 &mdash; 90 min</span>
+            </div>
+            <h3 class="class-card__title">Kundalini Rising</h3>
+            <p class="class-card__desc">Activate the dormant energy at the base of your spine. Kriyas, breathwork, mantra and meditation combined for a full energetic reset.</p>
+            <div class="class-card__footer">
+              <a href="#schedule" class="ghost-link class-card__link" id="cta-kundalini">View schedule &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="class-card" data-category="vinyasa" id="class-vinyasa">
+          <div class="class-card__image-wrap">
+            <img src="yoga_backbend.png" alt="Vinyasa flow backbend" class="class-card__image" />
+            <div class="class-card__overlay">
+              <div class="class-card__tags">
+                <span class="pill-tag">Vinyasa</span>
+                <span class="pill-tag">Intermediate</span>
+              </div>
+              <button class="class-card__quick-btn" data-class="vinyasa">Quick View</button>
+            </div>
+          </div>
+          <div class="class-card__body">
+            <div class="class-card__meta">
+              <span class="ember-dot"></span>
+              <span class="mono-label">60 min</span>
+            </div>
+            <h3 class="class-card__title">Flow &amp; Fire</h3>
+            <p class="class-card__desc">A dynamic, breath-synchronized sequence that builds heat, strength and fluidity. Creative sequencing with deep anatomical awareness.</p>
+            <div class="class-card__footer">
+              <a href="#schedule" class="ghost-link class-card__link" id="cta-vinyasa">View schedule &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="class-card" data-category="yin" id="class-yin">
+          <div class="class-card__image-wrap">
+            <img src="yoga_mudra_hands.png" alt="Yin yoga mudra" class="class-card__image" />
+            <div class="class-card__overlay">
+              <div class="class-card__tags">
+                <span class="pill-tag">Yin</span>
+                <span class="pill-tag">Restorative</span>
+              </div>
+              <button class="class-card__quick-btn" data-class="yin">Quick View</button>
+            </div>
+          </div>
+          <div class="class-card__body">
+            <div class="class-card__meta">
+              <span class="ember-dot"></span>
+              <span class="mono-label">75 min</span>
+            </div>
+            <h3 class="class-card__title">Stillness &amp; Depth</h3>
+            <p class="class-card__desc">Long-held postures that target the deep connective tissues. Silence is the teacher here &mdash; you will learn to hold space for yourself.</p>
+            <div class="class-card__footer">
+              <a href="#schedule" class="ghost-link class-card__link" id="cta-yin">View schedule &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="class-card" data-category="group" id="class-group">
+          <div class="class-card__image-wrap">
+            <img src="yoga_class_studio.png" alt="Group yoga class" class="class-card__image" />
+            <div class="class-card__overlay">
+              <div class="class-card__tags">
+                <span class="pill-tag">Group</span>
+                <span class="pill-tag">Community</span>
+              </div>
+              <button class="class-card__quick-btn" data-class="group">Quick View</button>
+            </div>
+          </div>
+          <div class="class-card__body">
+            <div class="class-card__meta">
+              <span class="ember-dot"></span>
+              <span class="mono-label">90 min</span>
+            </div>
+            <h3 class="class-card__title">Collective Breath</h3>
+            <p class="class-card__desc">Group practice amplifies individual energy tenfold. Join our community sessions where shared intention creates something greater than the sum of its parts.</p>
+            <div class="class-card__footer">
+              <a href="#schedule" class="ghost-link class-card__link" id="cta-group">View schedule &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PHILOSOPHY -->
+  <section class="section section--philosophy" id="philosophy">
+    <div class="section__container">
+      <div class="philosophy__layout">
+        <div class="philosophy__left">
+          <div class="about__label">
+            <span class="ember-dot"></span>
+            <span class="mono-label">Our philosophy</span>
+          </div>
+          <blockquote class="philosophy__quote">
+            &ldquo;The body is not an obstacle to enlightenment &mdash; it is the very vehicle of it.&rdquo;
+          </blockquote>
+          <cite class="philosophy__cite mono-label">&mdash; Guru Kaur, Founder</cite>
+
+          <div class="philosophy__pillars">
+            <div class="philosophy__pillar" id="pillar-1">
+              <div class="philosophy__pillar-num mono-label">01</div>
+              <div class="philosophy__pillar-content">
+                <h4 class="philosophy__pillar-title">Satya &mdash; Truth</h4>
+                <p class="philosophy__pillar-text">We practice with honesty: about where we are, what we need, and what we must release.</p>
+              </div>
+            </div>
+            <div class="hairline"></div>
+            <div class="philosophy__pillar" id="pillar-2">
+              <div class="philosophy__pillar-num mono-label">02</div>
+              <div class="philosophy__pillar-content">
+                <h4 class="philosophy__pillar-title">Ahimsa &mdash; Non-harm</h4>
+                <p class="philosophy__pillar-text">Every posture is an act of compassion toward the body. We never force. We invite.</p>
+              </div>
+            </div>
+            <div class="hairline"></div>
+            <div class="philosophy__pillar" id="pillar-3">
+              <div class="philosophy__pillar-num mono-label">03</div>
+              <div class="philosophy__pillar-content">
+                <h4 class="philosophy__pillar-title">Tapas &mdash; Discipline</h4>
+                <p class="philosophy__pillar-text">Transformation lives in consistency. We show up, especially when it is hard. That is the practice.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="philosophy__right">
+          <div class="philosophy__image-stack">
+            <div class="philosophy__img-main">
+              <img src="hero_yoga_silhouette.png" alt="Yoga warrior pose at sunrise" />
+              <div class="philosophy__img-badge">
+                <span class="mono-label">LIVE PRACTICE</span>
+                <span class="ember-dot"></span>
+              </div>
+            </div>
+            <div class="philosophy__img-secondary">
+              <img src="yoga_meditation.png" alt="Meditation in the studio" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE STRIP (Marquee) -->
+  <div class="experience-strip">
+    <div class="experience-strip__track" id="marquee-track">
+      <div class="experience-strip__content">
+        <span>Kundalini</span>
+        <span class="strip-dot">&#9670;</span>
+        <span>Vinyasa Flow</span>
+        <span class="strip-dot">&#9670;</span>
+        <span>Yin &amp; Restorative</span>
+        <span class="strip-dot">&#9670;</span>
+        <span>Pranayama</span>
+        <span class="strip-dot">&#9670;</span>
+        <span>Meditation</span>
+        <span class="strip-dot">&#9670;</span>
+        <span>Sound Healing</span>
+        <span class="strip-dot">&#9670;</span>
+        <span>Breathwork</span>
+        <span class="strip-dot">&#9670;</span>
+        <span>Women's Circles</span>
+        <span class="strip-dot">&#9670;</span>
+        <span>Yoga Nidra</span>
+        <span class="strip-dot">&#9670;</span>
+        <span>Retreat Immersions</span>
+        <span class="strip-dot">&#9670;</span>
+      </div>
+      <div class="experience-strip__content" aria-hidden="true">
+        <span>Kundalini</span>
+        <span class="strip-dot">&#9670;</span>
+        <span>Vinyasa Flow</span>
+        <span class="strip-dot">&#9670;</span>
+        <span>Yin &amp; Restorative</span>
+        <span class="strip-dot">&#9670;</span>
+        <span>Pranayama</span>
+        <span class="strip-dot">&#9670;</span>
+        <span>Meditation</span>
+        <span class="strip-dot">&#9670;</span>
+        <span>Sound Healing</span>
+        <span class="strip-dot">&#9670;</span>
+        <span>Breathwork</span>
+        <span class="strip-dot">&#9670;</span>
+        <span>Women's Circles</span>
+        <span class="strip-dot">&#9670;</span>
+        <span>Yoga Nidra</span>
+        <span class="strip-dot">&#9670;</span>
+        <span>Retreat Immersions</span>
+        <span class="strip-dot">&#9670;</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- STUDIO SECTION -->
+  <section class="section section--studio" id="studio">
+    <div class="section__container">
+      <div class="studio__header">
+        <div class="ghosted-title" aria-hidden="true">STUDIO</div>
+        <div class="studio__header-inner">
+          <div class="about__label">
+            <span class="ember-dot"></span>
+            <span class="mono-label">The space</span>
+          </div>
+          <h2 class="section__heading">A sanctuary<br/>built for depth.</h2>
+        </div>
+      </div>
+      <div class="studio__features">
+        <div class="studio__feature-img">
+          <img src="yoga_class_studio.png" alt="The Kaur's Yoga studio interior" />
+        </div>
+        <div class="studio__feature-list">
+          <div class="studio__feature" id="feat-1">
+            <div class="studio__feature-icon mono-label">&#x2197;</div>
+            <div class="studio__feature-text">
+              <h4 class="studio__feature-title">Heated Practice Rooms</h4>
+              <p class="studio__feature-desc">Infrared-heated spaces that warm muscles from within, allowing deeper openings without strain or injury.</p>
+            </div>
+          </div>
+          <div class="hairline"></div>
+          <div class="studio__feature" id="feat-2">
+            <div class="studio__feature-icon mono-label">&#x2197;</div>
+            <div class="studio__feature-text">
+              <h4 class="studio__feature-title">Sound Immersion Chamber</h4>
+              <p class="studio__feature-desc">A dedicated space for sound healing with crystal bowls, gong baths, and binaural acoustic design.</p>
+            </div>
+          </div>
+          <div class="hairline"></div>
+          <div class="studio__feature" id="feat-3">
+            <div class="studio__feature-icon mono-label">&#x2197;</div>
+            <div class="studio__feature-text">
+              <h4 class="studio__feature-title">Meditation Alcoves</h4>
+              <p class="studio__feature-desc">Quiet contemplative corners accessible between classes. Come early. Stay late. The door is always open.</p>
+            </div>
+          </div>
+          <div class="hairline"></div>
+          <div class="studio__feature" id="feat-4">
+            <div class="studio__feature-icon mono-label">&#x2197;</div>
+            <div class="studio__feature-text">
+              <h4 class="studio__feature-title">Herbal Tea Lounge</h4>
+              <p class="studio__feature-desc">Ayurvedic blends curated for each season. Integration begins with what you consume.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section class="section section--schedule" id="schedule">
+    <div class="section__container">
+      <div class="schedule__header">
+        <div class="about__label">
+          <span class="ember-dot"></span>
+          <span class="mono-label">Weekly schedule</span>
+        </div>
+        <h2 class="section__heading">This week<br/>at the studio.</h2>
+
+        <!-- Schedule Filter Controls -->
+        <div class="schedule__filters" id="schedule-filters">
+          <button class="sch-filter-btn active" data-time="all">All Days</button>
+          <button class="sch-filter-btn" data-time="morning">Morning (AM)</button>
+          <button class="sch-filter-btn" data-time="evening">Evening (PM)</button>
+          <button class="sch-filter-btn" data-time="weekend">Weekend</button>
+        </div>
+      </div>
+      <div class="schedule__table-wrap">
+        <table class="schedule__table" id="schedule-table">
+          <thead>
+            <tr>
+              <th class="mono-label">Day</th>
+              <th class="mono-label">Class</th>
+              <th class="mono-label">Teacher</th>
+              <th class="mono-label">Time</th>
+              <th class="mono-label">Level</th>
+              <th class="mono-label">Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="schedule__row" data-day="MON" data-period="morning" id="row-1">
+              <td class="schedule__day mono-label">MON</td>
+              <td class="schedule__class">Kundalini Rising</td>
+              <td class="schedule__teacher">Guru Kaur</td>
+              <td class="schedule__time mono-label">06:30 AM</td>
+              <td><span class="level-badge level-badge--all">ALL</span></td>
+              <td><a href="#contact" class="schedule__book" id="book-1">Book</a></td>
+            </tr>
+            <tr class="schedule__row" data-day="MON" data-period="evening" id="row-2">
+              <td class="schedule__day mono-label">MON</td>
+              <td class="schedule__class">Yin &amp; Restore</td>
+              <td class="schedule__teacher">Priya Singh</td>
+              <td class="schedule__time mono-label">07:30 PM</td>
+              <td><span class="level-badge level-badge--all">ALL</span></td>
+              <td><a href="#contact" class="schedule__book" id="book-2">Book</a></td>
+            </tr>
+            <tr class="schedule__row" data-day="TUE" data-period="morning" id="row-3">
+              <td class="schedule__day mono-label">TUE</td>
+              <td class="schedule__class">Flow &amp; Fire</td>
+              <td class="schedule__teacher">Guru Kaur</td>
+              <td class="schedule__time mono-label">08:00 AM</td>
+              <td><span class="level-badge level-badge--int">INT</span></td>
+              <td><a href="#contact" class="schedule__book" id="book-3">Book</a></td>
+            </tr>
+            <tr class="schedule__row" data-day="WED" data-period="morning" id="row-4">
+              <td class="schedule__day mono-label">WED</td>
+              <td class="schedule__class">Pranayama &amp; Nidra</td>
+              <td class="schedule__teacher">Simran Kaur</td>
+              <td class="schedule__time mono-label">06:00 AM</td>
+              <td><span class="level-badge level-badge--all">ALL</span></td>
+              <td><a href="#contact" class="schedule__book" id="book-4">Book</a></td>
+            </tr>
+            <tr class="schedule__row" data-day="THU" data-period="evening" id="row-5">
+              <td class="schedule__day mono-label">THU</td>
+              <td class="schedule__class">Flow &amp; Fire</td>
+              <td class="schedule__teacher">Priya Singh</td>
+              <td class="schedule__time mono-label">07:00 PM</td>
+              <td><span class="level-badge level-badge--int">INT</span></td>
+              <td><a href="#contact" class="schedule__book" id="book-5">Book</a></td>
+            </tr>
+            <tr class="schedule__row" data-day="FRI" data-period="morning" id="row-6">
+              <td class="schedule__day mono-label">FRI</td>
+              <td class="schedule__class">Women's Circle</td>
+              <td class="schedule__teacher">Guru Kaur</td>
+              <td class="schedule__time mono-label">06:30 AM</td>
+              <td><span class="level-badge level-badge--all">ALL</span></td>
+              <td><a href="#contact" class="schedule__book" id="book-6">Book</a></td>
+            </tr>
+            <tr class="schedule__row" data-day="SAT" data-period="weekend morning" id="row-7">
+              <td class="schedule__day mono-label">SAT</td>
+              <td class="schedule__class">Collective Breath</td>
+              <td class="schedule__teacher">Full Faculty</td>
+              <td class="schedule__time mono-label">09:00 AM</td>
+              <td><span class="level-badge level-badge--all">ALL</span></td>
+              <td><a href="#contact" class="schedule__book" id="book-7">Book</a></td>
+            </tr>
+            <tr class="schedule__row" data-day="SUN" data-period="weekend evening" id="row-8">
+              <td class="schedule__day mono-label">SUN</td>
+              <td class="schedule__class">Sound Bath &amp; Meditation</td>
+              <td class="schedule__teacher">Simran Kaur</td>
+              <td class="schedule__time mono-label">05:00 PM</td>
+              <td><span class="level-badge level-badge--all">ALL</span></td>
+              <td><a href="#contact" class="schedule__book" id="book-8">Book</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROUTINE FINDER QUIZ SECTION -->
+  <section class="section section--quiz" id="quiz">
+    <div class="section__container">
+      <div class="quiz__card">
+        <div class="about__label">
+          <span class="ember-dot"></span>
+          <span class="mono-label">Personalized Guidance</span>
+        </div>
+        <h2 class="section__heading quiz__title">Find Your Perfect Flow.</h2>
+        <p class="quiz__desc">Not sure where to begin your journey? Answer two quick questions to find the ideal practice for your current mind and body state.</p>
+        
+        <div class="quiz__step" id="quiz-step-1">
+          <h4 class="quiz__question">1. What is your primary intention today?</h4>
+          <div class="quiz__options">
+            <button class="quiz__opt-btn" data-goal="energy">🔥 Build Vitality &amp; Energy</button>
+            <button class="quiz__opt-btn" data-goal="calm">🧘 Deep Stress Relief &amp; Stillness</button>
+            <button class="quiz__opt-btn" data-goal="spiritual">✨ Spiritual Awakening &amp; Breathwork</button>
+            <button class="quiz__opt-btn" data-goal="community">🌿 Connect &amp; Group Energy</button>
+          </div>
+        </div>
+
+        <div class="quiz__step hidden" id="quiz-step-2">
+          <h4 class="quiz__question">2. What experience level suits you best?</h4>
+          <div class="quiz__options">
+            <button class="quiz__opt-btn" data-level="beginner">🌱 Complete Beginner / Restorative</button>
+            <button class="quiz__opt-btn" data-level="intermediate">⚡ Dynamic &amp; Active Movement</button>
+          </div>
+        </div>
+
+        <div class="quiz__result hidden" id="quiz-result">
+          <span class="mono-label quiz__result-tag">Recommended Practice</span>
+          <h3 class="quiz__result-title" id="quiz-rec-title">Kundalini Rising</h3>
+          <p class="quiz__result-desc" id="quiz-rec-desc">Activate your core energy, clear physical blockages, and elevate your mind with our flagship lineage practice.</p>
+          <div class="quiz__result-actions">
+            <a href="#contact" class="hero__cta-btn" id="quiz-book-btn">Book This Practice</a>
+            <button class="ghost-link" id="quiz-reset-btn">Reset Quiz &#x21bb;</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section section--testimonials" id="testimonials">
+    <div class="section__container">
+      <div class="ghosted-title" aria-hidden="true">VOICES</div>
+      <div class="testimonials__header">
+        <div class="about__label">
+          <span class="ember-dot"></span>
+          <span class="mono-label">Student voices</span>
+        </div>
+        <h2 class="section__heading">What they say.</h2>
+      </div>
+      <div class="testimonials__grid" id="testimonials-grid">
+        <div class="testimonial-card" id="testi-1">
+          <p class="testimonial-card__text">&ldquo;The Kaur&rsquo;s Yoga changed not just how I move my body &mdash; it changed how I move through my life. Guru Kaur&rsquo;s teaching is a rare gift.&rdquo;</p>
+          <div class="testimonial-card__footer">
+            <div class="testimonial-card__info">
+              <span class="testimonial-card__name">Amrinder P.</span>
+              <span class="mono-label testimonial-card__class">Kundalini Rising &mdash; 2 years</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card" id="testi-2">
+          <p class="testimonial-card__text">&ldquo;I came broken and left whole. The Yin practice here is the deepest work I have ever done. The space holds you completely.&rdquo;</p>
+          <div class="testimonial-card__footer">
+            <div class="testimonial-card__info">
+              <span class="testimonial-card__name">Reena M.</span>
+              <span class="mono-label testimonial-card__class">Stillness &amp; Depth &mdash; 14 months</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card" id="testi-3">
+          <p class="testimonial-card__text">&ldquo;Every Saturday collective session is a reminder that we are not separate. The community here is unlike anything I have experienced in any yoga studio.&rdquo;</p>
+          <div class="testimonial-card__footer">
+            <div class="testimonial-card__info">
+              <span class="testimonial-card__name">Dev K.</span>
+              <span class="mono-label testimonial-card__class">Collective Breath &mdash; 3 years</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / BOOKING -->
+  <section class="section section--contact" id="contact">
+    <div class="section__container">
+      <div class="contact__layout">
+        <div class="contact__left">
+          <div class="about__label">
+            <span class="ember-dot"></span>
+            <span class="mono-label">Book a class</span>
+          </div>
+          <h2 class="contact__heading">Begin your<br/>practice today.</h2>
+          <p class="contact__body">Your first class is a conversation &mdash; between your breath and your body, between who you are and who you are becoming. We are simply here to hold the space.</p>
+          <div class="contact__details">
+            <div class="contact__detail">
+              <span class="mono-label contact__detail-label">Location</span>
+              <span class="contact__detail-value">12 Amritsar Lane, Sector 17<br/>Chandigarh, Punjab &mdash; 160017</span>
+            </div>
+            <div class="hairline"></div>
+            <div class="contact__detail">
+              <span class="mono-label contact__detail-label">Hours</span>
+              <span class="contact__detail-value">Mon&ndash;Fri: 05:30 AM &mdash; 09:00 PM<br/>Sat&ndash;Sun: 07:00 AM &mdash; 07:00 PM</span>
+            </div>
+            <div class="hairline"></div>
+            <div class="contact__detail">
+              <span class="mono-label contact__detail-label">Contact</span>
+              <span class="contact__detail-value">hello@thekauryoga.com<br/>+91 98765 43210</span>
+            </div>
+          </div>
+        </div>
+        <div class="contact__right">
+          <form class="contact__form" id="booking-form" novalidate>
+            <div class="form__group">
+              <label class="form__label mono-label" for="form-name">Full Name</label>
+              <input class="form__input" type="text" id="form-name" name="name" placeholder="Your name" autocomplete="name" />
+            </div>
+            <div class="form__group">
+              <label class="form__label mono-label" for="form-email">Email</label>
+              <input class="form__input" type="email" id="form-email" name="email" placeholder="your@email.com" autocomplete="email" />
+            </div>
+            <div class="form__group">
+              <label class="form__label mono-label" for="form-class">Class of Interest</label>
+              <select class="form__input form__select" id="form-class" name="class">
+                <option value="">Select a class</option>
+                <option value="kundalini">Kundalini Rising</option>
+                <option value="flow">Flow &amp; Fire</option>
+                <option value="yin">Stillness &amp; Depth</option>
+                <option value="collective">Collective Breath</option>
+                <option value="women">Women's Circle</option>
+                <option value="sound">Sound Bath &amp; Meditation</option>
+              </select>
+            </div>
+            <div class="form__group">
+              <label class="form__label mono-label" for="form-message">Message (Optional)</label>
+              <textarea class="form__input form__textarea" id="form-message" name="message" placeholder="Tell us about your experience or any injuries we should know about..." rows="4"></textarea>
+            </div>
+            <button class="form__submit" type="submit" id="form-submit">
+              <span class="ember-dot"></span>
+              Book My First Class
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <div class="footer__logo">The Kaur's Yoga</div>
+        <p class="footer__brand-text">A sanctuary of movement, breath and stillness.<br/>Rooted in tradition. Built for now.</p>
+      </div>
+      <div class="footer__links-group">
+        <div class="footer__links-col">
+          <span class="mono-label footer__col-label">Practice</span>
+          <a href="#classes" class="footer__link">Kundalini Rising</a>
+          <a href="#classes" class="footer__link">Flow &amp; Fire</a>
+          <a href="#classes" class="footer__link">Stillness &amp; Depth</a>
+          <a href="#classes" class="footer__link">Collective Breath</a>
+        </div>
+        <div class="footer__links-col">
+          <span class="mono-label footer__col-label">Studio</span>
+          <a href="#studio" class="footer__link">The Space</a>
+          <a href="#schedule" class="footer__link">Schedule</a>
+          <a href="#about" class="footer__link">About</a>
+          <a href="#philosophy" class="footer__link">Philosophy</a>
+        </div>
+        <div class="footer__links-col">
+          <span class="mono-label footer__col-label">Connect</span>
+          <a href="#" class="footer__link">Instagram</a>
+          <a href="#" class="footer__link">YouTube</a>
+          <a href="#contact" class="footer__link">Contact</a>
+          <a href="#contact" class="footer__link">Book a Class</a>
+        </div>
+      </div>
+    </div>
+    <div class="hairline footer__divider"></div>
+    <div class="footer__bottom">
+      <span class="mono-label footer__copy">&copy; 2025 The Kaur's Yoga. All rights reserved.</span>
+      <div class="footer__live">
+        <span class="ember-dot"></span>
+        <span class="mono-label">Studio is open</span>
+      </div>
+    </div>
+    <div class="footer__display-text" aria-hidden="true">KAUR'S</div>
+  </footer>
+
+  <!-- CLASS QUICK VIEW MODAL -->
+  <div class="modal-backdrop hidden" id="class-modal">
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close" aria-label="Close modal">&times;</button>
+      <div class="modal-header">
+        <span class="pill-tag" id="modal-tag">Kundalini</span>
+        <h3 class="modal-title" id="modal-title">Kundalini Rising</h3>
+        <span class="mono-label" id="modal-duration">60 &mdash; 90 min &bull; All Levels</span>
+      </div>
+      <div class="modal-body">
+        <p id="modal-desc">Activate the dormant energy at the base of your spine. Kriyas, breathwork, mantra and meditation combined for a full energetic reset.</p>
+        <div class="modal-benefits">
+          <h4 class="mono-label">Key Benefits:</h4>
+          <ul>
+            <li id="mb-1">✨ Clears physical &amp; energetic blockages</li>
+            <li id="mb-2">🧘 Deepens lung capacity and vital life-force</li>
+            <li id="mb-3">🔥 Awakens mental clarity &amp; emotional balance</li>
+          </ul>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="#contact" class="hero__cta-btn" id="modal-book-btn">Book This Class</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

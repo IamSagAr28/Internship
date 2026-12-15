@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --color-stone-950: #0e0c0a;
+  --color-brass-400: #c4a265;
+  --color-brass-500: #a8894e;
+  --color-walnut-600: #8b6f4e;
+  --color-cream-50: #faf7f2;
+  --color-cream-100: #f5f0e8;
+  --color-cream-200: #ece4d6;
+}
+
+* {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+*::-webkit-scrollbar {
+  display: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #faf7f2;
+  color: #1c1a18;
+  font-family: 'Outfit', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: 'DM Serif Display', serif;
+}
+
+.font-display-italic {
+  font-family: 'DM Serif Display', serif;
+  font-style: italic;
+}

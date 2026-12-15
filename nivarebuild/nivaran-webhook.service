@@ -1,0 +1,19 @@
+[Unit]
+Description=Nivaran GitHub Webhook Receiver
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/var/www/nivaran
+Environment="NODE_ENV=production"
+Environment="WEBHOOK_SECRET=your-webhook-secret-here"
+Environment="PORT=9000"
+ExecStart=/usr/bin/node /var/www/nivaran/webhook-receiver.js
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

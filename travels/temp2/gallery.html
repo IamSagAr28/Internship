@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - World Nest Holidays</title>
+    <meta name="description"
+        content="Explore our travel gallery featuring stunning destinations, hotels, and memorable customer moments from World Nest Holidays tours.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <!-- WhatsApp Chat Button -->
+    <a href="https://wa.me/919876543210?text=Hello,%20I%20would%20like%20to%20inquire%20about%20tour%20packages"
+        class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Call Button -->
+    <a href="tel:+919876543210" class="call-float" aria-label="Call Now">
+        <i class="fas fa-phone"></i>
+    </a>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <div class="container nav-container">
+                <div class="logo">
+                    <i class="fas fa-globe-americas"></i>
+                    <span>World Nest Holidays</span>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li><a href="packages.html" class="nav-link">Tour Packages</a></li>
+                    <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+                    <li><a href="booking.html" class="nav-link">Book Now</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-content">
+            <h1>Travel Gallery</h1>
+            <p>Explore Stunning Destinations & Memorable Moments</p>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span><i class="fas fa-chevron-right"></i></span>
+                <span>Gallery</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Filter -->
+    <section class="gallery-filter">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Photos</button>
+                <button class="filter-btn" data-filter="destinations">Destinations</button>
+                <button class="filter-btn" data-filter="hotels">Hotels</button>
+                <button class="filter-btn" data-filter="customers">Customer Moments</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="gallery-grid">
+                <!-- Destination Photos -->
+                <div class="gallery-item" data-category="destinations">
+                    <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=800" alt="Goa Beach">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>Goa Beaches</h3>
+                            <p>Pristine beaches and golden sands</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="destinations">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800"
+                        alt="Manali Mountains">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>Manali Peaks</h3>
+                            <p>Snow-capped Himalayan beauty</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="destinations">
+                    <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800" alt="Dubai Skyline">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>Dubai Skyline</h3>
+                            <p>Modern architectural marvels</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="destinations">
+                    <img src="https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?w=800" alt="Maldives Beach">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>Maldives Paradise</h3>
+                            <p>Crystal clear waters</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="destinations">
+                    <img src="https://images.unsplash.com/photo-1609137144813-7d9921338f24?w=800"
+                        alt="Kerala Backwaters">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>Kerala Backwaters</h3>
+                            <p>Serene waterways and lush greenery</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="destinations">
+                    <img src="https://images.unsplash.com/photo-1537953773345-d172ccf13cf1?w=800" alt="Thailand">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>Thailand Beaches</h3>
+                            <p>Exotic tropical paradise</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hotel Photos -->
+                <div class="gallery-item" data-category="hotels">
+                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800" alt="Luxury Hotel">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>Luxury Resort</h3>
+                            <p>Premium accommodation</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="hotels">
+                    <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800" alt="Hotel Room">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>Deluxe Rooms</h3>
+                            <p>Comfortable and elegant</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="hotels">
+                    <img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=800" alt="Beach Resort">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>Beach Resort</h3>
+                            <p>Oceanfront luxury</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="hotels">
+                    <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800" alt="Hotel Pool">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>Resort Pool</h3>
+                            <p>Relaxation paradise</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Customer Moments -->
+                <div class="gallery-item" data-category="customers">
+                    <img src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?w=800" alt="Happy Travelers">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>Happy Travelers</h3>
+                            <p>Creating memories together</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="customers">
+                    <img src="https://images.unsplash.com/photo-1530521954074-e64f6810b32d?w=800" alt="Family Vacation">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>Family Vacation</h3>
+                            <p>Precious moments</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="customers">
+                    <img src="https://images.unsplash.com/photo-1504870712357-65ea720d6078?w=800" alt="Group Tour">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>Group Adventures</h3>
+                            <p>Friends exploring together</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="customers">
+                    <img src="https://images.unsplash.com/photo-1522158637959-30385a09e0da?w=800" alt="Couple Travel">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>Romantic Getaway</h3>
+                            <p>Love and adventure</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="destinations">
+                    <img src="https://images.unsplash.com/photo-1528127269322-539801943592?w=800" alt="Singapore">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>Singapore Lights</h3>
+                            <p>Modern city wonders</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="destinations">
+                    <img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96a47?w=800" alt="Bali">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>Bali Temple</h3>
+                            <p>Spiritual beauty</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="hotels">
+                    <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800" alt="Restaurant">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>Fine Dining</h3>
+                            <p>Culinary excellence</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="customers">
+                    <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=800" alt="Adventure">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>Adventure Time</h3>
+                            <p>Thrilling experiences</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Create Your Own Memories?</h2>
+                <p>Book your dream vacation today and become part of our travel family</p>
+                <div class="cta-buttons">
+                    <a href="booking.html" class="btn btn-primary btn-lg">Book Now</a>
+                    <a href="packages.html" class="btn btn-secondary btn-lg">View Packages</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-globe-americas"></i>
+                        <span>World Nest Holidays</span>
+                    </div>
+                    <p>Your trusted partner in creating unforgettable travel experiences. We craft journeys that
+                        inspire, delight, and create memories that last a lifetime.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer"
+                            aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"
+                            aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i
+                                class="fab fa-twitter"></i></a>
+                        <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i
+                                class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="packages.html">Tour Packages</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Tour Categories</h3>
+                    <ul>
+                        <li><a href="packages.html#domestic">Domestic Tours</a></li>
+                        <li><a href="packages.html#international">International Tours</a></li>
+                        <li><a href="packages.html#honeymoon">Honeymoon Packages</a></li>
+                        <li><a href="packages.html#family">Family Packages</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                        <li><i class="fas fa-envelope"></i> info@worldnestholidays.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Mumbai, Maharashtra</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 World Nest Holidays. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Gallery Filtering
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const galleryItems = document.querySelectorAll('.gallery-item');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active class from all buttons
+                filterBtns.forEach(b => b.classList.remove('active'));
+                // Add active class to clicked button
+                btn.classList.add('active');
+
+                const filter = btn.dataset.filter;
+
+                galleryItems.forEach(item => {
+                    if (filter === 'all' || item.dataset.category === filter) {
+                        item.style.display = 'block';
+                        setTimeout(() => {
+                            item.style.opacity = '1';
+                            item.style.transform = 'scale(1)';
+                        }, 10);
+                    } else {
+                        item.style.opacity = '0';
+                        item.style.transform = 'scale(0.8)';
+                        setTimeout(() => {
+                            item.style.display = 'none';
+                        }, 300);
+                    }
+                });
+            });
+        });
+
+        // Gallery Lightbox is already initialized in script.js
+    </script>
+    <style>
+        /* Additional styles for Gallery page */
+        .page-header {
+            background: url('https://images.unsplash.com/photo-1503220317375-aaad61436b1b?w=1920') center/cover;
+            padding: 200px 0 100px;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+
+        .page-header-content {
+            position: relative;
+            z-index: 1;
+            background: rgba(0, 0, 0, 0.3);
+            padding: 3rem;
+            border-radius: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+            backdrop-filter: blur(5px);
+        }
+
+        .page-header-content h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            color: white;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+        }
+
+        .page-header-content p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        .breadcrumb {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+            font-size: 1rem;
+        }
+
+        .breadcrumb a {
+            color: white;
+            transition: 0.3s;
+        }
+
+        .breadcrumb a:hover {
+            opacity: 0.8;
+        }
+
+        .gallery-filter {
+            background: white;
+            padding: 2rem 0;
+            box-shadow: var(--shadow-sm);
+            position: sticky;
+            top: 72px;
+            z-index: 100;
+        }
+
+        .filter-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 12px 30px;
+            background: var(--light-gray);
+            border: 2px solid transparent;
+            border-radius: 50px;
+            font-weight: 600;
+            font-family: var(--font-primary);
+            cursor: pointer;
+            transition: var(--transition-normal);
+            color: var(--dark-gray);
+        }
+
+        .filter-btn:hover {
+            background: var(--light-blue);
+            color: var(--primary-blue);
+        }
+
+        .filter-btn.active {
+            background: var(--gradient-primary);
+            color: white;
+            border-color: var(--primary-blue);
+        }
+
+        .gallery-section {
+            padding: 80px 0;
+            background: var(--gradient-light);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            transition: var(--transition-slow);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(0, 71, 171, 0.9), rgba(13, 110, 253, 0.8));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: var(--transition-normal);
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .gallery-content {
+            text-align: center;
+            color: white;
+            padding: 2rem;
+        }
+
+        .gallery-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: white;
+        }
+
+        .gallery-content p {
+            font-size: 1rem;
+            margin-bottom: 1rem;
+            opacity: 0.9;
+        }
+
+        .gallery-content i {
+            font-size: 2rem;
+            margin-top: 1rem;
+        }
+
+        .cta-section {
+            background: var(--gradient-primary);
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .cta-content h2 {
+            color: white;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .cta-content p {
+            color: white;
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .cta-buttons .btn-secondary {
+            background: white;
+            color: var(--primary-blue);
+            border: none;
+        }
+
+        .cta-buttons .btn-secondary:hover {
+            background: var(--light-gray);
+        }
+
+        @media (max-width: 768px) {
+            .page-header-content h1 {
+                font-size: 2.5rem;
+            }
+
+            .gallery-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .filter-btn {
+                padding: 10px 20px;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</body>
+
+</html>

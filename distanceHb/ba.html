@@ -1,0 +1,1208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online BA Degree | Premium Learning Experience</title>
+    <meta name="description" content="Top-tier Online BA Program. UGC-Entitled, Career-Focused, and Future-Ready.">
+
+    <!-- Favicons -->
+    <link rel="icon" href="assets/img/favicon.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <!-- Base Standard Styles (Header/Footer) -->
+    <link href="assets/css/main.css" rel="stylesheet">
+
+    <style>
+        /* ===========================================
+           CLEAN MODERN DESIGN SYSTEM - BA PAGE
+           =========================================== */
+
+        :root {
+            --primary-color: #2563eb;
+            --secondary-color: #06b6d4;
+            --accent-color: #f59e0b;
+            --dark-bg: #0f172a;
+            --light-bg: #f8fafc;
+            --text-primary: #1e293b;
+            --text-secondary: #64748b;
+            --text-light: #94a3b8;
+            --border-color: #e2e8f0;
+            --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+            --radius-sm: 0.375rem;
+            --radius-md: 0.5rem;
+            --radius-lg: 0.75rem;
+            --radius-xl: 1rem;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            line-height: 1.6;
+            color: var(--text-primary);
+            background-color: var(--light-bg);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        /* ===== HERO SECTION ===== */
+        .hero {
+            background: linear-gradient(135deg, var(--dark-bg) 0%, #1e293b 100%);
+            color: white;
+            padding: 120px 0 80px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+                radial-gradient(circle at 20% 30%, rgba(37, 99, 235, 0.15) 0%, transparent 40%),
+                radial-gradient(circle at 80% 70%, rgba(6, 182, 212, 0.15) 0%, transparent 40%),
+                radial-gradient(circle at 50% 50%, rgba(245, 158, 11, 0.1) 0%, transparent 50%);
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+                url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Ccircle cx='30' cy='30' r='1.5'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        /* Floating Shapes */
+        .floating-shapes {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .shape {
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .shape-1 {
+            width: 80px;
+            height: 80px;
+            top: 10%;
+            left: 10%;
+            animation-delay: 0s;
+        }
+
+        .shape-2 {
+            width: 60px;
+            height: 60px;
+            top: 20%;
+            right: 15%;
+            animation-delay: 2s;
+        }
+
+        .shape-3 {
+            width: 100px;
+            height: 100px;
+            bottom: 20%;
+            left: 20%;
+            animation-delay: 4s;
+        }
+
+        .shape-4 {
+            width: 70px;
+            height: 70px;
+            bottom: 10%;
+            right: 10%;
+            animation-delay: 1s;
+        }
+
+        .shape-5 {
+            width: 50px;
+            height: 50px;
+            top: 60%;
+            left: 70%;
+            animation-delay: 3s;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(180deg); }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 0.5rem 1rem;
+            border-radius: 2rem;
+            font-size: 0.875rem;
+            font-weight: 600;
+            margin-bottom: 2rem;
+        }
+
+        .hero-title {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            line-height: 1.1;
+            animation: slideUp 0.8s ease-out;
+        }
+
+        .hero-subtitle {
+            font-size: 1.25rem;
+            color: var(--text-light);
+            max-width: 600px;
+            margin: 0 auto 2rem;
+            line-height: 1.6;
+        }
+
+        /* Key Highlights */
+        .hero-highlights {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .highlight-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 0.75rem 1.5rem;
+            border-radius: 2rem;
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: white;
+        }
+
+        .highlight-item i {
+            color: var(--accent-color);
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.875rem 2rem;
+            border-radius: 2rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .btn-primary {
+            background: var(--primary-color);
+            color: white;
+            box-shadow: 0 4px 14px 0 rgba(37, 99, 235, 0.39);
+        }
+
+        .btn-primary:hover {
+            background: #1d4ed8;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px 0 rgba(37, 99, 235, 0.5);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: white;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-2px);
+        }
+
+        /* Animations */
+        .animate-fade-in {
+            animation: fadeInUp 0.6s ease-out;
+        }
+
+        .animate-fade-in:nth-child(1) { animation-delay: 0.1s; }
+        .animate-fade-in:nth-child(2) { animation-delay: 0.3s; }
+        .animate-fade-in:nth-child(3) { animation-delay: 0.5s; }
+        .animate-fade-in:nth-child(4) { animation-delay: 0.7s; }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ===== STATS SECTION ===== */
+        .stats {
+            margin-top: -60px;
+            position: relative;
+            z-index: 10;
+            padding: 0 1rem;
+        }
+
+        .stats-grid {
+            background: white;
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow-xl);
+            padding: 3rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .stat-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .stat-icon {
+            width: 4rem;
+            height: 4rem;
+            background: linear-gradient(135deg, #e0f2fe, #bae6fd);
+            border-radius: var(--radius-lg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-color);
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+
+        .stat-content h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+        }
+
+        .stat-content p {
+            color: var(--text-secondary);
+            font-size: 0.875rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        /* ===== FEATURES SECTION ===== */
+        .features {
+            padding: 100px 0;
+            background: white;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-label {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 2rem;
+            font-size: 0.875rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 1rem;
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--text-primary);
+        }
+
+        .section-description {
+            font-size: 1.125rem;
+            color: var(--text-secondary);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .feature-card {
+            background: white;
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-xl);
+            padding: 2.5rem;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-xl);
+            border-color: var(--primary-color);
+        }
+
+        .feature-card.feature-large {
+            grid-column: span 2;
+            background: linear-gradient(135deg, var(--primary-color), #1d4ed8);
+            color: white;
+        }
+
+        .feature-icon {
+            width: 3rem;
+            height: 3rem;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: var(--radius-lg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            color: white;
+        }
+
+        .feature-card:not(.feature-large) .feature-icon {
+            background: linear-gradient(135deg, #e0f2fe, #bae6fd);
+            color: var(--primary-color);
+        }
+
+        .feature-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .feature-description {
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+
+        .feature-card.feature-large .feature-description {
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        /* ===== CURRICULUM SECTION ===== */
+        .curriculum {
+            padding: 100px 0;
+            background: var(--light-bg);
+        }
+
+        .curriculum-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .curriculum-item {
+            background: white;
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-xl);
+            margin-bottom: 1.5rem;
+            overflow: hidden;
+            transition: var(--transition);
+        }
+
+        .curriculum-item:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-2px);
+        }
+
+        .curriculum-header {
+            padding: 2rem;
+            background: white;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 700;
+            font-size: 1.125rem;
+            transition: var(--transition);
+        }
+
+        .curriculum-header:hover {
+            background: #f8fafc;
+        }
+
+        .curriculum-header.active {
+            background: var(--primary-color);
+            color: white;
+        }
+
+        .curriculum-toggle {
+            font-size: 1.25rem;
+            transition: var(--transition);
+        }
+
+        .curriculum-header.active .curriculum-toggle {
+            transform: rotate(180deg);
+        }
+
+        .curriculum-body {
+            padding: 0 2rem 2rem;
+            display: none;
+        }
+
+        .curriculum-body.active {
+            display: block;
+        }
+
+        .subject-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+        }
+
+        .subject-tag {
+            background: #f1f5f9;
+            border: 1px solid var(--border-color);
+            padding: 0.5rem 1rem;
+            border-radius: 2rem;
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: var(--text-secondary);
+            transition: var(--transition);
+        }
+
+        .subject-tag:hover {
+            background: var(--primary-color);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        /* ===== CAREERS SECTION ===== */
+        .careers {
+            padding: 100px 0;
+            background: white;
+        }
+
+        .careers-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .career-card {
+            background: white;
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-xl);
+            padding: 2rem;
+            transition: var(--transition);
+            height: 100%;
+        }
+
+        .career-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .career-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .career-icon {
+            width: 3rem;
+            height: 3rem;
+            background: linear-gradient(135deg, #fef3c7, #fde68a);
+            border-radius: var(--radius-lg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #d97706;
+            font-size: 1.25rem;
+            margin-right: 1rem;
+            flex-shrink: 0;
+        }
+
+        .career-title {
+            font-size: 1.125rem;
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+        }
+
+        .career-subtitle {
+            color: var(--text-secondary);
+            font-size: 0.875rem;
+        }
+
+        .career-list {
+            list-style: none;
+        }
+
+        .career-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.75rem 0;
+            border-bottom: 1px solid #f1f5f9;
+        }
+
+        .career-item:last-child {
+            border-bottom: none;
+        }
+
+        .career-role {
+            font-weight: 500;
+        }
+
+        .career-salary {
+            background: #dcfce7;
+            color: #166534;
+            padding: 0.25rem 0.75rem;
+            border-radius: 1rem;
+            font-size: 0.75rem;
+            font-weight: 700;
+        }
+
+        /* ===== CTA SECTION ===== */
+        .cta {
+            background: linear-gradient(135deg, var(--dark-bg) 0%, #1e293b 100%);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .cta-title {
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .cta-subtitle {
+            font-size: 1.125rem;
+            color: var(--text-light);
+            margin-bottom: 2rem;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* ===== RESPONSIVE DESIGN ===== */
+        @media (max-width: 768px) {
+            .hero {
+                padding: 80px 0 60px;
+            }
+
+            .hero-title {
+                font-size: 2.5rem;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+                padding: 2rem;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .feature-card.feature-large {
+                grid-column: span 1;
+            }
+
+            .careers-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .curriculum-header {
+                padding: 1.5rem;
+                font-size: 1rem;
+            }
+
+            .curriculum-body {
+                padding: 0 1.5rem 1.5rem;
+            }
+        }
+
+        /* ===== ANIMATIONS ===== */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-fade-in {
+            animation: fadeInUp 0.6s ease-out;
+        }
+
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header (Kept Standard for Navigation) -->
+    <header id="header" class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <img src="assets/img/logo.png" alt="Distance Study Hub Logo" class="logo-img">
+                </a>
+                <nav id="navmenu" class="navmenu">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li class="dropdown">
+                            <a href="courses.html" class="active">Courses <i class="bi bi-chevron-down"></i></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="ba.html" class="active">BA</a></li>
+                                <li><a href="bba.html">BBA</a></li>
+                                <li><a href="bca.html">BCA</a></li>
+                                <li><a href="mba.html">MBA</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                    <i class="mobile-nav-toggle bi bi-list"></i>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Loading Screen -->
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+        </div>
+
+        <!-- 1. HERO -->
+        <section class="hero">
+            <!-- Floating Shapes -->
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+                <div class="shape shape-5"></div>
+            </div>
+            
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-badge animate-fade-in">
+                        <i class="bi bi-patch-check-fill"></i>
+                        UGC & DEB APPROVED v2024
+                    </div>
+                    <h1 class="hero-title animate-fade-in">
+                        Redefine Your Future with a <br>
+                        <span style="color: var(--secondary-color);">Bachelor of Arts</span>
+                    </h1>
+                    <p class="hero-subtitle animate-fade-in">
+                        A next-generation online degree program designed for the modern learner.
+                        Combine academic excellence with the flexibility to work, travel, and grow.
+                    </p>
+                    
+                    <!-- Key Highlights -->
+                    <div class="hero-highlights animate-fade-in">
+                        <div class="highlight-item">
+                            <i class="bi bi-check-circle-fill"></i>
+                            <span>Industry-Ready Skills</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="bi bi-check-circle-fill"></i>
+                            <span>Flexible Learning</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="bi bi-check-circle-fill"></i>
+                            <span>Expert Faculty</span>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-buttons animate-fade-in">
+                        <a href="#curriculum" class="btn btn-primary">
+                            <i class="bi bi-book-half"></i>
+                            View Syllabus
+                        </a>
+                        <a href="assets/brochure.pdf" class="btn btn-secondary">
+                            <i class="bi bi-arrow-down-circle"></i>
+                            Download Brochure
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        </section>
+
+        <!-- 2. STATS -->
+        <div class="stats">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-icon">
+                            <i class="bi bi-mortarboard"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3>Undergrad</h3>
+                            <p>Degree Level</p>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-icon">
+                            <i class="bi bi-clock-history"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3>3 Years</h3>
+                            <p>Duration</p>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-icon">
+                            <i class="bi bi-globe"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3>100% Online</h3>
+                            <p>Learning Mode</p>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-icon">
+                            <i class="bi bi-trophy"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3>NAAC A+</h3>
+                            <p>Accreditation</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3. FEATURES -->
+        <section class="features">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-label">Why Choose Us?</div>
+                    <h2 class="section-title">More Than Just a Degree</h2>
+                </div>
+
+                <div class="features-grid">
+                    <!-- Feature 1 (Large) -->
+                    <div class="feature-card feature-large">
+                        <div class="feature-icon">
+                            <i class="bi bi-award"></i>
+                        </div>
+                        <h3 class="feature-title">Global Recognition</h3>
+                        <p class="feature-description">Your degree is recognized globally. Whether you plan to study abroad, apply for government jobs, or work in MNCs, this degree holds the same value as a regular on-campus one.</p>
+                    </div>
+
+                    <!-- Feature 2 -->
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-wallet2"></i>
+                        </div>
+                        <h4 class="feature-title">Budget Friendly</h4>
+                        <p class="feature-description">Quality education at a fraction of the cost. Pay in easy installments.</p>
+                    </div>
+
+                    <!-- Feature 3 -->
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-laptop"></i>
+                        </div>
+                        <h4 class="feature-title">LMS Access</h4>
+                        <p class="feature-description">24/7 access to recorded lectures, e-books, and discussion forums.</p>
+                    </div>
+
+                    <!-- Feature 4 -->
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-journal-check"></i>
+                        </div>
+                        <h4 class="feature-title">Exam Focused</h4>
+                        <p class="feature-description">Syllabus aligned with UPSC & SSC for competitive exam aspirants.</p>
+                    </div>
+
+                    <!-- Feature 5 -->
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-people"></i>
+                        </div>
+                        <h4 class="feature-title">Live Mentorship</h4>
+                        <p class="feature-description">Weekly live doubt clearing sessions with expert faculty.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. CURRICULUM -->
+        <section id="curriculum" class="curriculum">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-label">Syllabus</div>
+                    <h2 class="section-title">What You Will Learn</h2>
+                    <p class="section-description">A structured roadmap to mastery.</p>
+                </div>
+
+                <div class="curriculum-container">
+                    <!-- Year 1 -->
+                    <div class="curriculum-item">
+                        <div class="curriculum-header" onclick="toggleAccordion('year1')">
+                            <span><i class="bi bi-1-circle-fill"></i> Year 1: Foundation</span>
+                            <i class="bi bi-chevron-down curriculum-toggle"></i>
+                        </div>
+                        <div id="year1" class="curriculum-body active">
+                            <div class="subject-list">
+                                <span class="subject-tag">English Communication</span>
+                                <span class="subject-tag">Hindi Bhasha</span>
+                                <span class="subject-tag">Environmental Studies</span>
+                                <span class="subject-tag">Ancient History</span>
+                                <span class="subject-tag">Political Theory</span>
+                                <span class="subject-tag">Microeconomics</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Year 2 -->
+                    <div class="curriculum-item">
+                        <div class="curriculum-header" onclick="toggleAccordion('year2')">
+                            <span><i class="bi bi-2-circle-fill"></i> Year 2: Intermediate</span>
+                            <i class="bi bi-chevron-down curriculum-toggle"></i>
+                        </div>
+                        <div id="year2" class="curriculum-body">
+                            <div class="subject-list">
+                                <span class="subject-tag">Medieval History</span>
+                                <span class="subject-tag">Comparative Politics</span>
+                                <span class="subject-tag">Macroeconomics</span>
+                                <span class="subject-tag">Sociology Basics</span>
+                                <span class="subject-tag">Creative Writing</span>
+                                <span class="subject-tag">Human Rights</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Year 3 -->
+                    <div class="curriculum-item">
+                        <div class="curriculum-header" onclick="toggleAccordion('year3')">
+                            <span><i class="bi bi-3-circle-fill"></i> Year 3: Advanced</span>
+                            <i class="bi bi-chevron-down curriculum-toggle"></i>
+                        </div>
+                        <div id="year3" class="curriculum-body">
+                            <div class="subject-list">
+                                <span class="subject-tag">Modern World History</span>
+                                <span class="subject-tag">International Relations</span>
+                                <span class="subject-tag">Indian Economy</span>
+                                <span class="subject-tag">Research Methods</span>
+                                <span class="subject-tag">Public Administration</span>
+                                <span class="subject-tag">Final Project</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. CAREERS -->
+        <section class="careers">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Unlock High-Value Careers</h2>
+                    <p class="section-description">Where can a BA degree take you?</p>
+                </div>
+
+                <div class="careers-grid">
+                    <div class="career-card">
+                        <div class="career-header">
+                            <div class="career-icon">
+                                <i class="bi bi-building"></i>
+                            </div>
+                            <div>
+                                <h3 class="career-title">Government</h3>
+                                <p class="career-subtitle">Stable & Prestigious</p>
+                            </div>
+                        </div>
+                        <ul class="career-list">
+                            <li class="career-item">
+                                <span class="career-role">IAS / IPS Officer</span>
+                                <span class="career-salary">₹1L+</span>
+                            </li>
+                            <li class="career-item">
+                                <span class="career-role">SSC Officer</span>
+                                <span class="career-salary">₹60k+</span>
+                            </li>
+                            <li class="career-item">
+                                <span class="career-role">Bank PO</span>
+                                <span class="career-salary">₹50k+</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="career-card">
+                        <div class="career-header">
+                            <div class="career-icon">
+                                <i class="bi bi-laptop"></i>
+                            </div>
+                            <div>
+                                <h3 class="career-title">Corporate</h3>
+                                <p class="career-subtitle">Fast Growth</p>
+                            </div>
+                        </div>
+                        <ul class="career-list">
+                            <li class="career-item">
+                                <span class="career-role">Content Manager</span>
+                                <span class="career-salary">₹6L/yr</span>
+                            </li>
+                            <li class="career-item">
+                                <span class="career-role">Digital Marketer</span>
+                                <span class="career-salary">₹5L/yr</span>
+                            </li>
+                            <li class="career-item">
+                                <span class="career-role">HR Specialist</span>
+                                <span class="career-salary">₹4.5L/yr</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="career-card">
+                        <div class="career-header">
+                            <div class="career-icon">
+                                <i class="bi bi-book"></i>
+                            </div>
+                            <div>
+                                <h3 class="career-title">Education</h3>
+                                <p class="career-subtitle">Impactful</p>
+                            </div>
+                        </div>
+                        <ul class="career-list">
+                            <li class="career-item">
+                                <span class="career-role">Professor</span>
+                                <span class="career-salary">₹8L/yr</span>
+                            </li>
+                            <li class="career-item">
+                                <span class="career-role">Teacher</span>
+                                <span class="career-salary">₹4L/yr</span>
+                            </li>
+                            <li class="career-item">
+                                <span class="career-role">Counselor</span>
+                                <span class="career-salary">₹4L/yr</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. CTA -->
+        <section class="cta">
+            <div class="container">
+                <h2 class="cta-title">Ready to Start Your Journey?</h2>
+                <p class="cta-subtitle">Join thousands of successful graduates. Admissions closing soon!</p>
+                <div class="hero-buttons">
+                    <a href="contact.html" class="btn btn-primary">
+                        Apply Now
+                    </a>
+                    <a href="assets/brochure.pdf" class="btn btn-secondary">
+                        <i class="bi bi-arrow-down-circle"></i>
+                        Download Brochure
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer (Standard) -->
+    <footer id="footer" class="footer">
+        <div class="footer-wave">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path
+                    d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z"
+                    opacity=".25" class="footer-wave-path"></path>
+                <path
+                    d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z"
+                    opacity=".5" class="footer-wave-path"></path>
+                <path
+                    d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z"
+                    class="footer-wave-path"></path>
+            </svg>
+        </div>
+        <div class="footer-content">
+            <div class="container">
+                <div class="footer-main">
+                    <div class="footer-grid-new">
+                        <div class="footer-section footer-about-new">
+                            <h3 class="footer-heading"><span class="gradient-text">Distance Study</span> Hub</h3>
+                            <p class="footer-description">Empowering learners across India.</p>
+                            <div class="footer-social-new">
+                                <a href="#" class="social-link-new"><i class="bi bi-facebook"></i></a>
+                                <a href="#" class="social-link-new"><i class="bi bi-twitter-x"></i></a>
+                                <a href="#" class="social-link-new"><i class="bi bi-instagram"></i></a>
+                            </div>
+                        </div>
+                        <div class="footer-section">
+                            <h4 class="footer-title-new">Quick Links</h4>
+                            <ul class="footer-links-new">
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="about.html">About</a></li>
+                                <li><a href="courses.html">Courses</a></li>
+                                <li><a href="contact.html">Contact</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom-new" style="text-align: center; padding: 20px;">
+                <p>&copy; 2024 Distance Study Hub. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js"></script>
+    <script>
+        // Enhanced Accordion with Animation
+        function toggleAccordion(id) {
+            const body = document.getElementById(id);
+            const header = body.previousElementSibling;
+            const allBodies = document.querySelectorAll('.curriculum-body');
+            const allHeaders = document.querySelectorAll('.curriculum-header');
+
+            // Hide all bodies and remove active class
+            allBodies.forEach(el => {
+                el.classList.remove('active');
+            });
+            allHeaders.forEach(el => el.classList.remove('active'));
+
+            // Show target with animation
+            if (!body.classList.contains('active')) {
+                body.classList.add('active');
+                header.classList.add('active');
+            }
+        }
+
+        // Scroll Reveal Animation
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-in');
+                }
+            });
+        }, observerOptions);
+
+        // Observe sections for animation
+        document.querySelectorAll('section').forEach(section => {
+            observer.observe(section);
+        });
+
+        // Smooth Scrolling for Anchor Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add loading animation to elements
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add fade-in animation to key elements
+            const elementsToAnimate = document.querySelectorAll('.feature-card, .career-card, .curriculum-item');
+            elementsToAnimate.forEach((element, index) => {
+                element.style.opacity = '0';
+                element.style.transform = 'translateY(20px)';
+                element.style.transition = 'all 0.6s ease';
+
+                setTimeout(() => {
+                    element.style.opacity = '1';
+                    element.style.transform = 'translateY(0)';
+                }, index * 100);
+            });
+        });
+    </script>
+</body>
+
+</html>

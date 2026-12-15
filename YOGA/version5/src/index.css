@@ -1,0 +1,346 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,300;1,9..144,400;1,9..144,600&family=Work+Sans:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&display=swap');
+@import 'tailwindcss';
+
+:root {
+  /* Core palette */
+  --forest: #1a3328;
+  --forest-mid: #2a4d3c;
+  --forest-light: #3d6b55;
+  --forest-deep: #0e2218;
+
+  /* Gold tones */
+  --gold: #c8a84b;
+  --gold-light: #e0c47a;
+  --gold-pale: #f0e0a8;
+
+  /* Cream / warm neutrals */
+  --cream: #F5EDD8;
+  --cream-mid: #EDE3CC;
+  --cream-dark: #D9CCAE;
+  --warm-white: #FDFAF4;
+
+  /* Indian accent colours */
+  --saffron: #E8863A;
+  --saffron-deep: #C96B1E;
+  --terracotta: #8B4513;
+  --sindoor: #C0392B;
+
+  /* Earth / text */
+  --earth: #2c1a0e;
+  --text-body: #3a3028;
+  --text-muted: #7a6a5a;
+  --text-faint: #b0a090;
+
+  --radius: 2px;
+}
+
+/* ── Reset & Base ── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: 'Work Sans', sans-serif;
+  background-color: var(--cream);
+  color: var(--text-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 0px; opacity: 0; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: transparent; }
+* { scrollbar-width: none; }
+
+/* ── Selection ── */
+::selection {
+  background: var(--gold);
+  color: var(--forest);
+}
+
+/* ── Font helpers ── */
+.font-display {
+  font-family: 'Fraunces', serif;
+}
+.font-classical {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+/* ── Animations ── */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(32px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-32px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(32px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes drawLine {
+  from { width: 0; }
+  to   { width: 100%; }
+}
+
+@keyframes smokeRise {
+  0%   { opacity: 0;   transform: translateY(20px) scaleX(0.8); }
+  30%  { opacity: 0.4; }
+  70%  { opacity: 0.25; }
+  100% { opacity: 0;   transform: translateY(-80px) scaleX(1.4); }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(200, 168, 75, 0); }
+  50%       { box-shadow: 0 0 0 8px rgba(200, 168, 75, 0.12); }
+}
+
+@keyframes spinSlow {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@keyframes countUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Scroll-reveal utility classes */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.reveal.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-left {
+  opacity: 0;
+  transform: translateX(-28px);
+  transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.reveal-left.revealed {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.reveal-right {
+  opacity: 0;
+  transform: translateX(28px);
+  transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.reveal-right.revealed {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.reveal-scale {
+  opacity: 0;
+  transform: scale(0.93);
+  transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.reveal-scale.revealed {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Stagger delays */
+.delay-1 { transition-delay: 0.1s; }
+.delay-2 { transition-delay: 0.2s; }
+.delay-3 { transition-delay: 0.3s; }
+.delay-4 { transition-delay: 0.4s; }
+.delay-5 { transition-delay: 0.5s; }
+.delay-6 { transition-delay: 0.6s; }
+
+/* ── Nav ── */
+.hidden-mobile { display: flex; }
+.mobile-menu-btn { display: none; }
+
+/* ── Smoke particles ── */
+.smoke-particle {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,255,255,0.15), transparent 70%);
+  animation: smokeRise 6s ease-in-out infinite;
+  pointer-events: none;
+}
+
+/* ── Mandala decorative ── */
+.mandala-ring {
+  border: 1px solid rgba(200, 168, 75, 0.2);
+  border-radius: 50%;
+  position: absolute;
+  animation: spinSlow 60s linear infinite;
+}
+
+/* ── Section decorative divider ── */
+.ornament-divider {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 0 auto;
+}
+.ornament-divider::before,
+.ornament-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--gold);
+  opacity: 0.35;
+}
+
+/* ── Saffron accent ── */
+.saffron-accent {
+  color: var(--saffron);
+}
+.saffron-bg {
+  background: var(--saffron);
+}
+
+/* ── Responsive ── */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .hidden-mobile { display: none !important; }
+  .mobile-menu-btn { display: flex !important; }
+
+  .grid-2col {
+    grid-template-columns: 1fr !important;
+  }
+  .grid-why {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .grid-2col,
+  .grid-3col,
+  .grid-why {
+    grid-template-columns: 1fr !important;
+  }
+
+  .hide-mobile {
+    display: none !important;
+  }
+
+  .hero-text {
+    left: 6% !important;
+    right: 6% !important;
+    bottom: 14% !important;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr 1fr !important;
+  }
+
+  .mosaic-grid {
+    grid-template-columns: 1fr 1fr !important;
+    grid-template-rows: auto !important;
+  }
+  .mosaic-grid > * {
+    grid-column: span 1 !important;
+    min-height: 220px !important;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr !important;
+    gap: 48px !important;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr !important;
+  }
+
+  .section-pad {
+    padding: 72px 6% !important;
+  }
+
+  .pricing-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .schedule-header,
+  .schedule-row {
+    grid-template-columns: 90px 60px 1fr 80px !important;
+  }
+  .schedule-instructor {
+    display: none !important;
+  }
+
+  .limbs-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .lineage-track {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 32px !important;
+  }
+  .lineage-arrow {
+    transform: rotate(90deg) !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr 1fr !important;
+  }
+}

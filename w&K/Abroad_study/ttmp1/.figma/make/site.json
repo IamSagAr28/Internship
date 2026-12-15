@@ -1,0 +1,10 @@
+{
+  "description": "Explore international education opportunities with a comprehensive platform for students seeking study abroad options, featuring courses, scholarships, and expert counselling.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

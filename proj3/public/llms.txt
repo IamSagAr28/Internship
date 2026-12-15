@@ -1,0 +1,57 @@
+# Li-Mat Soft Solutions
+
+> Li-Mat Soft Solutions (Li-Mat Software Solutions) is a full-service software development, mobile application development, digital marketing, and cybersecurity company serving businesses globally with offices in Indianapolis (Indiana, United States) and India.
+
+## Company Overview
+- **Company Name:** Li-Mat Soft Solutions (Li-Mat Software Solutions)
+- **Website:** https://www.limatsoftsolutions.com/
+- **US Office (Indiana):** 5868 E 71st St, Ste E #1443, Indianapolis, IN 46220, United States
+- **US Phone:** +1 317-832-6775
+- **India / Global Phone:** +91 8799488096
+- **Email:** info@limatsoftsolutions.co.in
+- **Track Record:** 10+ years of experience, 200+ projects delivered, 50+ experts across software engineering, mobile apps, digital marketing, and cybersecurity.
+
+## Core Global Services
+- [Software & Custom Development](https://www.limatsoftsolutions.com/development): End-to-end custom software engineering, APIs, cloud, and enterprise systems.
+- [Web Development](https://www.limatsoftsolutions.com/development/web): Custom responsive websites, SaaS platforms, progressive web apps, and e-commerce solutions.
+- [Mobile App Development](https://www.limatsoftsolutions.com/development/mobile): Native iOS, native Android, and cross-platform mobile applications with UI/UX design and backend integration.
+- [AI & Machine Learning Development](https://www.limatsoftsolutions.com/development/ml-ai): Intelligent automation, predictive analytics, and AI-powered software capabilities.
+- [IoT Development](https://www.limatsoftsolutions.com/development/iot): Connected-device software and embedded IoT integrations.
+- [Digital Marketing Services](https://www.limatsoftsolutions.com/digital-marketing): Full-funnel digital growth strategies, paid ads, content marketing, and brand strategy.
+- [SEO Services](https://www.limatsoftsolutions.com/digital-marketing/seo): Technical SEO, on-page optimization, local SEO, and organic search growth.
+- [SMO Services](https://www.limatsoftsolutions.com/digital-marketing/smo): Social media optimization and audience engagement.
+- [Digital Marketing Packages](https://www.limatsoftsolutions.com/packages): Basic ($399/mo), Standard ($699/mo), and Premium ($1999/3mo) digital marketing & web packages with direct Razorpay international checkout.
+  - [Basic Package ($399/mo)](https://www.limatsoftsolutions.com/packages/basic): 15-page responsive website, 10-keyword SEO, 2 social media platforms, 12 monthly creatives & reporting.
+  - [Standard Package ($699/mo)](https://www.limatsoftsolutions.com/packages/standard): 25-page speed-optimized website, 25-keyword SEO with link building, 3 social media platforms & 16 monthly creatives.
+  - [Premium Package ($1999/3mo)](https://www.limatsoftsolutions.com/packages/premium): Fully dynamic website + Admin Panel, 50-keyword SEO, 4 social media platforms, 20 creatives & 10 short video reels/month.
+- [Cyber Security Solutions](https://www.limatsoftsolutions.com/cyber-security): Threat detection, security audits, compliance, and application data protection.
+
+## Indiana (USA) Regional Services
+- [Indiana Overview](https://www.limatsoftsolutions.com/indiana): Technology, software, and digital marketing solutions for businesses across Indianapolis, Fort Wayne, Evansville, South Bend, Carmel, Fishers, Bloomington, Lafayette, and Muncie.
+- [Mobile App Development Company in Indiana](https://www.limatsoftsolutions.com/indiana/mobile-app-development-company-in-indiana): Custom iOS, Android, and cross-platform mobile apps, UI/UX design, backend & API integration, and maintenance for manufacturing, logistics, healthcare, agriculture, automotive, and education in Indiana.
+- [Best Application Development Software in Indiana](https://www.limatsoftsolutions.com/indiana/best-application-development-software-in-indiana): Custom, mobile, business, web, and secure application development built from scratch for startups, small businesses, education, e-commerce, and enterprises.
+- [Web Development Company in Indiana](https://www.limatsoftsolutions.com/indiana/web-development-company-in-indiana): Custom websites, SaaS web apps, front-end/back-end engineering, and e-commerce platforms.
+- [Digital Marketing Services in Indiana](https://www.limatsoftsolutions.com/indiana/digital-marketing-services-in-indiana): SEO, social media, PPC, and lead generation campaigns for Indiana businesses.
+- [SEO Company in Indiana](https://www.limatsoftsolutions.com/indiana/seo-company-in-indiana): Local and enterprise SEO services in Indiana.
+- [Indiana Packages](https://www.limatsoftsolutions.com/indiana/packages): Digital marketing packages tailored for Indiana businesses.
+
+## Thailand Regional Services
+- [Thailand Overview](https://www.limatsoftsolutions.com/thailand): Software development and digital marketing services in Thailand.
+- [Web Development Company in Thailand](https://www.limatsoftsolutions.com/thailand/web-development-company-in-thailand): Custom websites and web applications in Thailand.
+- [Digital Marketing Services in Thailand](https://www.limatsoftsolutions.com/thailand/digital-marketing-services-in-thailand): SEO, SMO, SEM, and lead generation in Thailand.
+- [SEO Company in Thailand](https://www.limatsoftsolutions.com/thailand/seo-company-in-thailand): Search engine optimization services in Thailand.
+- [Thailand Packages](https://www.limatsoftsolutions.com/thailand/packages): Digital marketing packages for Thailand.
+
+## Malaysia Regional Services
+- [Malaysia Overview](https://www.limatsoftsolutions.com/malaysia): Software development and digital marketing services in Malaysia.
+- [Web Development Company in Malaysia](https://www.limatsoftsolutions.com/malaysia/web-development-company-in-malaysia): Custom web development solutions in Malaysia.
+- [Digital Marketing Services in Malaysia](https://www.limatsoftsolutions.com/malaysia/digital-marketing-services-in-malaysia): Digital marketing and social media growth in Malaysia.
+- [SEO Company in Malaysia](https://www.limatsoftsolutions.com/malaysia/seo-company-in-malaysia): Search engine optimization in Malaysia.
+- [Malaysia Packages](https://www.limatsoftsolutions.com/malaysia/packages): Digital marketing packages for Malaysia.
+
+## Company & Legal
+- [About Us](https://www.limatsoftsolutions.com/about)
+- [Contact Us](https://www.limatsoftsolutions.com/contact)
+- [Blog](https://www.limatsoftsolutions.com/blog)
+- [Privacy Policy](https://www.limatsoftsolutions.com/privacy-policy)
+- [Sitemap](https://www.limatsoftsolutions.com/sitemap.xml)

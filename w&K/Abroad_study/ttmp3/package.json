@@ -1,0 +1,14 @@
+{
+  "name": "ki-aspire-aabroad-consultancy",
+  "version": "1.0.0",
+  "description": "Ki Aspire Aabroad - Study Abroad Consultancy Official Website",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx -y serve . -l 3000",
+    "dev": "npx -y serve . -l 3000",
+    "serve:py": "python -m http.server 3000"
+  },
+  "keywords": ["study-abroad", "education-consultancy", "ki-aspire-aabroad", "admissions"],
+  "author": "Antigravity",
+  "license": "ISC"
+}

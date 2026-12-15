@@ -1,0 +1,32 @@
+# Shopify Configuration
+VITE_SHOPIFY_STORE_URL=
+VITE_SHOPIFY_STOREFRONT_TOKEN=
+VITE_SHOPIFY_API_VERSION=2024-01
+
+# Google OAuth
+VITE_GOOGLE_CLIENT_ID=
+GOOGLE_CLIENT_SECRET=
+
+# Server Configuration
+PORT=5000
+NODE_ENV=production
+SESSION_SECRET=
+
+# URLs
+FRONTEND_URL=http://localhost:3000
+BACKEND_URL=http://localhost:5000
+VITE_API_URL=http://localhost:5000
+
+# Shopify Admin (for backend)
+SHOPIFY_STORE=
+SHOPIFY_ADMIN_TOKEN=
+
+# Newsletter ESP (Brevo)
+# Create in Brevo: Settings -> SMTP & API -> API Keys
+BREVO_API_KEY=
+
+# Optional: Add contacts to a specific list (Brevo: Contacts -> Lists -> ID)
+BREVO_LIST_ID=
+
+# Optional: show a code immediately after subscribe
+NEWSLETTER_DISCOUNT_CODE=NIVARAN10

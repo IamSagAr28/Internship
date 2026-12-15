@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online MSW Degree in India | Distance Social Work Programs</title>
+    <meta name="description"
+        content="Shape a better society with flexible, UGC-approved online MSW degree programs. Master community development and social leadership from India's top universities.">
+    <meta name="keywords"
+        content="Online MSW Education, MSW Distance Education, Online MSW Degree Programs, Master of Social Work India">
+
+    <!-- Favicons -->
+    <link rel="icon" href="assets/img/favicon.png">
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <!-- Main CSS File -->
+    <link href="assets/css/main.css" rel="stylesheet">
+
+    <style>
+        /* Transparent Header */
+        #header {
+            background: transparent !important;
+            position: absolute;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        /* Custom Styles for Unique Layout */
+        .msw-hero {
+            background: linear-gradient(135deg, rgba(88, 28, 135, 0.95), rgba(219, 39, 119, 0.85)), url('assets/img/page-online.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 70vh;
+            padding-top: 120px;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .msw-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 30% 50%, rgba(244, 114, 182, 0.2), transparent 50%),
+                radial-gradient(circle at 70% 80%, rgba(192, 132, 252, 0.2), transparent 50%);
+        }
+
+        .floating-badge {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 50px;
+            padding: 12px 30px;
+            display: inline-block;
+            margin-bottom: 30px;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        .diagonal-section {
+            position: relative;
+            background: linear-gradient(135deg, #fdf2f8 0%, #f5f3ff 100%);
+            padding: 120px 0;
+            clip-path: polygon(0 5%, 100% 0, 100% 95%, 0 100%);
+            margin: -60px 0;
+        }
+
+        .feature-box {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .feature-box::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 5px;
+            height: 0;
+            background: linear-gradient(180deg, #db2777, #9333ea);
+            transition: height 0.4s ease;
+        }
+
+        .feature-box:hover::before {
+            height: 100%;
+        }
+
+        .feature-box:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 30px 80px rgba(219, 39, 119, 0.25);
+        }
+
+        .timeline-card {
+            position: relative;
+            padding-left: 60px;
+            margin-bottom: 40px;
+        }
+
+        .timeline-card::before {
+            content: '';
+            position: absolute;
+            left: 20px;
+            top: 0;
+            bottom: -40px;
+            width: 2px;
+            background: linear-gradient(180deg, #db2777, #c084fc, #f472b6);
+        }
+
+        .timeline-card::after {
+            content: attr(data-year);
+            position: absolute;
+            left: 0;
+            top: 10px;
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, #db2777, #9333ea);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 16px;
+            box-shadow: 0 4px 15px rgba(219, 39, 119, 0.4);
+        }
+
+        .benefit-pill {
+            background: linear-gradient(135deg, #701a75 0%, #db2777 100%);
+            color: white;
+            padding: 20px 35px;
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            gap: 20px;
+            box-shadow: 0 10px 30px rgba(219, 39, 119, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .benefit-pill:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 50px rgba(219, 39, 119, 0.6);
+        }
+
+        .grid-mosaic {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 30px;
+        }
+
+        .mosaic-large {
+            grid-column: span 8;
+        }
+
+        .mosaic-small {
+            grid-column: span 4;
+        }
+
+        @media (max-width: 768px) {
+
+            .mosaic-large,
+            .mosaic-small {
+                grid-column: span 12;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header id="header" class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <img src="assets/img/logo.png" alt="Distance Study Hub Logo" class="logo-img">
+                </a>
+
+                <nav id="navmenu" class="navmenu">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li class="dropdown">
+                            <a href="courses.html" class="active">Courses <i class="bi bi-chevron-down"></i></a>
+                            <ul class="dropdown-menu">
+                                <li class="dropdown-submenu">
+                                    <a href="courses.html#undergraduate">Undergraduate <i
+                                            class="bi bi-chevron-right"></i></a>
+                                    <ul class="dropdown-menu">
+                                        <li><a href="ba.html">BA</a></li>
+                                        <li><a href="bba.html">BBA</a></li>
+                                        <li><a href="bca.html">BCA</a></li>
+                                        <li><a href="bcom.html">B.Com</a></li>
+                                        <li><a href="b-ed.html">B.Ed</a></li>
+                                        <li><a href="bsc.html">BSc</a></li>
+                                    </ul>
+                                </li>
+                                <li class="dropdown-submenu">
+                                    <a href="courses.html#postgraduate">Postgraduate <i
+                                            class="bi bi-chevron-right"></i></a>
+                                    <ul class="dropdown-menu">
+                                        <li><a href="ma.html">MA</a></li>
+                                        <li class="dropdown-submenu">
+                                            <a href="mba.html">MBA <i class="bi bi-chevron-right"></i></a>
+                                            <ul class="dropdown-menu">
+                                                <li><a href="mba.html">MBA General</a></li>
+                                                <li><a href="mba-in-digital-marketing.html">Digital Marketing</a></li>
+                                                <li><a href="fd.html">Fashion Designing</a></li>
+                                                <li><a href="mba-finance.html">Finance Management</a></li>
+                                                <li><a href="hcm.html">Healthcare Management</a></li>
+                                                <li><a href="mba-hr.html">Human Resource</a></li>
+                                                <li><a href="mba-it.html">Information Technology</a></li>
+                                                <li><a href="mba-marketing.html">Marketing</a></li>
+                                                <li><a href="mba-operations.html">Operations & Production</a></li>
+                                                <li><a href="mba-product-leadership.html">Product Leadership</a></li>
+                                                <li><a href="mba-supply-chain.html">Supply Chain</a></li>
+                                            </ul>
+                                        </li>
+                                        <li><a href="mca.html">MCA</a></li>
+                                        <li><a href="mcom.html">M.Com</a></li>
+                                        <li><a href="mlib.html">MLib</a></li>
+                                        <li><a href="msc.html">MSc</a></li>
+                                        <li><a href="msc-cs.html">MSc CS</a></li>
+                                        <li><a href="msc-it.html">MSc IT</a></li>
+                                        <li><a href="msw.html" class="active">MSW</a></li>
+                                    </ul>
+                                </li>
+                                <li class="dropdown-submenu">
+                                    <a href="courses.html#school">10th & 12th <i class="bi bi-chevron-right"></i></a>
+                                    <ul class="dropdown-menu">
+                                        <li><a href="10.html">10th</a></li>
+                                        <li><a href="12.html">12th</a></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </li>
+                        <li><a href="universities.html">Universities</a></li>
+                        <li><a href="blog.html">Blogs</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                    <i class="mobile-nav-toggle bi bi-list"></i>
+                </nav>
+
+                <a class="btn-getstarted" href="courses.html">Get Started</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+
+        <!-- Unique Hero Section -->
+        <section class="msw-hero">
+            <div class="container" style="position: relative; z-index: 2;">
+                <div class="row align-items-center">
+                    <div class="col-lg-8 mx-auto text-center">
+                        <div class="floating-badge">
+                            <span
+                                style="color: white; font-weight: 600; display: flex; align-items: center; gap: 10px;">
+                                <i class="bi bi-people-fill" style="color: #f472b6;"></i>
+                                Social Impact Leadership
+                                <i class="bi bi-heart-pulse-fill" style="color: #f472b6;"></i>
+                            </span>
+                        </div>
+
+                        <h1
+                            style="font-size: 72px; font-weight: 900; color: white; margin-bottom: 30px; line-height: 1.1; text-shadow: 0 10px 30px rgba(0,0,0,0.3);">
+                            Empower Society with
+                            <span
+                                style="display: block; background: linear-gradient(135deg, #f472b6 0%, #db2777 50%, #9333ea 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; filter: drop-shadow(0 0 30px rgba(244, 114, 182, 0.5));">
+                                Online MSW Degree
+                            </span>
+                        </h1>
+
+                        <p
+                            style="font-size: 24px; color: rgba(255, 255, 255, 0.95); margin-bottom: 50px; font-weight: 500; line-height: 1.6;">
+                            Lead community transformation and social justice initiatives through our comprehensive
+                            online MSW program.
+                        </p>
+
+                        <div class="d-flex gap-4 justify-content-center flex-wrap">
+                            <a href="contact.html" class="btn"
+                                style="background: linear-gradient(135deg, #db2777, #9333ea); color: white; padding: 18px 50px; font-size: 18px; font-weight: 700; border-radius: 50px; border: none; box-shadow: 0 15px 40px rgba(219, 39, 119, 0.4); transition: all 0.3s ease;">
+                                <i class="bi bi-globe-americas me-2"></i>
+                                Start Your Mission
+                            </a>
+                            <a href="#curriculum" class="btn"
+                                style="background: rgba(255, 255, 255, 0.15); backdrop-filter: blur(10px); color: white; padding: 18px 50px; font-size: 18px; font-weight: 700; border-radius: 50px; border: 2px solid rgba(255, 255, 255, 0.3); transition: all 0.3s ease;">
+                                <i class="bi bi-file-earmark-person-fill me-2"></i>
+                                View Curriculum
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Floating Stats -->
+                <div style="display: flex; flex-wrap: wrap; gap: 15px; margin-top: 50px; justify-content: center;">
+                    <div style="flex: 0 0 calc(25% - 12px); min-width: 200px;">
+                        <div
+                            style="background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 20px; padding: 30px; text-align: center;">
+                            <h3 style="font-size: 48px; font-weight: 900; color: #f472b6; margin: 0; line-height: 1;">
+                                3000+</h3>
+                            <p style="color: white; margin: 10px 0 0 0; font-weight: 600; font-size: 16px;">Change
+                                Agents</p>
+                        </div>
+                    </div>
+                    <div style="flex: 0 0 calc(25% - 12px); min-width: 200px;">
+                        <div
+                            style="background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 20px; padding: 30px; text-align: center;">
+                            <h3 style="font-size: 48px; font-weight: 900; color: #f472b6; margin: 0; line-height: 1;">
+                                UGC</h3>
+                            <p style="color: white; margin: 10px 0 0 0; font-weight: 600; font-size: 16px;">Global
+                                Approval</p>
+                        </div>
+                    </div>
+                    <div style="flex: 0 0 calc(25% - 12px); min-width: 200px;">
+                        <div
+                            style="background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 20px; padding: 30px; text-align: center;">
+                            <h3 style="font-size: 48px; font-weight: 900; color: #f472b6; margin: 0; line-height: 1;">
+                                100+</h3>
+                            <p style="color: white; margin: 10px 0 0 0; font-weight: 600; font-size: 16px;">NGO Partners
+                            </p>
+                        </div>
+                    </div>
+                    <div style="flex: 0 0 calc(25% - 12px); min-width: 200px;">
+                        <div
+                            style="background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 20px; padding: 30px; text-align: center;">
+                            <h3 style="font-size: 48px; font-weight: 900; color: #f472b6; margin: 0; line-height: 1;">
+                                24/7</h3>
+                            <p style="color: white; margin: 10px 0 0 0; font-weight: 600; font-size: 16px;">Mentor
+                                Support</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Diagonal Features Section -->
+        <section class="diagonal-section">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 style="font-size: 48px; font-weight: 800; color: #701a75; margin-bottom: 20px;">
+                        Social <span
+                            style="background: linear-gradient(135deg, #db2777, #f472b6); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Innovation</span>
+                    </h2>
+                    <p style="font-size: 20px; color: #4b5563; max-width: 700px; margin: 0 auto;">
+                        Cultivating compassion and strategic leadership for community development
+                    </p>
+                </div>
+
+                <div class="grid-mosaic">
+                    <div class="mosaic-large">
+                        <div class="feature-box" style="height: 100%;">
+                            <div class="d-flex align-items-start gap-4">
+                                <div
+                                    style="width: 80px; height: 80px; background: linear-gradient(135deg, #db2777, #9333ea); border-radius: 20px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 10px 30px rgba(219, 39, 119, 0.3);">
+                                    <i class="bi bi-people-fill" style="font-size: 40px; color: white;"></i>
+                                </div>
+                                <div>
+                                    <h3 style="font-size: 28px; font-weight: 700; color: #701a75; margin-bottom: 15px;">
+                                        Community Transformation</h3>
+                                    <p style="font-size: 18px; color: #4b5563; line-height: 1.8; margin: 0;">
+                                        Master the art of grassroots change. Our MSW program dives deep into social
+                                        policy, community organizing, and mental health advocacy, equipping you with
+                                        expert intervention strategies for a meaningful professional career.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mosaic-small">
+                        <div class="feature-box" style="height: 100%; text-align: center;">
+                            <div
+                                style="width: 70px; height: 70px; background: linear-gradient(135deg, #f472b6, #fb7185); border-radius: 20px; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; box-shadow: 0 10px 30px rgba(244, 114, 182, 0.3);">
+                                <i class="bi bi-building-check" style="font-size: 35px; color: white;"></i>
+                            </div>
+                            <h3 style="font-size: 22px; font-weight: 700; color: #701a75; margin-bottom: 15px;">NGO
+                                Management</h3>
+                            <p style="font-size: 16px; color: #4b5563; line-height: 1.7; margin: 0;">Strategic
+                                leadership modules for non-profits.</p>
+                        </div>
+                    </div>
+
+                    <div class="mosaic-small">
+                        <div class="feature-box" style="height: 100%; text-align: center;">
+                            <div
+                                style="width: 70px; height: 70px; background: linear-gradient(135deg, #9333ea, #a855f7); border-radius: 20px; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; box-shadow: 0 10px 30px rgba(147, 51, 234, 0.3);">
+                                <i class="bi bi-shield-check" style="font-size: 35px; color: white;"></i>
+                            </div>
+                            <h3 style="font-size: 22px; font-weight: 700; color: #701a75; margin-bottom: 15px;">Policy
+                                Advocacy</h3>
+                            <p style="font-size: 16px; color: #4b5563; line-height: 1.7; margin: 0;">Master the tools of
+                                systemic social change.</p>
+                        </div>
+                    </div>
+
+                    <div class="mosaic-large">
+                        <div class="feature-box" style="height: 100%;">
+                            <div class="d-flex align-items-start gap-4">
+                                <div
+                                    style="width: 80px; height: 80px; background: linear-gradient(135deg, #db2777, #f472b6); border-radius: 20px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 10px 30px rgba(219, 39, 119, 0.3);">
+                                    <i class="bi bi-lightbulb-fill" style="font-size: 40px; color: white;"></i>
+                                </div>
+                                <div>
+                                    <h3 style="font-size: 28px; font-weight: 700; color: #701a75; margin-bottom: 15px;">
+                                        Clinical Foundation</h3>
+                                    <p style="font-size: 18px; color: #4b5563; line-height: 1.8; margin: 0;">
+                                        Stay ahead with modern pedagogical approaches. Learn active listening,
+                                        trauma-informed care, and counselor ethics to become a professional who
+                                        makes a real-world difference.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline Curriculum Section -->
+        <section id="curriculum" style="padding: 100px 0; background: white;">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 style="font-size: 48px; font-weight: 800; color: #701a75; margin-bottom: 20px;">
+                        <span
+                            style="background: linear-gradient(135deg, #db2777, #9333ea); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">2-Year</span>
+                        Mission Roadmap
+                    </h2>
+                    <p style="font-size: 20px; color: #4b5563;">A comprehensive journey to professional social
+                        leadership</p>
+                </div>
+
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <!-- Year 1 -->
+                        <div class="timeline-card" data-year="1">
+                            <div
+                                style="background: white; border-radius: 20px; padding: 40px; box-shadow: 0 20px 60px rgba(219, 39, 119, 0.1); border: 2px solid #db2777;">
+                                <h3 style="font-size: 32px; font-weight: 800; color: #db2777; margin-bottom: 25px;">Core
+                                    Perspectives</h3>
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <div
+                                            style="background: #fdf2f8; padding: 20px; border-radius: 15px; border-left: 4px solid #db2777;">
+                                            <span style="font-size: 18px; font-weight: 600; color: #701a75;">Sociology
+                                                for Social Work</span>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div
+                                            style="background: #fdf2f8; padding: 20px; border-radius: 15px; border-left: 4px solid #db2777;">
+                                            <span style="font-size: 18px; font-weight: 600; color: #701a75;">Human
+                                                Growth & Development</span>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div
+                                            style="background: #fdf2f8; padding: 20px; border-radius: 15px; border-left: 4px solid #db2777;">
+                                            <span style="font-size: 18px; font-weight: 600; color: #701a75;">History &
+                                                Philosophy of SW</span>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div
+                                            style="background: #fdf2f8; padding: 20px; border-radius: 15px; border-left: 4px solid #db2777;">
+                                            <span style="font-size: 18px; font-weight: 600; color: #701a75;">Work with
+                                                Communities</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Year 2 -->
+                        <div class="timeline-card" data-year="2" style="margin-bottom: 0;">
+                            <div
+                                style="background: white; border-radius: 20px; padding: 40px; box-shadow: 0 20px 60px rgba(147, 51, 234, 0.1); border: 2px solid #9333ea;">
+                                <h3 style="font-size: 32px; font-weight: 800; color: #9333ea; margin-bottom: 25px;">
+                                    Professional Practice</h3>
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <div
+                                            style="background: #f5f3ff; padding: 20px; border-radius: 15px; border-left: 4px solid #9333ea;">
+                                            <span style="font-size: 18px; font-weight: 600; color: #4c1d95;">Social
+                                                Policy & Legislation</span>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div
+                                            style="background: #f5f3ff; padding: 20px; border-radius: 15px; border-left: 4px solid #9333ea;">
+                                            <span style="font-size: 18px; font-weight: 600; color: #4c1d95;">Counseling:
+                                                Theory & Practice</span>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div
+                                            style="background: #f5f3ff; padding: 20px; border-radius: 15px; border-left: 4px solid #9333ea;">
+                                            <span style="font-size: 18px; font-weight: 600; color: #4c1d95;">Field Work
+                                                & Lab</span>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div
+                                            style="background: #f5f3ff; padding: 20px; border-radius: 15px; border-left: 4px solid #9333ea;">
+                                            <span style="font-size: 18px; font-weight: 600; color: #4c1d95;">Research
+                                                Project</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits Pills Section -->
+        <section id="benefits" style="padding: 100px 0; background: linear-gradient(135deg, #701a75 0%, #4a044e 100%);">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 style="font-size: 48px; font-weight: 800; color: white; margin-bottom: 20px;">
+                        Strategic <span style="color: #f472b6;">Edges</span>
+                    </h2>
+                    <p style="font-size: 20px; color: rgba(255, 255, 255, 0.8);">Why our MSW program stands out</p>
+                </div>
+
+                <div style="display: flex; flex-wrap: wrap; gap: 15px; justify-content: flex-start;">
+                    <div style="flex: 0 0 calc(33.333% - 10px); min-width: 250px;">
+                        <div class="benefit-pill">
+                            <i class="bi bi-patch-check" style="font-size: 36px; color: #f472b6;"></i>
+                            <span style="font-size: 19px; font-weight: 600;">NGO Internship Network</span>
+                        </div>
+                    </div>
+                    <div style="flex: 0 0 calc(33.333% - 10px); min-width: 250px;">
+                        <div class="benefit-pill">
+                            <i class="bi bi-briefcase-fill" style="font-size: 36px; color: #f472b6;"></i>
+                            <span style="font-size: 19px; font-weight: 600;">Career Guidance</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Partner Universities Carousel -->
+        <section class="carousel-section" style="padding: 100px 0;">
+            <div class="container">
+                <div class="section-header text-center mb-5">
+                    <h2 class="section-title">Partner <span class="gradient-text">Universities</span></h2>
+                    <p class="section-subtitle">Top institutions for social work degrees</p>
+                </div>
+            </div>
+            <div class="carousel-track-container">
+                <div class="carousel-track">
+                    <div class="carousel-item"><img src="assets/img/university/amity.png" alt="Amity"></div>
+                    <div class="carousel-item"><img src="assets/img/university/manipal.png" alt="Manipal"></div>
+                    <div class="carousel-item"><img src="assets/img/university/jain.png" alt="Jain"></div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer" class="footer">
+        <div class="footer-wave">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path
+                    d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z"
+                    opacity=".25" class="footer-wave-path"></path>
+                <path
+                    d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z"
+                    opacity=".5" class="footer-wave-path"></path>
+                <path
+                    d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z"
+                    class="footer-wave-path"></path>
+            </svg>
+        </div>
+        <div class="footer-content">
+            <div class="container">
+                <div class="footer-main">
+                    <div class="footer-grid-new">
+                        <div class="footer-section footer-about-new">
+                            <h3 class="footer-heading"><span class="gradient-text">Distance Study</span> Hub</h3>
+                            <p class="footer-description">Shaping social change through specialized education.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll Top -->
+    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+            class="bi bi-arrow-up-short"></i></a>
+
+    <!-- Vendor JS Files -->
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
+
+

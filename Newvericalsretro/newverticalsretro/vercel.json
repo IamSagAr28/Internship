@@ -1,0 +1,16 @@
+{
+    "rewrites": [
+        {
+            "source": "/php-backend/api/contact.php",
+            "destination": "/api/contact"
+        },
+        {
+            "source": "/api/(.*)",
+            "destination": "/api/$1"
+        },
+        {
+            "source": "/(.*)",
+            "destination": "/index.html"
+        }
+    ]
+}

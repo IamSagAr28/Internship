@@ -1,0 +1,18 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # Do not rewrite existing files or symlinks (directories fall through to SPA index.html so /indiana, /thailand, /malaysia work)
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -l
+  RewriteRule ^ - [L]
+
+  # Exclude PHP files and Admin directory from SPA rewrite
+  RewriteCond %{REQUEST_URI} \.php$ [NC,OR]
+  RewriteCond %{REQUEST_URI} ^/Admin/ [NC]
+  RewriteRule ^ - [L]
+
+  # SPA Routing Fallback to index.html
+  RewriteRule ^index\.html$ - [L]
+  RewriteRule . /index.html [L]
+</IfModule>

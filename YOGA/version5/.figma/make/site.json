@@ -1,0 +1,10 @@
+{
+  "description": "Offers an engaging platform for yoga enthusiasts to explore classes, schedules, and wellness resources with a visually appealing, user-friendly design.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

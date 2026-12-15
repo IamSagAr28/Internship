@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Trip - World Nest Holidays</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .page-header {
+            background-image: url('https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=2074&auto=format&fit=crop');
+        }
+
+        .booking-section {
+            background-color: var(--bg-light);
+            padding-bottom: 80px;
+        }
+
+        .booking-container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            border: 1px solid #f0f0f0;
+        }
+
+        .booking-form {
+            padding: 50px;
+        }
+
+        .form-header {
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        .form-header h2 {
+            color: var(--primary-dark);
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        .form-header p {
+            color: var(--text-light);
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 600;
+            color: var(--text-dark);
+            font-size: 0.95rem;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 15px 20px;
+            border: 1px solid #ddd;
+            border-radius: 50px;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: var(--transition);
+            background: #fdfdfd;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 4px rgba(0, 119, 182, 0.1);
+            background: white;
+        }
+
+        textarea.form-control {
+            border-radius: 20px;
+        }
+
+        select.form-control {
+            appearance: none;
+            background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23007CB2%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E");
+            background-repeat: no-repeat;
+            background-position: right 1.5em top 50%;
+            background-size: .8em auto;
+            cursor: pointer;
+        }
+
+        .btn-block {
+            width: 100%;
+            border: none;
+            cursor: pointer;
+            font-size: 1.1rem;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">World Nest <span class="highlight">Holidays</span></a>
+            <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="tours.html">Tour Packages</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="booking.html" class="active btn-primary nav-btn">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="header-content reveal">
+            <h1>Booking</h1>
+            <p>Start your journey with us</p>
+        </div>
+        
+    </header>
+
+    <section class="booking-section overlap-section" style="padding-bottom: 20px;">
+        <div class="container">
+            <div class="booking-container reveal">
+                <div class="booking-form">
+                    <div class="form-header">
+                        <h2>Book Your Package</h2>
+                        <div
+                            style="height: 3px; width: 60px; background: var(--primary-color); margin: 10px auto 20px;">
+                        </div>
+                        <p>Fill in the details below to reserve your spot.</p>
+                    </div>
+                    <form id="bookingForm"
+                        onsubmit="event.preventDefault(); alert('Thank you! Your booking request has been submitted. We will contact you shortly.');">
+                        <div class="grid-2">
+                            <div class="form-group">
+                                <label for="name">Full Name <span style="color:var(--primary-color)">*</span></label>
+                                <input type="text" id="name" class="form-control" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Mobile Number <span
+                                        style="color:var(--primary-color)">*</span></label>
+                                <input type="tel" id="phone" class="form-control" placeholder="+91 9876543210" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email ID <span style="color:var(--primary-color)">*</span></label>
+                            <input type="email" id="email" class="form-control" placeholder="john@example.com" required>
+                        </div>
+
+                        <div class="grid-2">
+                            <div class="form-group">
+                                <label for="tour">Tour Selection <span
+                                        style="color:var(--primary-color)">*</span></label>
+                                <select id="tour" class="form-control" required>
+                                    <option value="" disabled selected>Select a Package</option>
+                                    <optgroup label="Domestic">
+                                        <option value="Kerala">Magical Kerala</option>
+                                        <option value="Goa">Goa Beach Vibes</option>
+                                        <option value="Manali">Manali Group Trek</option>
+                                    </optgroup>
+                                    <optgroup label="International">
+                                        <option value="Maldives">Maldives Honeymoon</option>
+                                        <option value="Dubai">Dubai Extravaganza</option>
+                                        <option value="Bali">Romantic Bali</option>
+                                        <option value="Swiss">Swiss Alps Escape</option>
+                                    </optgroup>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="date">Travel Date <span style="color:var(--primary-color)">*</span></label>
+                                <input type="date" id="date" class="form-control" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Special Requests</label>
+                            <textarea id="message" class="form-control" rows="4"
+                                placeholder="Any specific requirements..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-primary btn-block">Submit Booking</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer>
+        <div class="footer-big-text">TRAVEL</div>
+        
+        <div class="footer-card-wrapper reveal">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>World Nest Holidays</h3>
+                    <p>Making your travel dreams a reality with curated tours and exceptional service.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="tours.html">Tour Packages</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="booking.html">Booking</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-web">
+                        <li><i class="fas fa-map-marker-alt" style="margin-right: 10px;"></i> 123 Travel Lane, City Center, India</li>
+                        <li><i class="fas fa-phone" style="margin-right: 10px;"></i> +91 98765 43210</li>
+                        <li><i class="fas fa-envelope" style="margin-right: 10px;"></i> info@worldnestholidays.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 World Nest Holidays. All Rights Reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <div class="floating-buttons">
+        <a href="https://wa.me/1234567890" class="float-btn whatsapp" target="_blank"><i
+                class="fab fa-whatsapp"></i></a>
+        <a href="tel:+919876543210" class="float-btn call"><i class="fas fa-phone-alt"></i></a>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Auto-select package from URL param
+        window.addEventListener('load', () => {
+            const urlParams = new URLSearchParams(window.location.search);
+            const pkg = urlParams.get('pkg');
+            if (pkg) {
+                const select = document.getElementById('tour');
+                let found = false;
+                for (let i = 0; i < select.options.length; i++) {
+                    if (select.options[i].value === pkg) {
+                        select.selectedIndex = i;
+                        found = true;
+                        break;
+                    }
+                }
+                if (!found) {
+                    select.value = 'Other';
+                }
+            }
+        });
+    </script>
+</body>
+
+</html>

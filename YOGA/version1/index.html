@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Kaur's Yoga — Find Your Inner Peace</title>
+  <meta name="description" content="The Kaur's Yoga offers transformative yoga classes, meditation, and breathwork to nurture your mind, body, and spirit. Join our community today." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500;600&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== LOADER ========== -->
+  <div id="loader" class="loader">
+    <div class="loader-inner">
+      <div class="loader-lotus">🪷</div>
+      <p class="loader-brand">The Kaur's Yoga</p>
+    </div>
+  </div>
+
+  <!-- ========== CURSOR ========== -->
+  <div id="cursor" class="custom-cursor"></div>
+  <div id="cursor-follower" class="cursor-follower"></div>
+
+  <!-- ========== NAV ========== -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-lotus">🪷</span>
+        <span class="logo-text">The Kaur's Yoga</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#classes" class="nav-link">Classes</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#testimonials" class="nav-link">Stories</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Book a Class</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== MOBILE MENU ========== -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#classes" class="mobile-link">Classes</a>
+    <a href="#gallery" class="mobile-link">Gallery</a>
+    <a href="#testimonials" class="mobile-link">Stories</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+    <a href="#contact" class="mobile-cta">Book a Class</a>
+  </div>
+
+  <!-- ========== HERO ========== -->
+  <section id="hero" class="hero">
+    <div class="hero-bg">
+      <img src="images/hero_yoga.png" alt="Yoga pose at sunrise" class="hero-img" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-particles" id="particles"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal-up">Welcome to</p>
+      <h1 class="hero-title reveal-up">
+        <span class="hero-brand">The Kaur's</span>
+        <span class="hero-accent">Yoga</span>
+      </h1>
+      <p class="hero-sub reveal-up">Breathe. Balance. Bloom.</p>
+      <p class="hero-desc reveal-up">
+        A sacred space where ancient wisdom meets modern wellness.<br />
+        Transform your body, calm your mind, awaken your soul.
+      </p>
+      <div class="hero-actions reveal-up">
+        <a href="#classes" class="btn btn-primary" id="hero-cta-classes">Explore Classes</a>
+        <a href="#about" class="btn btn-outline" id="hero-cta-about">Our Story</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll Down</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <span class="stat-num" data-target="500">0</span><span>+</span>
+        <p>Happy Students</p>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num" data-target="12">0</span><span>+</span>
+        <p>Years Experience</p>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num" data-target="20">0</span><span>+</span>
+        <p>Class Styles</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MARQUEE ========== -->
+  <div class="marquee-wrapper">
+    <div class="marquee-track">
+      <span>✦ Hatha Yoga</span>
+      <span>✦ Vinyasa Flow</span>
+      <span>✦ Yin Yoga</span>
+      <span>✦ Pranayama</span>
+      <span>✦ Meditation</span>
+      <span>✦ Power Yoga</span>
+      <span>✦ Restorative Yoga</span>
+      <span>✦ Ashtanga</span>
+      <span>✦ Hatha Yoga</span>
+      <span>✦ Vinyasa Flow</span>
+      <span>✦ Yin Yoga</span>
+      <span>✦ Pranayama</span>
+      <span>✦ Meditation</span>
+      <span>✦ Power Yoga</span>
+      <span>✦ Restorative Yoga</span>
+      <span>✦ Ashtanga</span>
+    </div>
+  </div>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about" class="about section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images">
+          <div class="about-img-main reveal-left">
+            <img src="images/yoga_teacher_portrait.png" alt="The Kaur's Yoga instructor" />
+          </div>
+          <div class="about-img-secondary reveal-right">
+            <img src="images/meditation_pose.png" alt="Meditation practice" />
+          </div>
+          <div class="about-badge">
+            <span class="badge-icon">🕉️</span>
+            <span class="badge-text">RYT-500<br /><small>Certified</small></span>
+          </div>
+        </div>
+        <div class="about-content reveal-right">
+          <p class="section-eyebrow">Our Story</p>
+          <h2 class="section-title">A Journey Rooted in <em>Love & Light</em></h2>
+          <p class="about-text">
+            The Kaur's Yoga was born from a deep calling — a belief that yoga is not just exercise, 
+            but a sacred language the body uses to speak to the soul. Founded on the philosophy of 
+            the Sikh word <strong>"Kaur"</strong> (meaning Princess), every student who walks through 
+            our doors is royalty deserving of care, transformation, and peace.
+          </p>
+          <p class="about-text">
+            With over 12 years of teaching experience and training in India's most revered ashrams, 
+            we bring authentic, heart-centered yoga to everyone — from beginners to advanced practitioners.
+          </p>
+          <div class="about-features">
+            <div class="feature-item">
+              <span class="feature-icon">🌿</span>
+              <div>
+                <h4>Holistic Approach</h4>
+                <p>Mind, body, and spirit in perfect harmony</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">💫</span>
+              <div>
+                <h4>Personalized Guidance</h4>
+                <p>Every journey is uniquely yours</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">🌸</span>
+              <div>
+                <h4>Sacred Community</h4>
+                <p>A welcoming space for all souls</p>
+              </div>
+            </div>
+          </div>
+          <a href="#classes" class="btn btn-primary" id="about-cta">Begin Your Journey</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CLASSES ========== -->
+  <section id="classes" class="classes section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">What We Offer</p>
+        <h2 class="section-title">Our <em>Sacred</em> Classes</h2>
+        <p class="section-subtitle">Each class is a doorway to a deeper version of yourself</p>
+      </div>
+      <div class="classes-grid">
+        <div class="class-card reveal-up" id="class-hatha">
+          <div class="class-img">
+            <img src="images/yoga_studio.png" alt="Hatha Yoga class" />
+            <div class="class-img-overlay"></div>
+          </div>
+          <div class="class-info">
+            <span class="class-level beginner">Beginner</span>
+            <h3>Hatha Yoga</h3>
+            <p>The foundation of all yoga. Perfect for beginners, building strength, flexibility, and presence through classical postures.</p>
+            <div class="class-meta">
+              <span>⏱ 60 min</span>
+              <span>👥 Small Group</span>
+              <span>📅 Mon, Wed, Fri</span>
+            </div>
+            <a href="#contact" class="class-btn">Book Now</a>
+          </div>
+        </div>
+
+        <div class="class-card reveal-up" id="class-vinyasa" style="animation-delay:0.1s">
+          <div class="class-img">
+            <img src="images/group_yoga_class.png" alt="Vinyasa Flow class" />
+            <div class="class-img-overlay"></div>
+          </div>
+          <div class="class-info">
+            <span class="class-level intermediate">Intermediate</span>
+            <h3>Vinyasa Flow</h3>
+            <p>A dynamic, breath-synchronized practice that flows like a moving meditation, building heat and graceful strength.</p>
+            <div class="class-meta">
+              <span>⏱ 75 min</span>
+              <span>👥 All Levels</span>
+              <span>📅 Tue, Thu, Sat</span>
+            </div>
+            <a href="#contact" class="class-btn">Book Now</a>
+          </div>
+        </div>
+
+        <div class="class-card reveal-up" id="class-yin" style="animation-delay:0.2s">
+          <div class="class-img">
+            <img src="images/meditation_pose.png" alt="Yin Yoga class" />
+            <div class="class-img-overlay"></div>
+          </div>
+          <div class="class-info">
+            <span class="class-level all-levels">All Levels</span>
+            <h3>Yin & Meditation</h3>
+            <p>Deep, slow, contemplative practice. Long-held poses paired with guided meditation to release deep tension and stress.</p>
+            <div class="class-meta">
+              <span>⏱ 90 min</span>
+              <span>👥 Intimate</span>
+              <span>📅 Sun Evening</span>
+            </div>
+            <a href="#contact" class="class-btn">Book Now</a>
+          </div>
+        </div>
+
+        <div class="class-card reveal-up" id="class-power" style="animation-delay:0.3s">
+          <div class="class-img">
+            <img src="images/outdoor_yoga.png" alt="Power Yoga class" />
+            <div class="class-img-overlay"></div>
+          </div>
+          <div class="class-info">
+            <span class="class-level advanced">Advanced</span>
+            <h3>Power Yoga</h3>
+            <p>An invigorating, athletic practice that builds serious strength and cardiovascular fitness through flowing sequences.</p>
+            <div class="class-meta">
+              <span>⏱ 60 min</span>
+              <span>👥 Max 10</span>
+              <span>📅 Mon–Sat</span>
+            </div>
+            <a href="#contact" class="class-btn">Book Now</a>
+          </div>
+        </div>
+
+        <div class="class-card reveal-up" id="class-pranayama" style="animation-delay:0.4s">
+          <div class="class-img">
+            <img src="images/breathwork_yoga.png" alt="Pranayama class" />
+            <div class="class-img-overlay"></div>
+          </div>
+          <div class="class-info">
+            <span class="class-level beginner">Beginner</span>
+            <h3>Pranayama</h3>
+            <p>Ancient breathwork techniques that cleanse the energy body, calm the nervous system, and expand your vitality.</p>
+            <div class="class-meta">
+              <span>⏱ 45 min</span>
+              <span>👥 All Welcome</span>
+              <span>📅 Daily AM</span>
+            </div>
+            <a href="#contact" class="class-btn">Book Now</a>
+          </div>
+        </div>
+
+        <div class="class-card reveal-up" id="class-sunrise" style="animation-delay:0.5s">
+          <div class="class-img">
+            <img src="images/sunrise_yoga_beach.png" alt="Sunrise Yoga class" />
+            <div class="class-img-overlay"></div>
+          </div>
+          <div class="class-info">
+            <span class="class-level all-levels">All Levels</span>
+            <h3>Sunrise Ritual</h3>
+            <p>Greet the morning with a sacred blend of sun salutations, breathwork, and intention-setting to ignite your day.</p>
+            <div class="class-meta">
+              <span>⏱ 60 min</span>
+              <span>👥 Open Group</span>
+              <span>📅 Sat & Sun 6AM</span>
+            </div>
+            <a href="#contact" class="class-btn">Book Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EXPERIENCE BANNER ========== -->
+  <section class="experience-banner">
+    <div class="exp-bg">
+      <img src="images/outdoor_yoga.png" alt="Yoga outdoors" />
+      <div class="exp-overlay"></div>
+    </div>
+    <div class="exp-content container">
+      <p class="section-eyebrow">The Kaur's Promise</p>
+      <h2>"Yoga is the journey of the self,<br /><em>through the self, to the self."</em></h2>
+      <p>— The Bhagavad Gita</p>
+      <a href="#contact" class="btn btn-white" id="exp-cta">Start Your Journey</a>
+    </div>
+  </section>
+
+  <!-- ========== GALLERY ========== -->
+  <section id="gallery" class="gallery section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Moments of Light</p>
+        <h2 class="section-title">Our <em>Gallery</em></h2>
+        <p class="section-subtitle">Every image tells a story of transformation</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item gallery-large reveal-up" id="gallery-1">
+          <img src="images/hero_yoga.png" alt="Warrior yoga pose" />
+          <div class="gallery-hover">
+            <span>Warrior's Spirit</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal-up" id="gallery-2" style="animation-delay:0.1s">
+          <img src="images/meditation_pose.png" alt="Meditation pose" />
+          <div class="gallery-hover">
+            <span>Inner Stillness</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal-up" id="gallery-3" style="animation-delay:0.2s">
+          <img src="images/yoga_studio.png" alt="Yoga studio" />
+          <div class="gallery-hover">
+            <span>Sacred Space</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal-up" id="gallery-4" style="animation-delay:0.1s">
+          <img src="images/group_yoga_class.png" alt="Group yoga class" />
+          <div class="gallery-hover">
+            <span>Community Flow</span>
+          </div>
+        </div>
+        <div class="gallery-item gallery-large reveal-up" id="gallery-5" style="animation-delay:0.2s">
+          <img src="images/sunrise_yoga_beach.png" alt="Sunrise yoga on beach" />
+          <div class="gallery-hover">
+            <span>Golden Hour</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal-up" id="gallery-6" style="animation-delay:0.3s">
+          <img src="images/breathwork_yoga.png" alt="Pranayama breathwork" />
+          <div class="gallery-hover">
+            <span>Breath of Life</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal-up" id="gallery-7" style="animation-delay:0.4s">
+          <img src="images/outdoor_yoga.png" alt="Outdoor yoga" />
+          <div class="gallery-hover">
+            <span>Mountain Spirit</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal-up" id="gallery-8" style="animation-delay:0.5s">
+          <img src="images/yoga_teacher_portrait.png" alt="Yoga teacher" />
+          <div class="gallery-hover">
+            <span>The Guide</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PRICING ========== -->
+  <section id="pricing" class="pricing section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Membership</p>
+        <h2 class="section-title">Choose Your <em>Path</em></h2>
+        <p class="section-subtitle">Flexible plans to match your practice</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="pricing-card reveal-up" id="plan-seeker">
+          <div class="plan-header">
+            <span class="plan-icon">🌱</span>
+            <h3>Seeker</h3>
+            <p>Perfect for beginners</p>
+          </div>
+          <div class="plan-price">
+            <span class="currency">₹</span>
+            <span class="amount">1,999</span>
+            <span class="period">/month</span>
+          </div>
+          <ul class="plan-features">
+            <li>✓ 8 classes per month</li>
+            <li>✓ Access to Hatha & Yin</li>
+            <li>✓ Guided meditation audio</li>
+            <li>✓ Community access</li>
+            <li class="disabled">✗ Private sessions</li>
+            <li class="disabled">✗ Retreat discounts</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline-gold" id="plan-seeker-cta">Get Started</a>
+        </div>
+
+        <div class="pricing-card featured reveal-up" id="plan-yogi" style="animation-delay:0.15s">
+          <div class="featured-badge">Most Popular</div>
+          <div class="plan-header">
+            <span class="plan-icon">🪷</span>
+            <h3>Yogi</h3>
+            <p>For the dedicated practitioner</p>
+          </div>
+          <div class="plan-price">
+            <span class="currency">₹</span>
+            <span class="amount">3,999</span>
+            <span class="period">/month</span>
+          </div>
+          <ul class="plan-features">
+            <li>✓ Unlimited classes</li>
+            <li>✓ All class styles</li>
+            <li>✓ 1 private session/month</li>
+            <li>✓ Workshop discounts (20%)</li>
+            <li>✓ Retreat priority booking</li>
+            <li class="disabled">✗ Personalized program</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary" id="plan-yogi-cta">Get Started</a>
+        </div>
+
+        <div class="pricing-card reveal-up" id="plan-guru" style="animation-delay:0.3s">
+          <div class="plan-header">
+            <span class="plan-icon">🕉️</span>
+            <h3>Guru</h3>
+            <p>The complete transformation</p>
+          </div>
+          <div class="plan-price">
+            <span class="currency">₹</span>
+            <span class="amount">7,999</span>
+            <span class="period">/month</span>
+          </div>
+          <ul class="plan-features">
+            <li>✓ Unlimited classes</li>
+            <li>✓ 4 private sessions/month</li>
+            <li>✓ Personalized yoga program</li>
+            <li>✓ Nutrition & lifestyle guide</li>
+            <li>✓ Retreat discounts (40%)</li>
+            <li>✓ Direct WhatsApp access</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline-gold" id="plan-guru-cta">Get Started</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section id="testimonials" class="testimonials section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Student Stories</p>
+        <h2 class="section-title">Words of <em>Transformation</em></h2>
+        <p class="section-subtitle">Real journeys, real change</p>
+      </div>
+      <div class="testimonial-slider" id="testimonialSlider">
+        <div class="testimonial-track" id="testimonialTrack">
+          <div class="testimonial-card">
+            <div class="quote-icon">❝</div>
+            <p class="testimonial-text">The Kaur's Yoga changed my life completely. I came with chronic back pain and left with not just a pain-free body, but a completely new perspective on life. The energy here is truly magical.</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">P</div>
+              <div>
+                <h4>Priya Sharma</h4>
+                <span>Student since 2022 · Mumbai</span>
+              </div>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="quote-icon">❝</div>
+            <p class="testimonial-text">I've tried many yoga studios but nothing compares to the warmth and expertise here. Each class feels like a personal retreat. My anxiety is gone, my sleep is better, and I feel truly alive.</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">A</div>
+              <div>
+                <h4>Amandeep Kaur</h4>
+                <span>Student since 2021 · Delhi</span>
+              </div>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="quote-icon">❝</div>
+            <p class="testimonial-text">As a busy professional, I was skeptical. But The Kaur's Yoga fit perfectly into my life and the results were almost immediate. Focus at work improved, stress dissolved. Absolutely worth every minute.</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">R</div>
+              <div>
+                <h4>Rohit Mehta</h4>
+                <span>Student since 2023 · Bangalore</span>
+              </div>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="quote-icon">❝</div>
+            <p class="testimonial-text">The sunrise sessions are transcendent. Standing in tree pose watching the dawn break, guided by such a compassionate teacher — it's an experience no words can fully capture. Pure bliss.</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">S</div>
+              <div>
+                <h4>Simranpreet Singh</h4>
+                <span>Student since 2020 · Chandigarh</span>
+              </div>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn" id="prevBtn" aria-label="Previous">‹</button>
+          <div class="slider-dots" id="sliderDots"></div>
+          <button class="slider-btn" id="nextBtn" aria-label="Next">›</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SCHEDULE ========== -->
+  <section id="schedule" class="schedule section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Class Schedule</p>
+        <h2 class="section-title">This Week's <em>Schedule</em></h2>
+      </div>
+      <div class="schedule-table-wrap">
+        <table class="schedule-table">
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>Monday</th>
+              <th>Tuesday</th>
+              <th>Wednesday</th>
+              <th>Thursday</th>
+              <th>Friday</th>
+              <th>Saturday</th>
+              <th>Sunday</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="time-cell">6:00 AM</td>
+              <td><span class="sched-pill pranayama">Pranayama</span></td>
+              <td><span class="sched-pill pranayama">Pranayama</span></td>
+              <td><span class="sched-pill pranayama">Pranayama</span></td>
+              <td><span class="sched-pill pranayama">Pranayama</span></td>
+              <td><span class="sched-pill pranayama">Pranayama</span></td>
+              <td><span class="sched-pill sunrise">Sunrise Ritual</span></td>
+              <td><span class="sched-pill sunrise">Sunrise Ritual</span></td>
+            </tr>
+            <tr>
+              <td class="time-cell">8:00 AM</td>
+              <td><span class="sched-pill hatha">Hatha</span></td>
+              <td><span class="sched-pill vinyasa">Vinyasa</span></td>
+              <td><span class="sched-pill hatha">Hatha</span></td>
+              <td><span class="sched-pill vinyasa">Vinyasa</span></td>
+              <td><span class="sched-pill hatha">Hatha</span></td>
+              <td><span class="sched-pill power">Power Yoga</span></td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td class="time-cell">10:00 AM</td>
+              <td>—</td>
+              <td><span class="sched-pill yin">Yin Yoga</span></td>
+              <td>—</td>
+              <td><span class="sched-pill yin">Yin Yoga</span></td>
+              <td>—</td>
+              <td><span class="sched-pill hatha">Hatha</span></td>
+              <td><span class="sched-pill yin">Yin & Meditation</span></td>
+            </tr>
+            <tr>
+              <td class="time-cell">6:00 PM</td>
+              <td><span class="sched-pill vinyasa">Vinyasa</span></td>
+              <td><span class="sched-pill power">Power Yoga</span></td>
+              <td><span class="sched-pill vinyasa">Vinyasa</span></td>
+              <td><span class="sched-pill power">Power Yoga</span></td>
+              <td><span class="sched-pill vinyasa">Vinyasa</span></td>
+              <td>—</td>
+              <td><span class="sched-pill yin">Yin & Meditation</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="contact section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <p class="section-eyebrow">Get In Touch</p>
+          <h2 class="section-title">Begin Your <em>Journey</em></h2>
+          <p class="contact-desc">Ready to transform? We'd love to guide you. Reach out to book a class, ask questions, or simply say namaste.</p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <span class="c-icon">📍</span>
+              <div>
+                <h4>Studio Location</h4>
+                <p>42 Lotus Lane, Sector 17<br />Chandigarh, Punjab 160017</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="c-icon">📞</span>
+              <div>
+                <h4>Phone & WhatsApp</h4>
+                <p>+91 98765 43210</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="c-icon">✉️</span>
+              <div>
+                <h4>Email</h4>
+                <p>hello@thekauryoga.com</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="c-icon">🕐</span>
+              <div>
+                <h4>Studio Hours</h4>
+                <p>Mon–Sat: 5:30 AM – 8:00 PM<br />Sunday: 6:00 AM – 2:00 PM</p>
+              </div>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-btn" id="social-instagram" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="#" class="social-btn" id="social-youtube" aria-label="YouTube">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23.495 6.205a3.007 3.007 0 0 0-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 0 0 .527 6.205a31.247 31.247 0 0 0-.522 5.805 31.247 31.247 0 0 0 .522 5.783 3.007 3.007 0 0 0 2.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 0 0 2.088-2.088 31.247 31.247 0 0 0 .5-5.783 31.247 31.247 0 0 0-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg>
+            </a>
+            <a href="#" class="social-btn" id="social-facebook" aria-label="Facebook">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="contact-form-wrap reveal-right">
+          <form class="contact-form" id="contactForm">
+            <h3>Book a Free Trial Class</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name</label>
+                <input type="text" id="firstName" name="firstName" placeholder="Your first name" required />
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name</label>
+                <input type="text" id="lastName" name="lastName" placeholder="Your last name" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+91 00000 00000" />
+            </div>
+            <div class="form-group">
+              <label for="classType">Interested In</label>
+              <select id="classType" name="classType">
+                <option value="">Select a class style</option>
+                <option value="hatha">Hatha Yoga</option>
+                <option value="vinyasa">Vinyasa Flow</option>
+                <option value="yin">Yin & Meditation</option>
+                <option value="power">Power Yoga</option>
+                <option value="pranayama">Pranayama</option>
+                <option value="sunrise">Sunrise Ritual</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Tell us about your yoga journey or any questions..." rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary full-width" id="submit-form">Send Message 🪷</button>
+            <div class="form-success" id="formSuccess">
+              <span>🌸</span> Namaste! We'll be in touch within 24 hours.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <img src="images/sunrise_yoga_beach.png" alt="Yoga at sunrise" class="footer-bg-img" />
+      <div class="footer-top-overlay"></div>
+      <div class="footer-top-content container">
+        <h2>Ready to Begin?</h2>
+        <p>Join thousands who've found their peace, strength, and purpose on the mat.</p>
+        <a href="#contact" class="btn btn-white" id="footer-cta">Book Your Free Trial</a>
+      </div>
+    </div>
+    <div class="footer-main">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#hero" class="nav-logo">
+              <span class="logo-lotus">🪷</span>
+              <span class="logo-text">The Kaur's Yoga</span>
+            </a>
+            <p>A sacred sanctuary for healing, growth, and transformation through the timeless practice of yoga.</p>
+            <div class="social-links">
+              <a href="#" class="social-btn" aria-label="Instagram">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              </a>
+              <a href="#" class="social-btn" aria-label="YouTube">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.495 6.205a3.007 3.007 0 0 0-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 0 0 .527 6.205a31.247 31.247 0 0 0-.522 5.805 31.247 31.247 0 0 0 .522 5.783 3.007 3.007 0 0 0 2.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 0 0 2.088-2.088 31.247 31.247 0 0 0 .5-5.783 31.247 31.247 0 0 0-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#classes">Our Classes</a></li>
+              <li><a href="#gallery">Gallery</a></li>
+              <li><a href="#pricing">Pricing</a></li>
+              <li><a href="#schedule">Schedule</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Classes</h4>
+            <ul>
+              <li><a href="#classes">Hatha Yoga</a></li>
+              <li><a href="#classes">Vinyasa Flow</a></li>
+              <li><a href="#classes">Yin & Meditation</a></li>
+              <li><a href="#classes">Power Yoga</a></li>
+              <li><a href="#classes">Pranayama</a></li>
+              <li><a href="#classes">Sunrise Ritual</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Newsletter</h4>
+            <p>Get weekly yoga tips, recipes, and event updates.</p>
+            <form class="newsletter-form" id="newsletterForm">
+              <input type="email" id="newsletter-email" placeholder="your@email.com" required />
+              <button type="submit" id="newsletter-submit">Subscribe</button>
+            </form>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 The Kaur's Yoga. All rights reserved. Made with 🪷 and love.</p>
+          <div class="footer-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Refund Policy</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== LIGHTBOX ========== -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-overlay" id="lightboxOverlay"></div>
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close">✕</button>
+      <img id="lightboxImg" src="" alt="Gallery image" />
+      <p id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- ========== BACK TO TOP ========== -->
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+export { Navigation } from './navigation';
+export { HeroSection } from './hero-section';
+export { AboutSection } from './about-section';
+export { ServicesSection } from './services-section';
+export { WhyChooseUs } from './why-choose-us';
+export { HowItWorks } from './how-it-works';
+export { BeforeAfterGallery } from './before-after-gallery';
+export { BrandsSection } from './brands-section';
+export { PricingSection } from './pricing-section';
+export { TestimonialsSection } from './testimonials-section';
+export { ContactSection } from './contact-section';
+export { Footer } from './footer';

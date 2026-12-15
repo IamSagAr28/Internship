@@ -1,0 +1,10 @@
+{
+  "description": "This platform offers IT certification exam preparation with a 100% pass guarantee, providing end-to-end services from consultation to certification.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

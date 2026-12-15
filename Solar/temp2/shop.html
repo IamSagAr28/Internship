@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Solar Products | Solar Panels, Inverters & Systems</title>
+    <meta name="description"
+        content="Browse our complete range of solar panels, inverters, batteries, and accessories. Filter by wattage, type, brand, and price.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/components.css">
+
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☀️</text></svg>">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar scrolled">
+        <div class="container navbar-container">
+            <a href="index.html" class="navbar-logo">
+                <div class="navbar-logo-icon">☀️</div>
+                <span>Solar Pro</span>
+            </a>
+
+            <div class="navbar-menu">
+                <a href="index.html" class="navbar-link">Home</a>
+                <a href="shop.html" class="navbar-link">Shop</a>
+                <a href="calculator.html" class="navbar-link">Calculator</a>
+                <a href="about.html" class="navbar-link">About</a>
+                <a href="contact.html" class="navbar-link">Contact</a>
+            </div>
+
+            <div class="navbar-actions">
+                <a href="cart.html" class="btn-icon navbar-cart">
+                    🛒
+                    <span class="navbar-cart-badge">0</span>
+                </a>
+                <button class="navbar-toggle">
+                    <span class="navbar-toggle-line"></span>
+                    <span class="navbar-toggle-line"></span>
+                    <span class="navbar-toggle-line"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Shop Solar Products</h1>
+            <p>Browse our premium collection of solar panels, inverters, batteries, and complete systems</p>
+        </div>
+    </section>
+
+    <!-- Shop Section -->
+    <section class="section shop-section">
+        <div class="container">
+            <div class="shop-layout">
+                <!-- Filters Sidebar -->
+                <aside class="shop-filters">
+                    <div class="filter-group">
+                        <h3 class="filter-title">Category</h3>
+                        <div class="filter-options">
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="category" value="all" checked onchange="applyFilters()">
+                                <span>All Products</span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="category" value="panels" onchange="applyFilters()">
+                                <span>Solar Panels</span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="category" value="inverters" onchange="applyFilters()">
+                                <span>Inverters</span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="category" value="batteries" onchange="applyFilters()">
+                                <span>Batteries</span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="category" value="systems" onchange="applyFilters()">
+                                <span>Complete Systems</span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="category" value="accessories" onchange="applyFilters()">
+                                <span>Accessories</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="filter-group">
+                        <h3 class="filter-title">System Type</h3>
+                        <div class="filter-options">
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="type" value="on-grid" onchange="applyFilters()">
+                                <span>On-Grid</span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="type" value="off-grid" onchange="applyFilters()">
+                                <span>Off-Grid</span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="type" value="hybrid" onchange="applyFilters()">
+                                <span>Hybrid</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="filter-group">
+                        <h3 class="filter-title">Price Range</h3>
+                        <div class="filter-options">
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="price" value="0-25000" onchange="applyFilters()">
+                                <span>Under ₹25,000</span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="price" value="25000-50000" onchange="applyFilters()">
+                                <span>₹25,000 - ₹50,000</span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="price" value="50000-100000" onchange="applyFilters()">
+                                <span>₹50,000 - ₹1,00,000</span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="price" value="100000-999999999" onchange="applyFilters()">
+                                <span>Above ₹1,00,000</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="filter-group">
+                        <h3 class="filter-title">Wattage</h3>
+                        <div class="filter-options">
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="wattage" value="0-500" onchange="applyFilters()">
+                                <span>Under 500W</span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="wattage" value="500-1000" onchange="applyFilters()">
+                                <span>500W - 1000W</span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="wattage" value="1000-5000" onchange="applyFilters()">
+                                <span>1kW - 5kW</span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="wattage" value="5000-999999" onchange="applyFilters()">
+                                <span>Above 5kW</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-outline" onclick="clearFilters()" style="width: 100%; margin-top: 1rem;">
+                        Clear All Filters
+                    </button>
+                </aside>
+
+                <!-- Products Area -->
+                <div class="shop-main">
+                    <div class="shop-header">
+                        <div class="shop-results">
+                            <span id="results-count">0</span> Products Found
+                        </div>
+                        <div class="shop-sort">
+                            <label for="sort-select">Sort by:</label>
+                            <select id="sort-select" class="form-select" onchange="sortProducts(this.value)">
+                                <option value="featured">Featured</option>
+                                <option value="price-low">Price: Low to High</option>
+                                <option value="price-high">Price: High to Low</option>
+                                <option value="wattage-high">Wattage: High to Low</option>
+                                <option value="name">Name: A to Z</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="products-grid" id="products-container">
+                        <!-- Products loaded via JavaScript -->
+                    </div>
+
+                    <div id="no-results" class="no-results" style="display: none;">
+                        <div style="font-size: 4rem; margin-bottom: 1rem;">🔍</div>
+                        <h3>No products found</h3>
+                        <p>Try adjusting your filters to see more results</p>
+                        <button class="btn btn-primary" onclick="clearFilters()">Clear Filters</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="navbar-logo mb-md">
+                        <div class="navbar-logo-icon">☀️</div>
+                        <span>SolarPro</span>
+                    </div>
+                    <p class="mb-md">Leading provider of premium solar energy solutions in India.</p>
+                    <div class="footer-social">
+                        <a href="#" class="footer-social-link">📘</a>
+                        <a href="#" class="footer-social-link">🐦</a>
+                        <a href="#" class="footer-social-link">📷</a>
+                        <a href="#" class="footer-social-link">💼</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-section-title">Products</h3>
+                    <div class="footer-links">
+                        <a href="shop.html" class="footer-link">Solar Panels</a>
+                        <a href="shop.html" class="footer-link">Solar Inverters</a>
+                        <a href="shop.html" class="footer-link">Solar Batteries</a>
+                        <a href="shop.html" class="footer-link">Complete Systems</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-section-title">Company</h3>
+                    <div class="footer-links">
+                        <a href="about.html" class="footer-link">About Us</a>
+                        <a href="contact.html" class="footer-link">Contact Us</a>
+                        <a href="calculator.html" class="footer-link">Solar Calculator</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-section-title">Contact</h3>
+                    <div class="footer-links">
+                        <a href="tel:+919876543210" class="footer-link">📞 +91 98765 43210</a>
+                        <a href="mailto:info@solarpro.com" class="footer-link">✉️ info@solarpro.com</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 SolarPro. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        let currentProducts = [];
+
+        function loadProducts() {
+            currentProducts = [...products];
+            applyFilters();
+        }
+
+        function applyFilters() {
+            const categories = Array.from(document.querySelectorAll('input[name="category"]:checked')).map(cb => cb.value);
+            const types = Array.from(document.querySelectorAll('input[name="type"]:checked')).map(cb => cb.value);
+            const prices = Array.from(document.querySelectorAll('input[name="price"]:checked')).map(cb => cb.value);
+            const wattages = Array.from(document.querySelectorAll('input[name="wattage"]:checked')).map(cb => cb.value);
+
+            let filtered = products.filter(product => {
+                // Category filter
+                if (categories.length > 0 && !categories.includes('all')) {
+                    if (!categories.includes(product.category)) return false;
+                }
+
+                // Type filter
+                if (types.length > 0) {
+                    if (!types.includes(product.type)) return false;
+                }
+
+                // Price filter
+                if (prices.length > 0) {
+                    let matchesPrice = false;
+                    prices.forEach(range => {
+                        const [min, max] = range.split('-').map(Number);
+                        if (product.price >= min && product.price <= max) matchesPrice = true;
+                    });
+                    if (!matchesPrice) return false;
+                }
+
+                // Wattage filter
+                if (wattages.length > 0) {
+                    let matchesWattage = false;
+                    wattages.forEach(range => {
+                        const [min, max] = range.split('-').map(Number);
+                        if (product.wattage >= min && product.wattage <= max) matchesWattage = true;
+                    });
+                    if (!matchesWattage) return false;
+                }
+
+                return true;
+            });
+
+            currentProducts = filtered;
+            renderProducts();
+        }
+
+        function sortProducts(sortBy) {
+            switch (sortBy) {
+                case 'price-low':
+                    currentProducts.sort((a, b) => a.price - b.price);
+                    break;
+                case 'price-high':
+                    currentProducts.sort((a, b) => b.price - a.price);
+                    break;
+                case 'wattage-high':
+                    currentProducts.sort((a, b) => b.wattage - a.wattage);
+                    break;
+                case 'name':
+                    currentProducts.sort((a, b) => a.name.localeCompare(b.name));
+                    break;
+                default:
+                    currentProducts.sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0));
+            }
+            renderProducts();
+        }
+
+        function renderProducts() {
+            const container = document.getElementById('products-container');
+            const noResults = document.getElementById('no-results');
+            const resultsCount = document.getElementById('results-count');
+
+            container.innerHTML = '';
+            resultsCount.textContent = currentProducts.length;
+
+            if (currentProducts.length === 0) {
+                container.style.display = 'none';
+                noResults.style.display = 'flex';
+            } else {
+                container.style.display = 'grid';
+                noResults.style.display = 'none';
+
+                currentProducts.forEach(product => {
+                    const card = createProductCard(product);
+                    container.appendChild(card);
+                });
+            }
+        }
+
+        function createProductCard(product) {
+            const card = document.createElement('div');
+            card.className = 'card-product';
+
+            const discount = product.originalPrice ? Math.round((1 - product.price / product.originalPrice) * 100) : 0;
+
+            card.innerHTML = `
+        <div class="card-product-image">
+          <img src="${product.image}" alt="${product.name}" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22400%22%3E%3Crect fill=%22%231e3a8a%22 width=%22400%22 height=%22400%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-size=%2224%22 fill=%22%23f59e0b%22 text-anchor=%22middle%22 dy=%22.3em%22%3E☀️ ${product.category}%3C/text%3E%3C/svg%3E'">
+          ${discount > 0 ? `<div class="card-product-badge">${discount}% OFF</div>` : ''}
+        </div>
+        <div class="card-product-content">
+          <h3 class="card-product-title">${product.name}</h3>
+          <div class="card-product-specs">
+            <span>${product.wattage}W</span>
+            ${product.efficiency !== 'N/A' ? `<span>• ${product.efficiency}</span>` : ''}
+          </div>
+          <div class="card-product-price">
+            ₹${product.price.toLocaleString('en-IN')}
+            ${product.originalPrice ? `<span class="card-product-price-original">₹${product.originalPrice.toLocaleString('en-IN')}</span>` : ''}
+          </div>
+          <div class="card-product-actions">
+            <a href="product.html?id=${product.id}" class="btn btn-outline btn-sm" style="flex: 1;">View Details</a>
+            <button class="btn btn-primary btn-sm" style="flex: 1;" onclick="cart.addToCart(${product.id})">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      `;
+
+            return card;
+        }
+
+        function clearFilters() {
+            document.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+                cb.checked = false;
+            });
+            document.querySelector('input[value="all"]').checked = true;
+            document.getElementById('sort-select').value = 'featured';
+            applyFilters();
+        }
+
+        document.addEventListener('DOMContentLoaded', loadProducts);
+    </script>
+
+    <style>
+        .page-hero {
+            padding: calc(var(--spacing-3xl) + 80px) 0 var(--spacing-2xl);
+            text-align: center;
+            background: var(--gradient-hero);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .page-hero::after {
+            content: '';
+            position: absolute;
+            bottom: -30%;
+            left: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(6, 182, 212, 0.2) 0%, transparent 70%);
+            border-radius: 50%;
+            filter: blur(80px);
+        }
+
+        .page-hero h1 {
+            margin-bottom: var(--spacing-sm);
+            background: var(--gradient-warm);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            position: relative;
+            z-index: 1;
+        }
+
+        .page-hero p {
+            position: relative;
+            z-index: 1;
+        }
+
+        .shop-layout {
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            gap: var(--spacing-xl);
+        }
+
+        .shop-filters {
+            background: linear-gradient(135deg, rgba(30, 64, 175, 0.05) 0%, rgba(6, 182, 212, 0.05) 100%);
+            border: 1px solid rgba(6, 182, 212, 0.3);
+            border-radius: var(--radius-2xl);
+            padding: var(--spacing-lg);
+            height: fit-content;
+            position: sticky;
+            top: 100px;
+            backdrop-filter: blur(10px);
+        }
+
+        .filter-group {
+            margin-bottom: var(--spacing-lg);
+            padding-bottom: var(--spacing-lg);
+            border-bottom: 1px solid rgba(6, 182, 212, 0.2);
+        }
+
+        .filter-group:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .filter-title {
+            font-size: var(--font-size-lg);
+            font-weight: 600;
+            margin-bottom: var(--spacing-md);
+            background: var(--gradient-cool);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .filter-options {
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-sm);
+        }
+
+        .filter-checkbox {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+            cursor: pointer;
+            transition: all var(--transition-base);
+            padding: var(--spacing-xs);
+            border-radius: var(--radius-md);
+        }
+
+        .filter-checkbox:hover {
+            color: var(--color-secondary-amber);
+            background: rgba(251, 146, 60, 0.1);
+            transform: translateX(3px);
+        }
+
+        .filter-checkbox input {
+            cursor: pointer;
+            accent-color: var(--color-secondary-orange);
+        }
+
+        .shop-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: var(--spacing-xl);
+            padding-bottom: var(--spacing-md);
+            border-bottom: 2px solid;
+            border-image: var(--gradient-cool) 1;
+        }
+
+        .shop-results {
+            font-size: var(--font-size-lg);
+            font-weight: 600;
+        }
+
+        .shop-results span {
+            background: var(--gradient-warm);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-size: var(--font-size-2xl);
+            font-weight: 700;
+            font-family: var(--font-accent);
+        }
+
+        .shop-sort {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+        }
+
+        .shop-sort select {
+            min-width: 200px;
+        }
+
+        .no-results {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: var(--spacing-3xl);
+            text-align: center;
+            background: linear-gradient(135deg, rgba(30, 64, 175, 0.05) 0%, rgba(6, 182, 212, 0.05) 100%);
+            border: 1px solid rgba(6, 182, 212, 0.3);
+            border-radius: var(--radius-3xl);
+        }
+
+        @media (max-width: 1024px) {
+            .shop-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .shop-filters {
+                position: static;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .shop-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: var(--spacing-md);
+            }
+
+            .shop-sort {
+                width: 100%;
+            }
+
+            .shop-sort select {
+                flex: 1;
+            }
+        }
+    </style>
+</body>
+
+</html>

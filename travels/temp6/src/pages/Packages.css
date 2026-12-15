@@ -1,0 +1,225 @@
+/* Category Filter */
+.category-filter {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.category-btn {
+    padding: 12px 30px;
+    border-radius: 30px;
+    border: 2px solid #E5E7EB;
+    background: white;
+    color: var(--text-main);
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.category-btn:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+    transform: translateY(-2px);
+}
+
+.category-btn.active {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: white;
+    box-shadow: 0 4px 12px rgba(0, 191, 216, 0.3);
+}
+
+/* Package Count */
+.package-count {
+    text-align: center;
+    font-size: 1.1rem;
+    color: var(--text-light);
+    margin-bottom: 50px;
+}
+
+.package-count strong {
+    color: var(--primary);
+    font-weight: 700;
+}
+
+/* Packages Grid */
+.packages-grid-page {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 30px;
+}
+
+.package-card {
+    background: white;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+}
+
+.package-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-2xl);
+}
+
+.package-image {
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.package-image::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to bottom, transparent, rgba(0, 0, 0, 0.3));
+}
+
+.package-card:hover .package-image {
+    transform: scale(1.05);
+}
+
+.package-category-badge {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    background: rgba(255, 255, 255, 0.95);
+    color: var(--text-main);
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    z-index: 2;
+}
+
+.package-body {
+    padding: 25px;
+}
+
+.package-rating {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-bottom: 12px;
+}
+
+.review-count {
+    margin-left: 8px;
+    font-size: 0.85rem;
+    color: var(--text-light);
+}
+
+.package-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    line-height: 1.4;
+    color: var(--text-main);
+    min-height: 60px;
+}
+
+.package-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #E5E7EB;
+}
+
+.meta-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.9rem;
+    color: var(--text-light);
+}
+
+.meta-item svg {
+    color: var(--primary);
+}
+
+.package-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 15px;
+}
+
+.package-price {
+    display: flex;
+    flex-direction: column;
+}
+
+.originalPrice {
+    font-size: 0.9rem;
+    color: var(--text-lighter);
+    text-decoration: line-through;
+    margin-bottom: 3px;
+}
+
+.current-price {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--primary);
+    line-height: 1;
+    margin-bottom: 3px;
+}
+
+.price-label {
+    font-size: 0.75rem;
+    color: var(--text-light);
+}
+
+.package-footer .btn {
+    padding: 12px 24px;
+    font-size: 0.95rem;
+    white-space: nowrap;
+}
+
+/* No Packages */
+.no-packages {
+    text-align: center;
+    padding: 60px 20px;
+    color: var(--text-light);
+    font-size: 1.1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .packages-grid-page {
+        grid-template-columns: 1fr;
+    }
+
+    .category-filter {
+        gap: 10px;
+    }
+
+    .category-btn {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+
+    .package-title {
+        font-size: 1.1rem;
+        min-height: auto;
+    }
+
+    .package-footer {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .package-footer .btn {
+        width: 100%;
+    }
+}

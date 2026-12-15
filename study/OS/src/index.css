@@ -1,0 +1,182 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap');
+
+:root {
+  /* Light Mode values */
+  --bg-color: #f8fafc;
+  --bg-dark: #f1f5f9;
+  --bg-card: rgba(255, 255, 255, 0.7);
+  --border-color: rgba(15, 23, 42, 0.08);
+  --panel-bg: rgba(255, 255, 255, 0.65);
+  --text-color: #334155; /* Slate 700 */
+  --text-color-bright: #0f172a; /* Slate 900 */
+  --text-color-primary: #0f172a; /* Slate 900 */
+  --text-muted: #64748b; /* Slate 500 */
+  --text-muted-dark: #475569; /* Slate 600 */
+  --bg-gradient: radial-gradient(at 0% 0%, rgba(59, 130, 246, 0.14) 0px, transparent 50%),
+                  radial-gradient(at 100% 0%, rgba(139, 92, 246, 0.14) 0px, transparent 50%),
+                  radial-gradient(at 100% 100%, rgba(34, 211, 238, 0.12) 0px, transparent 50%),
+                  radial-gradient(at 0% 100%, rgba(236, 72, 153, 0.09) 0px, transparent 50%),
+                  radial-gradient(at 50% 50%, #edf2f7 0%, #f7fafc 100%);
+}
+
+.dark {
+  /* Dark Mode values */
+  --bg-color: #030712;
+  --bg-dark: #090d16;
+  --bg-card: #0f172a;
+  --border-color: rgba(255, 255, 255, 0.06);
+  --panel-bg: rgba(15, 23, 42, 0.45);
+  --text-color: #cbd5e1; /* Slate 300 */
+  --text-color-bright: #f1f5f9; /* Slate 100 */
+  --text-color-primary: #ffffff;
+  --text-muted: #94a3b8; /* Slate 400 */
+  --text-muted-dark: #64748b; /* Slate 500 */
+  --bg-gradient: radial-gradient(at 0% 0%, rgba(59, 130, 246, 0.08) 0px, transparent 50%),
+                  radial-gradient(at 100% 100%, rgba(139, 92, 246, 0.08) 0px, transparent 50%),
+                  radial-gradient(at 50% 50%, rgba(15, 23, 42, 0.95) 0px, rgba(3, 7, 18, 1) 100%);
+}
+
+@theme {
+  /* Core layout font styles */
+  --font-sans: 'Inter', sans-serif;
+  --font-outfit: 'Outfit', sans-serif;
+  
+  /* Brand visual color definitions */
+  --color-brand-blue: #3b82f6;
+  --color-brand-purple: #8b5cf6;
+  --color-brand-cyan: #22d3ee;
+  
+  /* Map standard slate colors to light/dark variables */
+  --color-slate-100: var(--text-color-bright);
+  --color-slate-200: var(--text-color);
+  --color-slate-300: var(--text-color);
+  --color-slate-350: var(--text-color);
+  --color-slate-400: var(--text-muted);
+  --color-slate-500: var(--text-muted-dark);
+  
+  --color-slate-800: var(--border-color);
+  --color-slate-850: var(--border-color);
+  --color-slate-900: var(--bg-card);
+  --color-slate-950: var(--bg-dark);
+  
+  --color-white: var(--text-color-primary);
+  
+  --shadow-glass: 0 8px 32px 0 rgba(0, 0, 0, 0.15);
+  --shadow-glow: 0 0 15px rgba(59, 130, 246, 0.35);
+  --shadow-glowPurple: 0 0 15px rgba(139, 92, 246, 0.35);
+  
+  --animate-gradient-x: gradient-x 15s ease infinite;
+  --animate-fade-in: fadeIn 0.5s ease-out forwards;
+  --animate-slide-up: slideUp 0.5s ease-out forwards;
+
+  @keyframes gradient-x {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+  }
+  @keyframes fadeIn {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+  }
+  @keyframes slideUp {
+    0% { transform: translateY(20px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+  }
+}
+
+@layer base {
+  body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    background-image: var(--bg-gradient);
+    background-attachment: fixed;
+    @apply font-sans antialiased overflow-x-hidden selection:bg-brand-blue/30 selection:text-brand-cyan;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-outfit tracking-tight;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-color);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 9999px;
+  border: 2px solid var(--bg-color);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3b82f6;
+}
+
+/* Glassmorphism Panels */
+.glass-panel {
+  background: var(--panel-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-color);
+}
+
+.glass-panel-hover {
+  @apply transition-all duration-300 hover:border-brand-blue/30 hover:shadow-glass;
+}
+
+/* Gradients and Glows */
+.gradient-text {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-brand-cyan via-brand-blue to-brand-purple animate-gradient-x bg-[length:200%_200%];
+}
+
+.gradient-text-purple {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-brand-blue via-brand-purple to-pink-500;
+}
+
+.glow-indigo {
+  box-shadow: 0 0 40px -10px rgba(99, 102, 241, 0.15);
+}
+
+.glow-cyan {
+  box-shadow: 0 0 40px -10px rgba(34, 211, 238, 0.15);
+}
+
+/* Flashcard Flip Utility */
+.flip-card {
+  perspective: 1000px;
+}
+
+.flip-card-inner {
+  transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  transform-style: preserve-3d;
+}
+
+.flip-card-flipped {
+  transform: rotateY(180deg);
+}
+
+.flip-card-front, .flip-card-back {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.flip-card-back {
+  transform: rotateY(180deg);
+}
+
+/* Code block styles */
+code {
+  font-family: 'Fira Code', monospace;
+}
+
+/* Timeline Custom Styles */
+.timeline-line {
+  background: linear-gradient(to bottom, #3b82f6 0%, #8b5cf6 50%, #ec4899 100%);
+}

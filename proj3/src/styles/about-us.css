@@ -1,0 +1,397 @@
+@import url('https://fonts.googleapis.com/css?family=Roboto');
+@import url('https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css');
+
+.about-us-page {
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Inner Banner */
+.inner-banner {
+  background: linear-gradient(90deg, #070b3b 0%, #1a1f5e 100%);
+  color: white;
+  padding: 60px 0;
+  position: relative;
+}
+
+.inner-title h1 {
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.inner-title ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.inner-title ul li {
+  font-size: 16px;
+}
+
+.inner-title ul li a {
+  color: #fff;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.inner-title ul li a:hover {
+  color: #ffb703;
+}
+
+.inner-title ul li i {
+  font-size: 18px;
+}
+
+/* About Area */
+.about-area {
+  padding: 100px 0 70px;
+}
+
+.about-play {
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.about-play img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.about-play-content {
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 300px;
+}
+
+.about-play-content span {
+  color: #ffb703;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.about-play-content h2 {
+  color: #070b3b;
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.play-on-area {
+  display: flex;
+  gap: 10px;
+}
+
+.play-on {
+  width: 50px;
+  height: 50px;
+  background: #070b3b;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 20px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.play-on:hover {
+  background: #ffb703;
+  color: #070b3b;
+  transform: scale(1.1);
+}
+
+/* About Content */
+.about-content {
+  padding: 0 20px;
+}
+
+.section-title {
+  margin-bottom: 30px;
+}
+
+.section-title span {
+  color: #ffb703;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.sp-color1 {
+  color: #070b3b !important;
+}
+
+.sp-color2 {
+  color: #ffb703 !important;
+}
+
+.section-title h2 {
+  color: #070b3b;
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  line-height: 1.3;
+}
+
+.section-title p {
+  color: #666;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.about-list {
+  list-style: none;
+  padding: 0;
+}
+
+.about-list li {
+  color: #070b3b;
+  margin-bottom: 15px;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.about-list li i {
+  color: #ffb703;
+  font-size: 20px;
+}
+
+.about-content-text {
+  color: #666;
+  font-size: 16px;
+  line-height: 1.8;
+  text-align: justify;
+}
+
+/* Choose Area */
+.choose-area {
+  padding: 100px 0 70px;
+  background: #f8f9ff;
+}
+
+.choose-content {
+  margin-right: 20px;
+}
+
+.choose-content-card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.choose-content-card:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transform: translateY(-5px);
+}
+
+.choose-content-card .content {
+  margin-bottom: 15px;
+}
+
+.choose-content-card i {
+  font-size: 48px;
+  color: #ffb703;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.choose-content-card h3 {
+  color: #070b3b;
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 0;
+}
+
+.choose-content-card p {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+.choose-img img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Security/Vision Area */
+.security-area {
+  padding: 100px 0 70px;
+  background: #ffffff;
+}
+
+/* Counter Area */
+.counter-area {
+  padding: 100px 0 70px;
+  background: linear-gradient(90deg, #070b3b 0%, #1a1f5e 100%);
+  color: white;
+  position: relative;
+}
+
+.counter-another-content {
+  text-align: center;
+  padding: 30px 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.counter-another-content:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-5px);
+}
+
+.counter-another-content i {
+  font-size: 48px;
+  color: #ffb703;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.counter-another-content h3 {
+  color: #ffb703;
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.counter-another-content span {
+  color: white;
+  font-size: 16px;
+}
+
+/* Services Area */
+.services-area {
+  padding: 50px 0 70px;
+  border-bottom: 4px solid white;
+}
+
+.clients-area-three {
+  padding-top: 24px;
+  border-radius: 26px;
+  margin-top: 40px;
+  background-color: whitesmoke;
+  padding: 30px;
+}
+
+.services-card {
+  text-align: center;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.services-card img {
+  max-width: 100%;
+  height: auto;
+  transition: all 0.3s ease;
+}
+
+.services-card:hover img {
+  transform: scale(1.05);
+}
+
+/* Utility Classes */
+.text-start {
+  text-align: start !important;
+}
+
+.text-center {
+  text-align: center !important;
+}
+
+.pt-50 {
+  padding-top: 50px;
+}
+
+.pt-100 {
+  padding-top: 100px;
+}
+
+.pb-70 {
+  padding-bottom: 70px;
+}
+
+.ptb-100 {
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+.ml-25 {
+  margin-left: 25px;
+}
+
+.mr-20 {
+  margin-right: 20px;
+}
+
+.align-items-center {
+  align-items: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .inner-title h1 {
+    font-size: 32px;
+  }
+
+  .section-title h2 {
+    font-size: 28px;
+  }
+
+  .about-play-content {
+    max-width: 250px;
+    bottom: 15px;
+    left: 15px;
+  }
+
+  .about-content,
+  .choose-content {
+    margin-left: 0;
+    margin-right: 0;
+    margin-bottom: 30px;
+  }
+
+  .pt-100,
+  .ptb-100 {
+    padding-top: 50px;
+  }
+
+  .counter-another-content {
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .inner-title h1 {
+    font-size: 24px;
+  }
+
+  .section-title h2 {
+    font-size: 22px;
+  }
+
+  .inner-title ul {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .counter-another-content h3 {
+    font-size: 28px;
+  }
+}

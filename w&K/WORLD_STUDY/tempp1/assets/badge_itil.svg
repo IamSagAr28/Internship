@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg-grad-itil" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#140b2b"/>
+      <stop offset="50%" stop-color="#2a1659"/>
+      <stop offset="100%" stop-color="#190e38"/>
+    </linearGradient>
+    <linearGradient id="gem-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f43f5e"/>
+      <stop offset="50%" stop-color="#e11d48"/>
+      <stop offset="100%" stop-color="#9f1239"/>
+    </linearGradient>
+    <linearGradient id="gold-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="240" fill="url(#bg-grad-itil)"/>
+  <!-- Decorative background circles -->
+  <circle cx="200" cy="105" r="75" fill="none" stroke="rgba(244, 63, 94, 0.2)" stroke-width="1.5" stroke-dasharray="5 7"/>
+  <circle cx="200" cy="105" r="58" fill="none" stroke="rgba(245, 158, 11, 0.25)" stroke-width="1"/>
+  <!-- Axelos / ITIL Emblem Shield -->
+  <g transform="translate(200, 100)">
+    <path d="M0 -42 L36 -20 L36 18 Q36 40 0 52 Q-36 40 -36 18 L-36 -20 Z" fill="url(#gem-grad)" stroke="url(#gold-grad)" stroke-width="2.5"/>
+    <!-- Inner faceted star -->
+    <path d="M0 -30 L10 -8 L30 -5 L14 10 L18 30 L0 18 L-18 30 L-14 10 L-30 -5 L-10 -8 Z" fill="rgba(255,255,255,0.2)"/>
+    <!-- ITIL letters -->
+    <text x="0" y="7" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-weight="900" font-size="16" fill="#ffffff" text-anchor="middle" letter-spacing="1">ITIL</text>
+    <text x="0" y="24" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-weight="900" font-size="14" fill="#fde68a" text-anchor="middle">4</text>
+  </g>
+  <!-- Text -->
+  <text x="200" y="178" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-weight="800" font-size="16" fill="#ffffff" text-anchor="middle" letter-spacing="2">ITIL® 4 MANAGING</text>
+  <text x="200" y="200" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-weight="900" font-size="13" fill="#f43f5e" text-anchor="middle" letter-spacing="3">FOUNDATION CERTIFIED</text>
+  <rect x="145" y="213" width="110" height="18" rx="9" fill="rgba(244, 63, 94, 0.3)" stroke="rgba(244, 63, 94, 0.5)" stroke-width="1"/>
+  <text x="200" y="225.5" font-family="'Inter', sans-serif" font-weight="700" font-size="9" fill="#fda4af" text-anchor="middle">AXELOS ACCREDITED</text>
+</svg>

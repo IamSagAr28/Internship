@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solar Savings Calculator | SolarPro</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☀️</text></svg>">
+</head>
+
+<body>
+    <nav class="navbar scrolled">
+        <div class="container navbar-container">
+            <a href="index.html" class="navbar-logo">
+                <div class="navbar-logo-icon">☀️</div>
+                <span>SolarPro</span>
+            </a>
+
+            <div class="navbar-menu">
+                <a href="index.html" class="navbar-link">Home</a>
+                <a href="shop.html" class="navbar-link">Shop</a>
+                <a href="calculator.html" class="navbar-link">Calculator</a>
+                <a href="about.html" class="navbar-link">About</a>
+                <a href="contact.html" class="navbar-link">Contact</a>
+            </div>
+
+            <div class="navbar-actions">
+                <a href="cart.html" class="btn-icon navbar-cart">
+                    🛒
+                    <span class="navbar-cart-badge">0</span>
+                </a>
+                <button class="navbar-toggle">
+                    <span class="navbar-toggle-line"></span>
+                    <span class="navbar-toggle-line"></span>
+                    <span class="navbar-toggle-line"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="container">
+            <h1>🧮 Solar Savings Calculator</h1>
+            <p>Calculate your potential savings and find the perfect solar system for your home</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="calculator-layout">
+                <div class="calculator-input">
+                    <div class="calculator-card">
+                        <h2 class="mb-md">Enter Your Details</h2>
+                        <p class="calculator-intro">Tell us about your current electricity usage to get personalized
+                            recommendations</p>
+
+                        <form id="calculator-form" onsubmit="calculateSavings(event)">
+                            <div class="form-group">
+                                <label class="form-label">Monthly Electricity Bill (₹) *</label>
+                                <input type="number" id="monthly-bill" class="form-input" required min="1000"
+                                    max="100000" placeholder="Enter your average monthly bill">
+                                <small class="form-help">Enter your average monthly electricity bill in rupees</small>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label">Roof Type</label>
+                                <select class="form-select" id="roof-type">
+                                    <option value="flat">Flat Roof</option>
+                                    <option value="sloped">Sloped/Pitched Roof</option>
+                                    <option value="ground">Ground Mount Available</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label">Available Roof Space (sq.ft.)</label>
+                                <input type="number" id="roof-space" class="form-input" placeholder="500" value="500">
+                                <small class="form-help">Approximate roof area available for solar panels</small>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">
+                                Calculate My Savings →
+                            </button>
+                        </form>
+
+                        <div class="calculator-features">
+                            <div class="feature-item">✓ Instant Results</div>
+                            <div class="feature-item">✓ Personalized Recommendations</div>
+                            <div class="feature-item">✓ 25-Year Projection</div>
+                            <div class="feature-item">✓ Government Subsidy Included</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="calculator-results" id="results-section" style="display: none;">
+                    <div class="results-card">
+                        <h2 class="mb-md">Your Solar Summary</h2>
+
+                        <div class="result-highlight">
+                            <div class="highlight-label">Recommended System Size</div>
+                            <div class="highlight-value" id="system-size">-</div>
+                        </div>
+
+                        <div class="results-grid">
+                            <div class="result-item">
+                                <div class="result-icon">💰</div>
+                                <div class="result-content">
+                                    <div class="result-label">Monthly Savings</div>
+                                    <div class="result-value" id="monthly-savings">-</div>
+                                </div>
+                            </div>
+
+                            <div class="result-item">
+                                <div class="result-icon">📊</div>
+                                <div class="result-content">
+                                    <div class="result-label">Yearly Savings</div>
+                                    <div class="result-value" id="yearly-savings">-</div>
+                                </div>
+                            </div>
+
+                            <div class="result-item">
+                                <div class="result-icon">💵</div>
+                                <div class="result-content">
+                                    <div class="result-label">Installation Cost</div>
+                                    <div class="result-value" id="installation-cost">-</div>
+                                </div>
+                            </div>
+
+                            <div class="result-item">
+                                <div class="result-icon">🎁</div>
+                                <div class="result-content">
+                                    <div class="result-label">Government Subsidy</div>
+                                    <div class="result-value" id="subsidy-amount">-</div>
+                                </div>
+                            </div>
+
+                            <div class="result-item">
+                                <div class="result-icon">💳</div>
+                                <div class="result-content">
+                                    <div class="result-label">Final Cost (After Subsidy)</div>
+                                    <div class="result-value" id="final-cost">-</div>
+                                </div>
+                            </div>
+
+                            <div class="result-item">
+                                <div class="result-icon">⏱️</div>
+                                <div class="result-content">
+                                    <div class="result-label">Payback Period</div>
+                                    <div class="result-value" id="payback-period">-</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="result-highlight highlight-success">
+                            <div class="highlight-label">25-Year Total Savings</div>
+                            <div class="highlight-value" id="total-savings">-</div>
+                        </div>
+
+                        <div class="environmental-impact">
+                            <h3 class="mb-md">Environmental Impact</h3>
+                            <div class="impact-grid">
+                                <div class="impact-item">
+                                    <div class="impact-icon">⚡</div>
+                                    <div class="impact-value" id="yearly-generation">-</div>
+                                    <div class="impact-label">kWh Generated/Year</div>
+                                </div>
+                                <div class="impact-item">
+                                    <div class="impact-icon">🌍</div>
+                                    <div class="impact-value" id="co2-reduction">-</div>
+                                    <div class="impact-label">kg CO₂ Reduced/Year</div>
+                                </div>
+                                <div class="impact-item">
+                                    <div class="impact-icon">🌳</div>
+                                    <div class="impact-value" id="trees-equivalent">-</div>
+                                    <div class="impact-label">Trees Planted Equivalent</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="result-actions">
+                            <a href="contact.html" class="btn btn-primary btn-lg" style="flex: 1;">
+                                Get Detailed Quote
+                            </a>
+                            <a href="shop.html" class="btn btn-secondary btn-lg" style="flex: 1;">
+                                View Products
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <h2 class="section-title text-center mb-xl">How It Works</h2>
+                <div class="grid grid-cols-4">
+                    <div class="info-card">
+                        <div class="info-number">1</div>
+                        <h3>Enter Your Bill</h3>
+                        <p>Provide your average monthly electricity bill amount</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-number">2</div>
+                        <h3>Get Calculation</h3>
+                        <p>Our calculator determines the optimal system size</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-number">3</div>
+                        <h3>See Savings</h3>
+                        <p>View your potential monthly, yearly, and lifetime savings</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-number">4</div>
+                        <h3>Take Action</h3>
+                        <p>Request a detailed quote or browse recommended products</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="navbar-logo mb-md">
+                        <div class="navbar-logo-icon">☀️</div>
+                        <span>SolarPro</span>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-section-title">Products</h3>
+                    <div class="footer-links">
+                        <a href="shop.html" class="footer-link">Solar Panels</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-section-title">Company</h3>
+                    <div class="footer-links">
+                        <a href="about.html" class="footer-link">About</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-section-title">Contact</h3>
+                    <div class="footer-links">
+                        <a href="tel:+919876543210" class="footer-link">📞 +91 98765 43210</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 SolarPro. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/calculator.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        function calculateSavings(e) {
+            e.preventDefault();
+
+            const monthlyBill = parseFloat(document.getElementById('monthly-bill').value);
+
+            if (!monthlyBill || monthlyBill < 1000) {
+                alert('Please enter a valid monthly bill amount (minimum ₹1,000)');
+                return;
+            }
+
+            const results = solarCalculator.calculate(monthlyBill);
+
+            document.getElementById('system-size').textContent = results.systemSize + ' kW';
+            document.getElementById('monthly-savings').textContent = solarCalculator.formatCurrency(results.monthlySavings);
+            document.getElementById('yearly-savings').textContent = solarCalculator.formatCurrency(results.yearlySavings);
+            document.getElementById('installation-cost').textContent = solarCalculator.formatCurrency(results.installationCost);
+            document.getElementById('subsidy-amount').textContent = solarCalculator.formatCurrency(results.subsidyAmount);
+            document.getElementById('final-cost').textContent = solarCalculator.formatCurrency(results.finalCost);
+            document.getElementById('payback-period').textContent = results.paybackPeriod + ' years';
+            document.getElementById('total-savings').textContent = solarCalculator.formatCurrency(results.savings25Years);
+            document.getElementById('yearly-generation').textContent = solarCalculator.formatNumber(results.yearlyGeneration);
+            document.getElementById('co2-reduction').textContent = solarCalculator.formatNumber(results.co2Reduction);
+            document.getElementById('trees-equivalent').textContent = results.treesEquivalent;
+
+            document.getElementById('results-section').style.display = 'block';
+            document.getElementById('results-section').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+    </script>
+
+    <style>
+        .page-hero {
+            padding: calc(var(--spacing-3xl) + 80px) 0 var(--spacing-2xl);
+            text-align: center;
+            background: var(--gradient-hero);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .page-hero::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(6, 182, 212, 0.2) 0%, transparent 70%);
+            border-radius: 50%;
+            filter: blur(80px);
+        }
+
+        .page-hero h1 {
+            background: var(--gradient-warm);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            position: relative;
+            z-index: 1;
+        }
+
+        .calculator-layout {
+            display: grid;
+            grid-template-columns: 500px 1fr;
+            gap: var(--spacing-xl);
+            align-items: start;
+            margin-bottom: var(--spacing-3xl);
+        }
+
+        .calculator-input {
+            position: sticky;
+            top: 100px;
+        }
+
+        .calculator-card,
+        .results-card {
+            background: linear-gradient(135deg, rgba(30, 64, 175, 0.05) 0%, rgba(6, 182, 212, 0.05) 100%);
+            border: 1px solid rgba(6, 182, 212, 0.3);
+            border-radius: var(--radius-3xl);
+            padding: var(--spacing-2xl);
+            backdrop-filter: blur(10px);
+        }
+
+        .calculator-intro {
+            color: var(--color-text-secondary);
+            margin-bottom: var(--spacing-xl);
+        }
+
+        .form-help {
+            display: block;
+            margin-top: var(--spacing-xs);
+            color: var(--color-text-muted);
+            font-size: var(--font-size-sm);
+        }
+
+        .calculator-features {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: var(--spacing-sm);
+            margin-top: var(--spacing-xl);
+            padding-top: var(--spacing-xl);
+            border-top: 2px solid;
+            border-image: var(--gradient-cool) 1;
+        }
+
+        .result-highlight {
+            text-align: center;
+            padding: var(--spacing-2xl);
+            background: var(--gradient-warm);
+            border-radius: var(--radius-2xl);
+            margin-bottom: var(--spacing-xl);
+            box-shadow: var(--shadow-glow), var(--shadow-xl);
+        }
+
+        .highlight-label {
+            font-size: var(--font-size-base);
+            margin-bottom: var(--spacing-sm);
+            opacity: 0.9;
+        }
+
+        .highlight-value {
+            font-size: 3rem;
+            font-weight: 800;
+            font-family: var(--font-accent);
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .highlight-success {
+            background: var(--gradient-eco);
+            box-shadow: var(--shadow-glow-green), var(--shadow-xl);
+        }
+
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: var(--spacing-md);
+            margin-bottom: var(--spacing-xl);
+        }
+
+        .result-item {
+            display: flex;
+            gap: var(--spacing-md);
+            padding: var(--spacing-lg);
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(6, 182, 212, 0.2);
+            border-radius: var(--radius-xl);
+            transition: all var(--transition-base);
+        }
+
+        .result-item:hover {
+            border-color: rgba(6, 182, 212, 0.4);
+            background: rgba(255, 255, 255, 0.05);
+            transform: translateY(-3px);
+        }
+
+        .result-icon {
+            font-size: 2rem;
+            filter: drop-shadow(0 0 8px rgba(14, 165, 233, 0.4));
+        }
+
+        .result-label {
+            font-size: var(--font-size-sm);
+            color: var(--color-text-muted);
+            margin-bottom: var(--spacing-xs);
+        }
+
+        .result-value {
+            font-size: var(--font-size-xl);
+            font-weight: 700;
+            background: var(--gradient-warm);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-family: var(--font-accent);
+        }
+
+        .environmental-impact {
+            padding: var(--spacing-xl);
+            background: rgba(16, 185, 129, 0.1);
+            border: 1px solid rgba(16, 185, 129, 0.2);
+            border-radius: var(--radius-xl);
+            margin-bottom: var(--spacing-xl);
+        }
+
+        .impact-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: var(--spacing-md);
+        }
+
+        .impact-item {
+            text-align: center;
+        }
+
+        .impact-icon {
+            font-size: 2.5rem;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .impact-value {
+            font-size: var(--font-size-2xl);
+            font-weight: 700;
+            color: var(--color-accent-green);
+            font-family: var(--font-accent);
+            margin-bottom: var(--spacing-xs);
+        }
+
+        .impact-label {
+            font-size: var(--font-size-sm);
+            color: var(--color-text-muted);
+        }
+
+        .result-actions {
+            display: flex;
+            gap: var(--spacing-md);
+        }
+
+        .info-section {
+            margin-top: var(--spacing-3xl);
+            padding-top: var(--spacing-3xl);
+            border-top: 2px solid;
+            border-image: var(--gradient-cool) 1;
+        }
+
+        .info-card {
+            text-align: center;
+            padding: var(--spacing-xl);
+            background: linear-gradient(135deg, rgba(5, 150, 105, 0.05) 0%, rgba(20, 184, 166, 0.05) 100%);
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            border-radius: var(--radius-2xl);
+            transition: all var(--transition-base);
+        }
+
+        .info-card:hover {
+            background: linear-gradient(135deg, rgba(5, 150, 105, 0.1) 0%, rgba(20, 184, 166, 0.1) 100%);
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: var(--shadow-lg), var(--shadow-glow-green);
+        }
+
+        .info-number {
+            width: 3.5rem;
+            height: 3.5rem;
+            margin: 0 auto var(--spacing-md);
+            background: var(--gradient-eco);
+            border-radius: var(--radius-full);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: var(--font-size-2xl);
+            font-weight: 800;
+            font-family: var(--font-accent);
+            box-shadow: 0 4px 15px rgba(16, 185, 129, 0.4);
+        }
+
+        @media (max-width: 1024px) {
+            .calculator-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .calculator-input {
+                position: static;
+            }
+
+            .results-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .impact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .result-actions {
+                flex-direction: column;
+            }
+        }
+    </style>
+</body>
+
+</html>

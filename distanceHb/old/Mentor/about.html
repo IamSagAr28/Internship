@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>About - Mentor Bootstrap Template</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: Mentor
+  * Template URL: https://bootstrapmade.com/mentor-free-education-bootstrap-theme/
+  * Updated: Aug 07 2024 with Bootstrap v5.3.3
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="about-page">
+
+  <header id="header" class="header d-flex align-items-center sticky-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <img src="assets/img/logo.png" alt="">
+
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html" class="active">Home<br></a></li>
+          <li><a href="about.html">About</a></li>
+          <li class="dropdown"><a href="course-details.html"><span>Courses</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <!-- <li><a href="mca.html">MCA</a></li>
+              <li class="dropdown "><a href="mba.html"><span>MBA</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                <ul class=" menu-item">
+                  <li><a href="fm.html">Finance Management</a></li>
+                  <li><a href="hrm.html"> Human Resource Management</a></li>
+                  <li><a href="mm.html">Marketing Management</a></li>
+                  <li><a href="itm.html"> Information Technology Management</a></li>
+                  <li><a href="oaom.html">Operation and Production Management</a></li>
+                  <li><a href="scm.html">Supply Chain Management</a></li>
+                  <li><a href="plm.html">Project Leadership Management</a></li>
+                  <li><a href="hcm.html">Health Care Management</a></li>
+                  <li><a href="fd.html">Fashion Designing</a></li>
+                  <li><a href="dm.html"> Digital Marketing</a></li>
+  
+                </ul>
+              </li> -->
+              <li class="dropdown "><a href="#"><span>Undergraduate </span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                <ul class=" menu-item">
+                  <li><a href="">BA</a></li>
+                  <li><a href="bba.html">BBA</a></li>
+                  <li><a href="bca.html"> BCA</a></li>
+                  <li><a href="">Bcom</a></li>
+                  <li><a href="">B.Ed</a></li>
+                  <li><a href="">B.Lib</a></li>
+                  <li><a href=""> BSc</a></li>
+                  <li><a href=""> BSc CS</a></li>
+                  <li><a href=""> BSc IT</a></li>
+                </ul>
+              </li>
+              <li class="dropdown "><a href="#"><span>Postgraduate </span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                <ul class=" menu-item">
+                  <li><a href="fm.html">MA</a></li>
+                  <li class="dropdown "><a href="mba.html"><span>MBA</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                    <ul class=" menu-item">
+                      <li><a href="dm.html"> Digital Marketing</a></li>
+                      <li><a href="fd.html">Fashion Designing</a></li>
+                      <li><a href="fm.html">Finance Management</a></li>
+                      <li><a href="hcm.html">Health Care </a></li>
+                      <li><a href="hrm.html"> Human Resource </a></li>
+                      <li><a href="itm.html"> Information Technology</a></li>
+                      <li><a href="mm.html">Marketing </a></li>
+                      <li><a href="oaom.html">Operation & Production</a></li>
+                      <li><a href="plm.html">Project Leadership </a></li>
+                      <li><a href="scm.html">Supply Chain</a></li>
+                    </ul>
+                  </li>
+                  <li><a href="mca.html"> MCA</a></li>
+                  <li><a href="mm.html">MCom</a></li>
+                  <li><a href="scm.html">MLib</a></li>
+                  <li><a href="hrm.html"> MSc</a></li>
+                  <li><a href="scm.html">MSc CS</a></li>
+                  <li><a href="scm.html">MSc IT</a></li>
+                  <li><a href="bba.html">MSW</a></li>
+                 
+  
+                </ul>
+              </li>
+              <li class="dropdown "><a href="#"><span>10 & 12</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                <ul class=" menu-item">
+                  <li><a href="fm.html">10</a></li>
+                  <li><a href="hrm.html"> 12th</a></li>
+                 
+                 
+  
+                </ul>
+              </li>
+              <!-- <li><a href="bca.html">BCA</a></li>
+              <li><a href="bba.html">BBA</a></li>
+              <li><a href="12.html">12th</a></li>
+              <li><a href="10.html">10th</a></li> -->
+            </ul>
+          </li>
+          <li><a href="universities.html">universities</a></li>
+         
+          <li><a href="blog.html">Blogs</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <a class="btn-getstarted" href="courses.html">Get Started</a>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Page Title -->
+    <div class="page-title" data-aos="fade">
+      <div class="heading">
+        <div class="container">
+          <div class="row d-flex justify-content-center text-center">
+            <div class="col-lg-8">
+              <h1>About Us<br></h1>
+              <p class="mb-0">Distance Study Hub: Your Trusted Distance Education</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <nav class="breadcrumbs">
+        <div class="container">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li class="current">About Us<br></li>
+          </ol>
+        </div>
+      </nav>
+    </div><!-- End Page Title -->
+
+     <!-- Tabs Section -->
+    <section id="tabs" class="tabs section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row">
+          <div class="col-lg-3">
+            <ul class="nav nav-tabs flex-column">
+              <li class="nav-item">
+                <a class="nav-link active show" data-bs-toggle="tab" href="#tab-1">Who We Are</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="tab" href="#tab-2">How We Work</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="tab" href="#tab-3">What Set Us  Part</a>
+              </li>
+              <!-- <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="tab" href="#tab-4">Nostrum qui quasi</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="tab" href="#tab-5">Iusto ut expedita aut</a>
+              </li> -->
+            </ul>
+          </div>
+          <div class="col-lg-9 mt-4 mt-lg-0">
+            <div class="tab-content">
+              <div class="tab-pane active show" id="tab-1">
+                <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Your Trusted Distance Education- <br> Consultant in India</h3>
+                    <p class="fst-italic">Welcome to Distance Study Hub, where dreams take flight, and education knows no boundaries. As the best education consultant in India, we are passionate about revolutionizing how students, professionals, and lifelong learners approach their academic and professional goals. Specializing in distance education consultancy, we help you chart a clear and rewarding path toward success, offering tailored guidance and solutions for every step of your journey.</p>
+                    <!-- <p>Et nobis maiores eius. Voluptatibus ut enim blanditiis atque harum sint. Laborum eos ipsum ipsa odit magni. Incidunt hic ut molestiae aut qui. Est repellat minima eveniet eius et quis magni nihil. Consequatur dolorem quaerat quos qui similique accusamus nostrum rem vero</p> -->
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                    <img src="assets/img/tabs/tab-1.png" alt="" class="img-fluid">
+                  </div>
+                </div>
+              </div>
+              <div class="tab-pane" id="tab-2">
+                <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Et blanditiis nemo veritatis excepturi</h3>
+                    <p class="fst-italic">Qui laudantium consequatur laborum sit qui ad sapiente dila parde sonata raqer a videna mareta paulona marka</p>
+                    <p>Ea ipsum voluptatem consequatur quis est. Illum error ullam omnis quia et reiciendis sunt sunt est. Non aliquid repellendus itaque accusamus eius et velit ipsa voluptates. Optio nesciunt eaque beatae accusamus lerode pakto madirna desera vafle de nideran pal</p>
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                    <img src="assets/img/tabs/tab-2.png" alt="" class="img-fluid">
+                  </div>
+                </div>
+              </div>
+              <div class="tab-pane" id="tab-3">
+                <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Impedit facilis occaecati odio neque aperiam sit</h3>
+                    <p class="fst-italic">Eos voluptatibus quo. Odio similique illum id quidem non enim fuga. Qui natus non sunt dicta dolor et. In asperiores velit quaerat perferendis aut</p>
+                    <p>Iure officiis odit rerum. Harum sequi eum illum corrupti culpa veritatis quisquam. Neque necessitatibus illo rerum eum ut. Commodi ipsam minima molestiae sed laboriosam a iste odio. Earum odit nesciunt fugiat sit ullam. Soluta et harum voluptatem optio quae</p>
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                    <img src="assets/img/tabs/tab-3.png" alt="" class="img-fluid">
+                  </div>
+                </div>
+              </div>
+              <div class="tab-pane" id="tab-4">
+                <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Fuga dolores inventore laboriosam ut est accusamus laboriosam dolore</h3>
+                    <p class="fst-italic">Totam aperiam accusamus. Repellat consequuntur iure voluptas iure porro quis delectus</p>
+                    <p>Eaque consequuntur consequuntur libero expedita in voluptas. Nostrum ipsam necessitatibus aliquam fugiat debitis quis velit. Eum ex maxime error in consequatur corporis atque. Eligendi asperiores sed qui veritatis aperiam quia a laborum inventore</p>
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                    <img src="assets/img/tabs/tab-4.png" alt="" class="img-fluid">
+                  </div>
+                </div>
+              </div>
+              <div class="tab-pane" id="tab-5">
+                <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Est eveniet ipsam sindera pad rone matrelat sando reda</h3>
+                    <p class="fst-italic">Omnis blanditiis saepe eos autem qui sunt debitis porro quia.</p>
+                    <p>Exercitationem nostrum omnis. Ut reiciendis repudiandae minus. Omnis recusandae ut non quam ut quod eius qui. Ipsum quia odit vero atque qui quibusdam amet. Occaecati sed est sint aut vitae molestiae voluptate vel</p>
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                    <img src="assets/img/tabs/tab-5.png" alt="" class="img-fluid">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Tabs Section -->
+
+    <section class="who-we-are">
+      <div class="container">
+          <h1 class="animated-heading">Who We Are</h1>
+          <p class="description">Distance Study Hub is a dynamic and innovative education consultancy that focuses on providing world-class services in the field of distance education. We are proud to be recognized as a trusted partner for students and professionals seeking flexible, affordable, and high-quality educational opportunities.</p>
+          <p class="mission">Founded with the vision of making education accessible to all, our team comprises seasoned education experts, career advisors, and industry specialists who are committed to bridging the gap between learners and prestigious institutions. Whether you're a school graduate exploring undergraduate options, a working professional seeking career advancement, or someone looking to upskill, we offer expert guidance tailored to your needs.</p>
+      </div>
+    </section>
+
+ 
+
+    <!-- About Us Section -->
+    <!-- <section id="about-us" class="section about-us">
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-5 order-1 order-lg-2" data-aos="fade-up" data-aos-delay="100">
+            <img src="assets/img/about-2.jpg" class="img-fluid" alt="">
+          </div>
+
+          <div class="col-lg-7 order-2 order-lg-1 content" data-aos="fade-up" data-aos-delay="200">
+            <h3>Consultant in India</h3>
+            <p class="fst-italic">
+              Welcome to Distance Study Hub, where dreams take flight, and education knows no boundaries. As the best education consultant in India, we are passionate about revolutionizing how students, professionals, and lifelong learners approach their academic and professional goals. Specializing in distance education consultancy, we help you chart a clear and rewarding path toward success, offering tailored guidance and solutions for every step of your journey.
+            </p>
+            <h3>Look Ahead</h3>
+            <p class="fst-italic">
+              <h3>Consultant in India</h3>
+            <p class="fst-italic">
+              Welcome to Distance Study Hub, where dreams take flight, and education knows no boundaries. As the best education consultant in India, we are passionate about revolutionizing how students, professionals, and lifelong learners approach their academic and professional goals. Specializing in distance education consultancy, we help you chart a clear and rewarding path toward success, offering tailored guidance and solutions for every step of your journey.
+            </p>
+            </p>
+           
+            <ul>
+              <li><i class="bi bi-check-circle"></i> <span>Ullamco laboris nisi ut aliquip ex ea commodo consequat.</span></li>
+              <li><i class="bi bi-check-circle"></i> <span>Duis aute irure dolor in reprehenderit in voluptate velit.</span></li>
+              <li><i class="bi bi-check-circle"></i> <span>Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate trideta storacalaperda mastiro dolore eu fugiat nulla pariatur.</span></li>
+            </ul>
+          </div>
+
+        </div>
+
+      </div>
+
+
+
+    </section> -->
+   
+    <!-- /About Us Section -->
+
+     <!-- Why Us Section -->
+     <section id="why-us" class="section why-us">
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="why-box">
+              <h3>Why Distance Education?</h3>
+              <p>
+                Distance education has emerged as a game-changer in the modern world of learning. It offers a unique blend of flexibility, affordability, and quality, making it an ideal choice for many learners. Here’s why distance education could be the perfect fit for you:
+              </p>
+              <div class="text-center">
+                <a href="#" class="more-btn"><span>Learn More</span> <i class="bi bi-chevron-right"></i></a>
+              </div>
+            </div>
+          </div><!-- End Why Box -->
+
+          <div class="col-lg-8 d-flex align-items-stretch">
+            <div class="row gy-4" data-aos="fade-up" data-aos-delay="200">
+
+              <div class="col-xl-3">
+                <div class="icon-box d-flex flex-column justify-content-center align-items-center">
+                  <i class="bi bi-clipboard-data"></i>
+                  <h4>Flexibility</h4>
+                  <p>Learn at your speed and follow a schedule that aligns perfectly with your lifestyle.</p>
+                </div>
+              </div><!-- End Icon Box -->
+
+              
+
+            
+              <div class="col-xl-3" data-aos="fade-up" data-aos-delay="300">
+                <div class="icon-box d-flex flex-column justify-content-center align-items-center">
+                  <i class="bi bi-gem"></i>
+                  <h4>Affordability</h4>
+                  <p>Reduce costs associated with travel, accommodation, and traditional classroom learning.</p>
+                </div>
+              </div><!-- End Icon Box -->
+
+              <div class="col-xl-3" data-aos="fade-up" data-aos-delay="400">
+                <div class="icon-box d-flex flex-column justify-content-center align-items-center">
+                  <i class="bi bi-inboxes"></i>
+                  <h4>Variety of Choices</h4>
+                  <p>Explore an extensive selection of programs and specializations tailored to your interests.</p>
+                </div>
+              </div><!-- End Icon Box -->
+
+              <div class="col-xl-3">
+                <div class="icon-box d-flex flex-column justify-content-center align-items-center">
+                  <i class="bi bi-clipboard-data"></i>
+                  <h4>Career Balance</h4>
+                  <p>Upgrade your qualifications without compromising your job or other commitments.</p>
+                </div>
+              </div><!-- End Icon Box -->
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Why Us Section -->
+
+    <!-- <div class="how-we-work">
+      <h1>How We Work</h1>
+
+      <section class="step-section" style=" background: url(assets/img/how.jpg) no-repeat center center/cover;">
+          <div class="step">
+              <h2>Consultation</h2>
+              <p>We begin by understanding your academic background, career aspirations, and interests.</p>
+
+              <h2>Program Matching</h2>
+              <p>Based on your profile, we recommend the best programs and institutions.</p>
+
+              <h2>Admission Process</h2>
+              <p>We guide you through the admission requirements, including documentation and deadlines.</p>
+
+              <h2>Enrollment Support</h2>
+              <p>Once you’ve selected a program, we assist with the enrollment process.</p>
+
+              <h2>Ongoing Assistance</h2>
+              <p>Our support doesn’t end with enrollment. We offer ongoing support to ensure your success.</p>
+          </div>
+      </section>
+  </div> -->
+
+  <section class="how-we-work">
+    <h1 class="animated-heading">How We Work</h1>
+    <div class="steps">
+        <div class="step">
+            <div class="step-number">1</div>
+            <div class="arrow"></div>
+            <div class="step-content">
+                <h3>Consultation</h3>
+                <p>We begin by understanding your academic background, career aspirations, and interests.</p>
+            </div>
+        </div>
+        <div class="step">
+            <div class="step-number">2</div>
+            <div class="arrow"></div>
+            <div class="step-content">
+                <h3>Program Matching</h3>
+                <p>Based on your profile, we recommend the best programs and institutions.</p>
+            </div>
+        </div>
+        <div class="step">
+            <div class="step-number">3</div>
+            <div class="arrow"></div>
+            <div class="step-content">
+                <h3>Admission Process</h3>
+                <p>We guide you through the admission requirements, including documentation and deadlines.</p>
+            </div>
+        </div>
+        <div class="step">
+            <div class="step-number">4</div>
+            <div class="arrow"></div>
+            <div class="step-content">
+                <h3>Enrollment Support</h3>
+                <p>Once you’ve selected a program, we assist with the enrollment process.</p>
+            </div>
+        </div>
+        <div class="step">
+            <div class="step-number">5</div>
+            <div class="arrow"></div>
+            <div class="step-content">
+                <h3>Ongoing Assistance</h3>
+                <p>Our support doesn’t end with enrollment. We offer ongoing support to ensure you achieve success at every step.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+     
+<section class="unique-approach">
+  <div class="container">
+      <h1 class="animated-heading">What Sets Us Apart</h1>
+      <div class="approach-item">
+          <h3>Tailored Solutions</h3>
+          <p>We believe every learner is unique, so we craft guidance that fits your individual needs. Every learner has unique goals, and our recommendations reflect your specific aspirations.</p>
+      </div>
+      <div class="approach-item">
+          <h3>Comprehensive Services</h3>
+          <p>From initial consultations to final enrollments, we care about every aspect of your educational journey.</p>
+      </div>
+      <div class="approach-item">
+          <h3>Reputed Partnerships</h3>
+          <p>Collaborating with leading universities and institutions, we ensure access to the best distance education programs available in India.</p>
+      </div>
+      <div class="approach-item">
+          <h3>Proven Expertise</h3>
+          <p>Our success stories are a testament to our commitment, with thousands of students achieving their goals under our guidance.</p>
+      </div>
+  </div>
+</section>
+
+  <section>
+    <h1 class="animated-heading" >Our Core Values</h1>
+    <div class="core-values">
+        <div class="core-value">
+            <div class="value-icon">⚖️</div>
+            <h3>Integrity</h3>
+            <p>We uphold transparency and honesty as the foundation of <br> all our actions.</p>
+        </div>
+        <div class="core-value">
+            <div class="value-icon">🏆</div>
+            <h3>Excellence</h3>
+            <p>We strive for perfection in  our services and <br>support.</p>
+        </div>
+        <div class="core-value">
+            <div class="value-icon">💡</div>
+            <h3>Innovation</h3>
+            <p>Constantly evolving to stay <br> ahead of educational trends.</p>
+        </div>
+        <div class="core-value">
+            <div class="value-icon">🤝</div>
+            <h3>Commitment</h3>
+            <p>Dedicated to your success from start to finish.</p>
+        </div>
+    </div>
+</section>
+
+
+<div class="outer-box">
+  <div class="container">
+    <h1 class="animated-heading">  What We Do</h1>
+    <div class="what-we-do">
+      <div class="card">
+        <h3>Distance Education Counseling</h3>
+        <p>Choosing the right program or institution can be daunting, but we make it easy. Our counselors take the time to understand your goals, skills, and interests, providing tailored advice to help you make informed decisions.</p>
+      </div>
+      <div class="card">
+        <h3>Program Selection Assistance</h3>
+        <p>From undergraduate degrees to postgraduate programs, diplomas, and certifications, we help you explore a wide range of academic options that match your career aspirations.</p>
+      </div>
+      <div class="card">
+        <h3>University Collaborations</h3>
+        <p>We partner with some of the most reputed universities in India to provide access to accredited programs that guarantee quality and recognition.</p>
+      </div>
+      <div class="card">
+        <h3>Admission Guidance</h3>
+        <p>Navigating admission procedures can be time-consuming and confusing. Our team takes care of everything, from filling out application forms to managing documentation, ensuring a smooth and stress-free process.</p>
+      </div>
+      <div class="card">
+        <h3>Career Advisory Services</h3>
+        <p>Our guidance doesn’t stop at academics. We provide comprehensive career counseling to help you understand the job market and align your education with long-term career prospects.</p>
+      </div>
+      <div class="card">
+        <h3>Ongoing Support</h3>
+        <p>Distance Study Hub believes in staying with you every step of the way. From enrollment to graduation, our team is always available to provide support and guidance.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+ 
+
+
+<section class="mission-section" style="background: url(assets/img/mision.jpg); background-repeat:no-repeat;">
+  <div class="container">
+      <h1 class="animated-heading">Our Mission</h1>
+      <p class="intro-text">At Distance Study Hub, our mission is clear and impactful:</p>
+      
+      <ul class="mission-list">
+          <li class="mission-item">
+              <span class="icon">✔</span>
+              <h2>To Empower Learners</h2>
+              <p>Education is the most powerful tool for change, and we strive to make it accessible to everyone.</p>
+          </li>
+
+          <li class="mission-item">
+              <span class="icon">✔</span>
+              <h2>To Ensure Quality</h2>
+              <p>We partner with top universities to deliver academic programs that meet the highest standards.</p>
+          </li>
+
+          <li class="mission-item">
+              <span class="icon">✔</span>
+              <h2>To Foster Growth</h2>
+              <p>By aligning education with career goals, we help individuals unlock their full potential.</p>
+          </li>
+
+          <li class="mission-item">
+              <span class="icon">✔</span>
+              <h2>To Promote Flexibility</h2>
+              <p>We believe that education should fit around your life, not the other way around.</p>
+          </li>
+      </ul>
+
+      <p class="conclusion-text">By staying true to our mission, we have earned our reputation as a reliable distance education consultant in India, helping learners achieve excellence, regardless of their circumstances.</p>
+  </div>
+</section>
+
+
+
+
+
+
+
+   
+
+    <!-- Counts Section -->
+    <section id="counts" class="section counts light-background">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-3 col-md-6">
+            <div class="stats-item text-center w-100 h-100">
+              <span data-purecounter-start="0" data-purecounter-end="1232" data-purecounter-duration="1" class="purecounter"></span>
+              <p>Students</p>
+            </div>
+          </div><!-- End Stats Item -->
+
+          <div class="col-lg-3 col-md-6">
+            <div class="stats-item text-center w-100 h-100">
+              <span data-purecounter-start="0" data-purecounter-end="64" data-purecounter-duration="1" class="purecounter"></span>
+              <p>Courses</p>
+            </div>
+          </div><!-- End Stats Item -->
+
+          <div class="col-lg-3 col-md-6">
+            <div class="stats-item text-center w-100 h-100">
+              <span data-purecounter-start="0" data-purecounter-end="42" data-purecounter-duration="1" class="purecounter"></span>
+              <p>Events</p>
+            </div>
+          </div><!-- End Stats Item -->
+
+          <div class="col-lg-3 col-md-6">
+            <div class="stats-item text-center w-100 h-100">
+              <span data-purecounter-start="0" data-purecounter-end="24" data-purecounter-duration="1" class="purecounter"></span>
+              <p>Trainers</p>
+            </div>
+          </div><!-- End Stats Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Counts Section -->
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Testimonials</h2>
+        <p>What are they saying</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": "auto",
+              "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+              },
+              "breakpoints": {
+                "320": {
+                  "slidesPerView": 1,
+                  "spaceBetween": 40
+                },
+                "1200": {
+                  "slidesPerView": 2,
+                  "spaceBetween": 20
+                }
+              }
+            }
+          </script>
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="testimonial-wrap">
+                <div class="testimonial-item">
+                  <!-- <img src="assets/img/testimonials/testimonials-1.jpg" class="testimonial-img" alt=""> -->
+                  <h3>Anjali Gupta</h3>
+                  <h4>MBA Student</h4>
+                  
+                  <p>
+                    <i class="bi bi-quote quote-icon-left"></i>
+                    <span>Distance Study Hub made my dream of pursuing higher education possible. Their team guided me at every step, making the process so smooth!</span>
+                    <i class="bi bi-quote quote-icon-right"></i>
+                  </p>
+                </div>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-wrap">
+                <div class="testimonial-item">
+                  <!-- <img src="assets/img/testimonials/testimonials-2.jpg" class="testimonial-img" alt=""> -->
+                  <h3> Rajesh Kumar</h3>
+                  <h4>IT Professional</h4>
+                  <p>
+                    <i class="bi bi-quote quote-icon-left"></i>
+                    <span>The counselors are knowledgeable and approachable. They recommended a course that perfectly matched my career goals.</span>
+                    <i class="bi bi-quote quote-icon-right"></i>
+                  </p>
+                </div>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-wrap">
+                <div class="testimonial-item">
+                  <!-- <img src="assets/img/testimonials/testimonials-3.jpg" class="testimonial-img" alt=""> -->
+                  <h3>Pooja Singh</h3>
+                  <h4> BBA Graduate</h4>
+                 
+                  <p>
+                    <i class="bi bi-quote quote-icon-left"></i>
+                    <span>I couldn’t have asked for better support. Thanks to Distance Study Hub, I completed my degree while working full-time.</span>
+                    <i class="bi bi-quote quote-icon-right"></i>
+                  </p>
+                </div>
+              </div>
+            </div><!-- End testimonial item -->
+
+
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+      </div>
+
+    </section><!-- /Testimonials Section -->
+
+  </main>
+
+  <footer id="footer" class="footer position-relative light-background">
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-4 col-md-6 footer-about">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <span class="sitename">Mentor</span>
+          </a>
+          <div class="footer-contact pt-3">
+            <p>A108 Adam Street</p>
+            <p>New York, NY 535022</p>
+            <p class="mt-3"><strong>Phone:</strong> <span>+1 5589 55488 55</span></p>
+            <p><strong>Email:</strong> <span>contact@distanceeducationhub.in</span></p>
+          </div>
+          <div class="social-links d-flex mt-4">
+            <a href=""><i class="bi bi-twitter-x"></i></a>
+            <a href=""><i class="bi bi-facebook"></i></a>
+            <a href=""><i class="bi bi-instagram"></i></a>
+            <a href=""><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Useful Links</h4>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About us</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Terms of service</a></li>
+            <li><a href="#">Privacy policy</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Our Services</h4>
+          <ul>
+            <li><a href="#">Web Design</a></li>
+            <li><a href="#">Web Development</a></li>
+            <li><a href="#">Product Management</a></li>
+            <li><a href="#">Marketing</a></li>
+            <li><a href="#">Graphic Design</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-12 footer-newsletter">
+          <h4>Our Newsletter</h4>
+          <p>Subscribe to our newsletter and receive the latest news about our products and services!</p>
+          <form action="forms/newsletter.php" method="post" class="php-email-form">
+            <div class="newsletter-form"><input type="email" name="email"><input type="submit" value="Subscribe"></div>
+            <div class="loading">Loading</div>
+            <div class="error-message"></div>
+            <div class="sent-message">Your subscription request has been sent. Thank you!</div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p>© <span>Copyright</span> <strong class="px-1 sitename">Mentor</strong> <span>All Rights Reserved</span></p>
+      <div class="credits">
+        <!-- All the links in the footer should remain intact. -->
+        <!-- You can delete the links only if you've purchased the pro version. -->
+        <!-- Licensing information: https://bootstrapmade.com/license/ -->
+        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+  
+
+</body>
+
+</html>
+
+

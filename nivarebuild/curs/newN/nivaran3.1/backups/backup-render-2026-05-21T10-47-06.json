@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-05-21T10:47:06.836Z",
+  "source": "Render PostgreSQL",
+  "tables": {
+    "subscriptions": [],
+    "categories": [],
+    "users": [],
+    "hero_slides": [],
+    "admin_users": [],
+    "products": [],
+    "newsletter_subscribers": [],
+    "blogs": [],
+    "membership_submissions": [],
+    "orders": []
+  },
+  "summary": {
+    "users": 0,
+    "products": 0,
+    "orders": 0,
+    "admin_users": 0,
+    "blogs": 0,
+    "total": 0
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "description": "Explore Pandit Pandey’s Hindu puja and ritual services, from weddings and housewarmings to homams and scripture recitations, with contact details for bookings.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

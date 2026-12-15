@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online BCA Degree in India | Distance Computer Applications Programs | Distance Study Hub</title>
+    <meta name="description"
+        content="Master the world of technology with flexible, UGC-approved online BCA degree programs. Earn your Bachelor of Computer Applications from India's top universities.">
+    <meta name="keywords"
+        content="Online BCA Education, BCA Distance Education, Online BCA Degree Programs, Computer Applications Online">
+
+    <!-- Favicons -->
+    <link rel="icon" href="assets/img/favicon.png">
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <!-- Main CSS File -->
+    <link href="assets/css/main.css" rel="stylesheet">
+
+    <style>
+        /* Transparent Header */
+        #header {
+            background: transparent !important;
+            position: absolute;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        /* Custom Styles for Unique Layout */
+        .bca-hero {
+            background: linear-gradient(135deg, rgba(88, 28, 135, 0.95), rgba(79, 70, 229, 0.85)), url('assets/img/page-online.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 70vh;
+            padding-top: 120px;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .bca-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 30% 50%, rgba(168, 85, 247, 0.2), transparent 50%),
+                radial-gradient(circle at 70% 80%, rgba(99, 102, 241, 0.2), transparent 50%);
+        }
+
+        .floating-badge {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 50px;
+            padding: 12px 30px;
+            display: inline-block;
+            margin-bottom: 30px;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        .diagonal-section {
+            position: relative;
+            background: linear-gradient(135deg, #faf5ff 0%, #f3e8ff 100%);
+            padding: 120px 0;
+            clip-path: polygon(0 5%, 100% 0, 100% 95%, 0 100%);
+            margin: -60px 0;
+        }
+
+        .feature-box {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .feature-box::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 5px;
+            height: 0;
+            background: linear-gradient(180deg, #7c3aed, #4f46e5);
+            transition: height 0.4s ease;
+        }
+
+        .feature-box:hover::before {
+            height: 100%;
+        }
+
+        .feature-box:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 30px 80px rgba(124, 58, 237, 0.25);
+        }
+
+        .timeline-card {
+            position: relative;
+            padding-left: 60px;
+            margin-bottom: 40px;
+        }
+
+        .timeline-card::before {
+            content: '';
+            position: absolute;
+            left: 20px;
+            top: 0;
+            bottom: -40px;
+            width: 2px;
+            background: linear-gradient(180deg, #7c3aed, #4f46e5, #0ea5e9);
+        }
+
+        .timeline-card::after {
+            content: attr(data-year);
+            position: absolute;
+            left: 0;
+            top: 10px;
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, #7c3aed, #4f46e5);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 16px;
+            box-shadow: 0 4px 15px rgba(124, 58, 237, 0.4);
+        }
+
+        .benefit-pill {
+            background: linear-gradient(135deg, #581c87 0%, #4f46e5 100%);
+            color: white;
+            padding: 20px 35px;
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            gap: 20px;
+            box-shadow: 0 10px 30px rgba(79, 70, 229, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .benefit-pill:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 50px rgba(79, 70, 229, 0.6);
+        }
+
+        .grid-mosaic {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 30px;
+        }
+
+        .mosaic-large {
+            grid-column: span 8;
+        }
+
+        .mosaic-small {
+            grid-column: span 4;
+        }
+
+        @media (max-width: 768px) {
+
+            .mosaic-large,
+            .mosaic-small {
+                grid-column: span 12;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header id="header" class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <img src="assets/img/logo.png" alt="Distance Study Hub Logo" class="logo-img">
+                </a>
+
+                <nav id="navmenu" class="navmenu">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li class="dropdown">
+                            <a href="courses.html" class="active">Courses <i class="bi bi-chevron-down"></i></a>
+                            <ul class="dropdown-menu">
+                                <li class="dropdown-submenu">
+                                    <a href="courses.html#undergraduate">Undergraduate <i
+                                            class="bi bi-chevron-right"></i></a>
+                                    <ul class="dropdown-menu">
+                                        <li><a href="ba.html">BA</a></li>
+                                        <li><a href="bba.html">BBA</a></li>
+                                        <li><a href="bca.html" class="active">BCA</a></li>
+                                        <li><a href="bcom.html">B.Com</a></li>
+                                        <li><a href="b-ed.html">B.Ed</a></li>
+                                        <li><a href="bsc.html">BSc</a></li>
+                                    </ul>
+                                </li>
+                                <li class="dropdown-submenu">
+                                    <a href="courses.html#postgraduate">Postgraduate <i
+                                            class="bi bi-chevron-right"></i></a>
+                                    <ul class="dropdown-menu">
+                                        <li><a href="ma.html">MA</a></li>
+                                        <li class="dropdown-submenu">
+                                            <a href="mba.html">MBA <i class="bi bi-chevron-right"></i></a>
+                                            <ul class="dropdown-menu">
+                                                <li><a href="mba.html">MBA General</a></li>
+                                                <li><a href="mba-in-digital-marketing.html">Digital Marketing</a></li>
+                                                <li><a href="fd.html">Fashion Designing</a></li>
+                                                <li><a href="mba-finance.html">Finance Management</a></li>
+                                                <li><a href="hcm.html">Healthcare Management</a></li>
+                                                <li><a href="mba-hr.html">Human Resource</a></li>
+                                                <li><a href="mba-it.html">Information Technology</a></li>
+                                                <li><a href="mba-marketing.html">Marketing</a></li>
+                                                <li><a href="mba-operations.html">Operations & Production</a></li>
+                                                <li><a href="mba-product-leadership.html">Product Leadership</a></li>
+                                                <li><a href="mba-supply-chain.html">Supply Chain</a></li>
+                                            </ul>
+                                        </li>
+                                        <li><a href="mca.html">MCA</a></li>
+                                        <li><a href="mcom.html">M.Com</a></li>
+                                        <li><a href="mlib.html">MLib</a></li>
+                                        <li><a href="msc.html">MSc</a></li>
+                                        <li><a href="msc-cs.html">MSc CS</a></li>
+                                        <li><a href="msc-it.html">MSc IT</a></li>
+                                        <li><a href="msw.html">MSW</a></li>
+                                    </ul>
+                                </li>
+                                <li class="dropdown-submenu">
+                                    <a href="courses.html#school">10th & 12th <i class="bi bi-chevron-right"></i></a>
+                                    <ul class="dropdown-menu">
+                                        <li><a href="10.html">10th</a></li>
+                                        <li><a href="12.html">12th</a></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </li>
+                        <li><a href="universities.html">Universities</a></li>
+                        <li><a href="blog.html">Blogs</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                    <i class="mobile-nav-toggle bi bi-list"></i>
+                </nav>
+
+                <a class="btn-getstarted" href="courses.html">Get Started</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+
+        <!-- Unique Hero Section -->
+        <section class="bca-hero">
+            <div class="container" style="position: relative; z-index: 2;">
+                <div class="row align-items-center">
+                    <div class="col-lg-8 mx-auto text-center">
+                        <div class="floating-badge">
+                            <span
+                                style="color: white; font-weight: 600; display: flex; align-items: center; gap: 10px;">
+                                <i class="bi bi-code-slash" style="color: #a855f7;"></i>
+                                Tech Excellence Programs
+                                <i class="bi bi-code-slash" style="color: #a855f7;"></i>
+                            </span>
+                        </div>
+
+                        <h1
+                            style="font-size: 72px; font-weight: 900; color: white; margin-bottom: 30px; line-height: 1.1; text-shadow: 0 10px 30px rgba(0,0,0,0.3);">
+                            Code Your Way to Success with
+                            <span
+                                style="display: block; background: linear-gradient(135deg, #a855f7 0%, #6366f1 50%, #06b6d4 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; filter: drop-shadow(0 0 30px rgba(168, 85, 247, 0.5));">
+                                Online BCA Degree
+                            </span>
+                        </h1>
+
+                        <p
+                            style="font-size: 24px; color: rgba(255, 255, 255, 0.95); margin-bottom: 50px; font-weight: 500; line-height: 1.6;">
+                            Master Software Development, Cloud Computing, and AI from India's Premier Tech Institutions.
+                        </p>
+
+                        <div class="d-flex gap-4 justify-content-center flex-wrap">
+                            <a href="contact.html" class="btn"
+                                style="background: linear-gradient(135deg, #7c3aed, #4f46e5); color: white; padding: 18px 50px; font-size: 18px; font-weight: 700; border-radius: 50px; border: none; box-shadow: 0 15px 40px rgba(124, 58, 237, 0.4); transition: all 0.3s ease;">
+                                <i class="bi bi-terminal-fill me-2"></i>
+                                Start Coding
+                            </a>
+                            <a href="#curriculum" class="btn"
+                                style="background: rgba(255, 255, 255, 0.15); backdrop-filter: blur(10px); color: white; padding: 18px 50px; font-size: 18px; font-weight: 700; border-radius: 50px; border: 2px solid rgba(255, 255, 255, 0.3); transition: all 0.3s ease;">
+                                <i class="bi bi-stack me-2"></i>
+                                Tech Stack
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Floating Stats -->
+                <div style="display: flex; flex-wrap: wrap; gap: 15px; margin-top: 50px; justify-content: center;">
+                    <div style="flex: 0 0 calc(25% - 12px); min-width: 200px;">
+                        <div
+                            style="background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 20px; padding: 30px; text-align: center;">
+                            <h3 style="font-size: 48px; font-weight: 900; color: #a855f7; margin: 0; line-height: 1;">
+                                3000+</h3>
+                            <p style="color: white; margin: 10px 0 0 0; font-weight: 600; font-size: 16px;">Tech Grads
+                            </p>
+                        </div>
+                    </div>
+                    <div style="flex: 0 0 calc(25% - 12px); min-width: 200px;">
+                        <div
+                            style="background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 20px; padding: 30px; text-align: center;">
+                            <h3 style="font-size: 48px; font-weight: 900; color: #a855f7; margin: 0; line-height: 1;">
+                                500+</h3>
+                            <p style="color: white; margin: 10px 0 0 0; font-weight: 600; font-size: 16px;">Hiring
+                                Partners</p>
+                        </div>
+                    </div>
+                    <div style="flex: 0 0 calc(25% - 12px); min-width: 200px;">
+                        <div
+                            style="background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 20px; padding: 30px; text-align: center;">
+                            <h3 style="font-size: 48px; font-weight: 900; color: #a855f7; margin: 0; line-height: 1;">12
+                                LPA</h3>
+                            <p style="color: white; margin: 10px 0 0 0; font-weight: 600; font-size: 16px;">Avg Package
+                            </p>
+                        </div>
+                    </div>
+                    <div style="flex: 0 0 calc(25% - 12px); min-width: 200px;">
+                        <div
+                            style="background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 20px; padding: 30px; text-align: center;">
+                            <h3 style="font-size: 48px; font-weight: 900; color: #a855f7; margin: 0; line-height: 1;">
+                                24/7</h3>
+                            <p style="color: white; margin: 10px 0 0 0; font-weight: 600; font-size: 16px;">Labs Support
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Diagonal Features Section -->
+        <section class="diagonal-section">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 style="font-size: 48px; font-weight: 800; color: #4b1a84; margin-bottom: 20px;">
+                        Future-Ready <span
+                            style="background: linear-gradient(135deg, #7c3aed, #4f46e5); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">BCA
+                            Program</span>
+                    </h2>
+                    <p style="font-size: 20px; color: #6b7280; max-width: 700px; margin: 0 auto;">
+                        Equipping you with the tools to innovate in the digital age
+                    </p>
+                </div>
+
+                <div class="grid-mosaic">
+                    <div class="mosaic-large">
+                        <div class="feature-box" style="height: 100%;">
+                            <div class="d-flex align-items-start gap-4">
+                                <div
+                                    style="width: 80px; height: 80px; background: linear-gradient(135deg, #7c3aed, #4f46e5); border-radius: 20px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 10px 30px rgba(124, 58, 237, 0.3);">
+                                    <i class="bi bi-cpu-fill" style="font-size: 40px; color: white;"></i>
+                                </div>
+                                <div>
+                                    <h3 style="font-size: 28px; font-weight: 700; color: #4b1a84; margin-bottom: 15px;">
+                                        Full Stack Mastery</h3>
+                                    <p style="font-size: 18px; color: #6b7280; line-height: 1.8; margin: 0;">
+                                        Go beyond basic coding. Our curriculum covers the entire software development
+                                        lifecycle—from front-end aesthetics with React to robust back-end systems. Learn
+                                        to build scalable, secure, and modern applications that meet global standards.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mosaic-small">
+                        <div class="feature-box" style="height: 100%; text-align: center;">
+                            <div
+                                style="width: 70px; height: 70px; background: linear-gradient(135deg, #0ea5e9, #0284c7); border-radius: 20px; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; box-shadow: 0 10px 30px rgba(14, 165, 233, 0.3);">
+                                <i class="bi bi-cloud-check-fill" style="font-size: 35px; color: white;"></i>
+                            </div>
+                            <h3 style="font-size: 22px; font-weight: 700; color: #4b1a84; margin-bottom: 15px;">Cloud &
+                                DevOps</h3>
+                            <p style="font-size: 16px; color: #6b7280; line-height: 1.7; margin: 0;">Learn deployment
+                                using AWS, Azure, and Google Cloud.</p>
+                        </div>
+                    </div>
+
+                    <div class="mosaic-small">
+                        <div class="feature-box" style="height: 100%; text-align: center;">
+                            <div
+                                style="width: 70px; height: 70px; background: linear-gradient(135deg, #ec4899, #be185d); border-radius: 20px; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; box-shadow: 0 10px 30px rgba(236, 72, 153, 0.3);">
+                                <i class="bi bi-robot" style="font-size: 35px; color: white;"></i>
+                            </div>
+                            <h3 style="font-size: 22px; font-weight: 700; color: #4b1a84; margin-bottom: 15px;">AI
+                                Integrated</h3>
+                            <p style="font-size: 16px; color: #6b7280; line-height: 1.7; margin: 0;">In-depth modules on
+                                Machine Learning and AI frameworks.</p>
+                        </div>
+                    </div>
+
+                    <div class="mosaic-large">
+                        <div class="feature-box" style="height: 100%;">
+                            <div class="d-flex align-items-start gap-4">
+                                <div
+                                    style="width: 80px; height: 80px; background: linear-gradient(135deg, #4f46e5, #6366f1); border-radius: 20px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 10px 30px rgba(79, 70, 229, 0.3);">
+                                    <i class="bi bi-bug-fill" style="font-size: 40px; color: white;"></i>
+                                </div>
+                                <div>
+                                    <h3 style="font-size: 28px; font-weight: 700; color: #4b1a84; margin-bottom: 15px;">
+                                        Problem Solving DNA</h3>
+                                    <p style="font-size: 18px; color: #6b7280; line-height: 1.8; margin: 0;">
+                                        Master Data Structures and Algorithms (DSA) through intensive lab sessions. We
+                                        focus on building the logic-building skills required to crack interviews at
+                                        top-tier tech companies like Google, Microsoft, and Amazon.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline Curriculum Section -->
+        <section id="curriculum" style="padding: 100px 0; background: white;">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 style="font-size: 48px; font-weight: 800; color: #4b1a84; margin-bottom: 20px;">
+                        <span
+                            style="background: linear-gradient(135deg, #7c3aed, #4f46e5); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">3-Year</span>
+                        Tech Journey
+                    </h2>
+                    <p style="font-size: 20px; color: #6b7280;">A roadmap to becoming a world-class software engineer
+                    </p>
+                </div>
+
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <!-- Year 1 -->
+                        <div class="timeline-card" data-year="1">
+                            <div
+                                style="background: white; border-radius: 20px; padding: 40px; box-shadow: 0 20px 60px rgba(124, 58, 237, 0.1); border: 2px solid #7c3aed;">
+                                <h3 style="font-size: 32px; font-weight: 800; color: #7c3aed; margin-bottom: 25px;">
+                                    Coder's Foundation</h3>
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <div
+                                            style="background: #fdf4ff; padding: 20px; border-radius: 15px; border-left: 4px solid #7c3aed;">
+                                            <span style="font-size: 18px; font-weight: 600; color: #4b1a84;">Programming
+                                                with C/C++</span>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div
+                                            style="background: #fdf4ff; padding: 20px; border-radius: 15px; border-left: 4px solid #7c3aed;">
+                                            <span style="font-size: 18px; font-weight: 600; color: #4b1a84;">Digital
+                                                Electronics</span>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div
+                                            style="background: #fdf4ff; padding: 20px; border-radius: 15px; border-left: 4px solid #7c3aed;">
+                                            <span style="font-size: 18px; font-weight: 600; color: #4b1a84;">Discrete
+                                                Mathematics</span>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div
+                                            style="background: #fdf4ff; padding: 20px; border-radius: 15px; border-left: 4px solid #7c3aed;">
+                                            <span
+                                                style="font-size: 18px; font-weight: 600; color: #4b1a84;">Professional
+                                                Communication</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Year 2 -->
+                        <div class="timeline-card" data-year="2">
+                            <div
+                                style="background: white; border-radius: 20px; padding: 40px; box-shadow: 0 20px 60px rgba(79, 70, 229, 0.1); border: 2px solid #4f46e5;">
+                                <h3 style="font-size: 32px; font-weight: 800; color: #4f46e5; margin-bottom: 25px;">Core
+                                    Architecture</h3>
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <div
+                                            style="background: #eef2ff; padding: 20px; border-radius: 15px; border-left: 4px solid #4f46e5;">
+                                            <span style="font-size: 18px; font-weight: 600; color: #312e81;">Data
+                                                Structures & Algorithms</span>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div
+                                            style="background: #eef2ff; padding: 20px; border-radius: 15px; border-left: 4px solid #4f46e5;">
+                                            <span style="font-size: 18px; font-weight: 600; color: #312e81;">Database
+                                                Management (DBMS)</span>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div
+                                            style="background: #eef2ff; padding: 20px; border-radius: 15px; border-left: 4px solid #4f46e5;">
+                                            <span style="font-size: 18px; font-weight: 600; color: #312e81;">Java/Python
+                                                Programming</span>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div
+                                            style="background: #eef2ff; padding: 20px; border-radius: 15px; border-left: 4px solid #4f46e5;">
+                                            <span style="font-size: 18px; font-weight: 600; color: #312e81;">Operating
+                                                Systems</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Year 3 -->
+                        <div class="timeline-card" data-year="3" style="margin-bottom: 0;">
+                            <div
+                                style="background: white; border-radius: 20px; padding: 40px; box-shadow: 0 20px 60px rgba(14, 165, 233, 0.1); border: 2px solid #0ea5e9;">
+                                <h3 style="font-size: 32px; font-weight: 800; color: #0ea5e9; margin-bottom: 25px;">
+                                    Launchpad Year</h3>
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <div
+                                            style="background: #f0f9ff; padding: 20px; border-radius: 15px; border-left: 4px solid #0ea5e9;">
+                                            <span style="font-size: 18px; font-weight: 600; color: #0c4a6e;">Web Tech
+                                                (Full Stack)</span>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div
+                                            style="background: #f0f9ff; padding: 20px; border-radius: 15px; border-left: 4px solid #0ea5e9;">
+                                            <span style="font-size: 18px; font-weight: 600; color: #0c4a6e;">Software
+                                                Engineering</span>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div
+                                            style="background: #f0f9ff; padding: 20px; border-radius: 15px; border-left: 4px solid #0ea5e9;">
+                                            <span style="font-size: 18px; font-weight: 600; color: #0c4a6e;">Cloud
+                                                Computing & AI</span>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div
+                                            style="background: #f0f9ff; padding: 20px; border-radius: 15px; border-left: 4px solid #0ea5e9;">
+                                            <span style="font-size: 18px; font-weight: 600; color: #0c4a6e;">Live
+                                                Portfolio Project</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits Pills Section -->
+        <section id="benefits" style="padding: 100px 0; background: linear-gradient(135deg, #1e1b4b 0%, #312e81 100%);">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 style="font-size: 48px; font-weight: 800; color: white; margin-bottom: 20px;">
+                        Tech <span style="color: #a855f7;">Learning Advantages</span>
+                    </h2>
+                    <p style="font-size: 20px; color: rgba(255, 255, 255, 0.8);">Everything you need to be
+                        industry-ready</p>
+                </div>
+
+                <div style="display: flex; flex-wrap: wrap; gap: 15px; justify-content: flex-start;">
+                    <div style="flex: 0 0 calc(33.333% - 10px); min-width: 250px;">
+                        <div class="benefit-pill">
+                            <i class="bi bi-terminal" style="font-size: 36px; color: #a855f7;"></i>
+                            <span style="font-size: 19px; font-weight: 600;">Hands-on Cloud Labs</span>
+                        </div>
+                    </div>
+                    <div style="flex: 0 0 calc(33.333% - 10px); min-width: 250px;">
+                        <div class="benefit-pill">
+                            <i class="bi bi-patch-check" style="font-size: 36px; color: #a855f7;"></i>
+                            <span style="font-size: 19px; font-weight: 600;">Industry Certifications</span>
+                        </div>
+                    </div>
+                    <div style="flex: 0 0 calc(33.333% - 10px); min-width: 250px;">
+                        <div class="benefit-pill">
+                            <i class="bi bi-headset" style="font-size: 36px; color: #a855f7;"></i>
+                            <span style="font-size: 19px; font-weight: 600;">24/7 Academic Support</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- University Carousel -->
+        <section class="carousel-section">
+            <div class="container">
+                <div class="section-header" data-animate="fade-up">
+                    <h2 class="section-title">Our Partner <span class="gradient-text">Universities</span></h2>
+                    <p class="section-subtitle">Collaborating with India's top institutions</p>
+                </div>
+
+                <div class="carousel-wrapper">
+                    <div class="carousel-track">
+                        <div class="carousel-item">
+                            <img src="assets/img/university/amity.png" alt="Amity University">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="assets/img/university/himalayan.png" alt="Himalayan University">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="assets/img/university/jain.png" alt="Jain University">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="assets/img/university/lpu.png" alt="LPU">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="assets/img/university/manav.png" alt="Manav Rachna">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="assets/img/university/mangalayatan.png" alt="Mangalayatan">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="assets/img/university/manipal.png" alt="Manipal">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="assets/img/university/subharti.png" alt="Subharti">
+                        </div>
+                        <!-- Duplicate for seamless loop -->
+                        <div class="carousel-item">
+                            <img src="assets/img/university/amity.png" alt="Amity University">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="assets/img/university/himalayan.png" alt="Himalayan University">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="assets/img/university/jain.png" alt="Jain University">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="assets/img/university/lpu.png" alt="LPU">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer" class="footer">
+        <!-- Wave Decoration -->
+        <div class="footer-wave">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path
+                    d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z"
+                    opacity=".25" class="footer-wave-path"></path>
+                <path
+                    d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z"
+                    opacity=".5" class="footer-wave-path"></path>
+                <path
+                    d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z"
+                    class="footer-wave-path"></path>
+            </svg>
+        </div>
+
+        <div class="footer-content">
+            <div class="container">
+                <!-- Main Footer Content -->
+                <div class="footer-main">
+                    <div class="footer-grid-new">
+                        <!-- About Section -->
+                        <div class="footer-section footer-about-new">
+                            <h3 class="footer-heading">
+                                <span class="gradient-text">Distance Study</span> Hub
+                            </h3>
+                            <p class="footer-description">
+                                Empowering learners across India with flexible, affordable, and quality distance
+                                education programs. Your future starts here!
+                            </p>
+
+                            <!-- Quick Contact Cards -->
+                            <div class="footer-contact-cards">
+                                <div class="contact-card">
+                                    <div class="contact-icon">
+                                        <i class="bi bi-telephone-fill"></i>
+                                    </div>
+                                    <div class="contact-info">
+                                        <span class="contact-label">Call Us</span>
+                                        <span class="contact-value">+91 95553 82212</span>
+                                    </div>
+                                </div>
+
+                                <div class="contact-card">
+                                    <div class="contact-icon">
+                                        <i class="bi bi-envelope-fill"></i>
+                                    </div>
+                                    <div class="contact-info">
+                                        <span class="contact-label">Email Us</span>
+                                        <span class="contact-value">contact@distanceeducationhub.in</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Social Links -->
+                            <div class="footer-social-new">
+                                <h4>Follow Us</h4>
+                                <div class="social-links-new">
+                                    <a href="#" class="social-link-new" aria-label="Facebook">
+                                        <i class="bi bi-facebook"></i>
+                                    </a>
+                                    <a href="#" class="social-link-new" aria-label="Twitter">
+                                        <i class="bi bi-twitter-x"></i>
+                                    </a>
+                                    <a href="#" class="social-link-new" aria-label="Instagram">
+                                        <i class="bi bi-instagram"></i>
+                                    </a>
+                                    <a href="#" class="social-link-new" aria-label="LinkedIn">
+                                        <i class="bi bi-linkedin"></i>
+                                    </a>
+                                    <a href="#" class="social-link-new" aria-label="YouTube">
+                                        <i class="bi bi-youtube"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Quick Links -->
+                        <div class="footer-section">
+                            <h4 class="footer-title-new">Quick Links</h4>
+                            <ul class="footer-links-new">
+                                <li><a href="index.html"><i class="bi bi-chevron-right"></i> Home</a></li>
+                                <li><a href="about.html"><i class="bi bi-chevron-right"></i> About Us</a></li>
+                                <li><a href="courses.html"><i class="bi bi-chevron-right"></i> All Courses</a></li>
+                                <li><a href="universities.html"><i class="bi bi-chevron-right"></i> Universities</a>
+                                </li>
+                                <li><a href="blog.html"><i class="bi bi-chevron-right"></i> Blog</a></li>
+                                <li><a href="contact.html"><i class="bi bi-chevron-right"></i> Contact</a></li>
+                            </ul>
+                        </div>
+
+                        <!-- Popular Courses -->
+                        <div class="footer-section">
+                            <h4 class="footer-title-new">Popular Courses</h4>
+                            <ul class="footer-links-new">
+                                <li><a href="mba.html"><i class="bi bi-chevron-right"></i> MBA</a></li>
+                                <li><a href="mca.html"><i class="bi bi-chevron-right"></i> MCA</a></li>
+                                <li><a href="bba.html"><i class="bi bi-chevron-right"></i> BBA</a></li>
+                                <li><a href="bca.html"><i class="bi bi-chevron-right"></i> BCA</a></li>
+                                <li><a href="bcom.html"><i class="bi bi-chevron-right"></i> B.Com</a></li>
+                                <li><a href="mcom.html"><i class="bi bi-chevron-right"></i> M.Com</a></li>
+                            </ul>
+                        </div>
+
+                        <!-- Newsletter -->
+                        <div class="footer-section footer-newsletter-new">
+                            <h4 class="footer-title-new">Newsletter</h4>
+                            <p>Subscribe to receive latest updates about courses and admissions!</p>
+                            <form class="newsletter-form-new">
+                                <div class="newsletter-input-group">
+                                    <i class="bi bi-envelope"></i>
+                                    <input type="email" placeholder="Enter your email" required>
+                                </div>
+                                <button type="submit" class="newsletter-btn">
+                                    <span>Subscribe</span>
+                                    <i class="bi bi-send-fill"></i>
+                                </button>
+                            </form>
+
+                            <!-- Quick Info -->
+                            <div class="footer-info-box">
+                                <div class="info-item">
+                                    <i class="bi bi-clock-fill"></i>
+                                    <span>Mon - Sat: 9:00 AM - 6:00 PM</span>
+                                </div>
+                                <div class="info-item">
+                                    <i class="bi bi-geo-alt-fill"></i>
+                                    <span>Bara Bazaar, Bareilly, Uttar Pradesh - 243003</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Footer Bottom -->
+                <div class="footer-bottom-new">
+                    <div class="footer-bottom-content">
+                        <p class="copyright">
+                            &copy; <span id="year">2024</span> <strong>Distance Study Hub</strong>. All Rights
+                            Reserved.
+                        </p>
+                        <div class="footer-bottom-links">
+                            <a href="#">Privacy Policy</a>
+                            <span class="separator">•</span>
+                            <a href="#">Terms of Service</a>
+                            <span class="separator">•</span>
+                            <a href="#">Refund Policy</a>
+                        </div>
+                    </div>
+                    <p class="footer-tagline">
+                        <i class="bi bi-heart-fill"></i> Built for learners across India
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll Top -->
+    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+            class="bi bi-arrow-up-short"></i></a>
+
+    <!-- Vendor JS Files -->
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
+
+

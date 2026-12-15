@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | SolarPro</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☀️</text></svg>">
+</head>
+
+<body>
+    <nav class="navbar scrolled">
+        <div class="container navbar-container">
+            <a href="index.html" class="navbar-logo">
+                <div class="navbar-logo-icon">☀️</div>
+                <span>SolarPro</span>
+            </a>
+
+            <div class="navbar-menu">
+                <a href="index.html" class="navbar-link">Home</a>
+                <a href="shop.html" class="navbar-link">Shop</a>
+                <a href="calculator.html" class="navbar-link">Calculator</a>
+                <a href="about.html" class="navbar-link">About</a>
+                <a href="contact.html" class="navbar-link">Contact</a>
+            </div>
+
+            <div class="navbar-actions">
+                <a href="cart.html" class="btn-icon navbar-cart">
+                    🛒
+                    <span class="navbar-cart-badge">0</span>
+                </a>
+                <button class="navbar-toggle">
+                    <span class="navbar-toggle-line"></span>
+                    <span class="navbar-toggle-line"></span>
+                    <span class="navbar-toggle-line"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="section" style="padding-top:calc(var(--spacing-3xl) + 80px);">
+        <div class="container">
+            <div class="checkout-progress">
+                <div class="progress-step active">
+                    <div class="progress-number">1</div>
+                    <div class="progress-label">Information</div>
+                </div>
+                <div class="progress-line"></div>
+                <div class="progress-step">
+                    <div class="progress-number">2</div>
+                    <div class="progress-label">Review</div>
+                </div>
+                <div class="progress-line"></div>
+                <div class="progress-step">
+                    <div class="progress-number">3</div>
+                    <div class="progress-label">Confirmation</div>
+                </div>
+            </div>
+
+            <div class="checkout-layout" id="checkout-form-section">
+                <div class="checkout-main">
+                    <h2 class="mb-lg">Customer Information</h2>
+
+                    <form id="checkout-form" onsubmit="handleCheckout(event)">
+                        <div class="form-group">
+                            <label class="form-label">Full Name *</label>
+                            <input type="text" class="form-input" required placeholder="John Doe">
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label">Email *</label>
+                                <input type="email" class="form-input" required placeholder="john@example.com">
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label">Phone Number *</label>
+                                <input type="tel" class="form-input" required placeholder="+91 98765 43210">
+                            </div>
+                        </div>
+
+                        <h3 class="mt-xl mb-md">Installation Address</h3>
+
+                        <div class="form-group">
+                            <label class="form-label">Street Address *</label>
+                            <input type="text" class="form-input" required placeholder="House/Flat No, Street Name">
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label">City *</label>
+                                <input type="text" class="form-input" required placeholder="Mumbai">
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label">State *</label>
+                                <select class="form-select" required>
+                                    <option value="">Select State</option>
+                                    <option value="Maharashtra">Maharashtra</option>
+                                    <option value="Karnataka">Karnataka</option>
+                                    <option value="Delhi">Delhi</option>
+                                    <option value="Gujarat">Gujarat</option>
+                                    <option value="Rajasthan">Rajasthan</option>
+                                    <option value="Tamil Nadu">Tamil Nadu</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label">Pin Code *</label>
+                                <input type="text" class="form-input" required placeholder="400001" pattern="[0-9]{6}">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Installation Notes (Optional)</label>
+                            <textarea class="form-textarea"
+                                placeholder="Any special requirements or instructions for our installation team..."></textarea>
+                        </div>
+
+                        <h3 class="mt-xl mb-md">Payment Method</h3>
+
+                        <div class="payment-methods">
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="card" checked>
+                                <div class="payment-card">
+                                    <span class="payment-icon">💳</span>
+                                    <span class="payment-text">Credit / Debit Card</span>
+                                </div>
+                            </label>
+
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="upi">
+                                <div class="payment-card">
+                                    <span class="payment-icon">📱</span>
+                                    <span class="payment-text">UPI</span>
+                                </div>
+                            </label>
+
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="netbanking">
+                                <div class="payment-card">
+                                    <span class="payment-icon">🏦</span>
+                                    <span class="payment-text">Net Banking</span>
+                                </div>
+                            </label>
+
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="cod">
+                                <div class="payment-card">
+                                    <span class="payment-icon">💵</span>
+                                    <span class="payment-text">Cash on Delivery</span>
+                                </div>
+                            </label>
+                        </div>
+
+                        <div class="alert-info">
+                            <strong>ℹ️ Demo Mode:</strong> This is a demonstration checkout. No actual payment will be
+                            processed.
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-lg"
+                            style="width: 100%; margin-top: var(--spacing-xl);">
+                            Place Order →
+                        </button>
+                    </form>
+                </div>
+
+                <div class="checkout-sidebar">
+                    <div class="order-summary">
+                        <h3 class="mb-md">Order Summary</h3>
+
+                        <div id="order-items" class="order-items">
+                            <!-- Items loaded via JavaScript -->
+                        </div>
+
+                        <div class="summary-divider"></div>
+
+                        <div class="summary-row">
+                            <span>Subtotal:</span>
+                            <span id="checkout-subtotal">₹0</span>
+                        </div>
+
+                        <div class="summary-row">
+                            <span>Tax (18% GST):</span>
+                            <span id="checkout-tax">₹0</span>
+                        </div>
+
+                        <div class="summary-row">
+                            <span>Shipping:</span>
+                            <span>FREE</span>
+                        </div>
+
+                        <div class="summary-divider"></div>
+
+                        <div class="summary-row summary-total">
+                            <span>Total:</span>
+                            <span id="checkout-total">₹0</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="order-confirmation" id="confirmation-section" style="display: none;">
+                <div class="confirmation-content">
+                    <div class="confirmation-icon">✅</div>
+                    <h1>Order Confirmed!</h1>
+                    <p class="confirmation-subtitle">Thank you for your order. We'll contact you within 24 hours to
+                        schedule the installation.</p>
+
+                    <div class="confirmation-details">
+                        <div class="detail-row">
+                            <span>Order Number:</span>
+                            <span class="detail-value" id="order-number">-</span>
+                        </div>
+                        <div class="detail-row">
+                            <span>Estimated Installation:</span>
+                            <span class="detail-value">3-7 business days</span>
+                        </div>
+                        <div class="detail-row">
+                            <span>Total Amount:</span>
+                            <span class="detail-value" id="confirmation-total">₹0</span>
+                        </div>
+                    </div>
+
+                    <div class="confirmation-actions">
+                        <a href="shop.html" class="btn btn-primary btn-lg">Continue Shopping</a>
+                        <a href="index.html" class="btn btn-outline btn-lg">Back to Home</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="navbar-logo mb-md">
+                        <div class="navbar-logo-icon">☀️</div>
+                        <span>SolarPro</span>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-section-title">Products</h3>
+                    <div class="footer-links">
+                        <a href="shop.html" class="footer-link">Solar Panels</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-section-title">Company</h3>
+                    <div class="footer-links">
+                        <a href="about.html" class="footer-link">About</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-section-title">Contact</h3>
+                    <div class="footer-links">
+                        <a href="tel:+919876543210" class="footer-link">📞 +91 98765 43210</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 SolarPro. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        function loadCheckout() {
+            const cartItems = cart.getCartItems();
+
+            if (cartItems.length === 0) {
+                window.location.href = 'cart.html';
+                return;
+            }
+
+            const container = document.getElementById('order-items');
+            container.innerHTML = cartItems.map(item => `
+        <div class="order-item">
+          <img src="${item.image}" alt="${item.name}" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22100%22 height=%22100%22%3E%3Crect fill=%22%231e3a8a%22 width=%22100%22 height=%22100%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-size=%2224%22 fill=%22%23f59e0b%22 text-anchor=%22middle%22 dy=%22.3em%22%3E☀️%3C/text%3E%3C/svg%3E'">
+          <div class="order-item-info">
+            <div class="order-item-name">${item.name}</div>
+            <div class="order-item-qty">Qty: ${item.quantity}</div>
+          </div>
+          <div class="order-item-price">₹${(item.price * item.quantity).toLocaleString('en-IN')}</div>
+        </div>
+      `).join('');
+
+            const subtotal = cart.getTotal();
+            const tax = Math.round(subtotal * 0.18);
+            const total = subtotal + tax;
+
+            document.getElementById('checkout-subtotal').textContent = `₹${subtotal.toLocaleString('en-IN')}`;
+            document.getElementById('checkout-tax').textContent = `₹${tax.toLocaleString('en-IN')}`;
+            document.getElementById('checkout-total').textContent = `₹${total.toLocaleString('en-IN')}`;
+        }
+
+        function handleCheckout(e) {
+            e.preventDefault();
+
+            const orderNumber = 'SP' + Date.now();
+            const total = document.getElementById('checkout-total').textContent;
+
+            document.getElementById('order-number').textContent = orderNumber;
+            document.getElementById('confirmation-total').textContent = total;
+
+            document.getElementById('checkout-form-section').style.display = 'none';
+            document.getElementById('confirmation-section').style.display = 'flex';
+
+            // Clear cart
+            cart.clearCart();
+
+            // Scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        document.addEventListener('DOMContentLoaded', loadCheckout);
+    </script>
+
+    <style>
+        .checkout-progress {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: var(--spacing-3xl);
+            gap: var(--spacing-sm);
+        }
+
+        .progress-step {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: var(--spacing-xs);
+        }
+
+        .progress-number {
+            width: 3rem;
+            height: 3rem;
+            border-radius: var(--radius-full);
+            background: rgba(255, 255, 255, 0.1);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: var(--font-size-lg);
+        }
+
+        .progress-step.active .progress-number {
+            background: var(--gradient-secondary);
+            border-color: var(--color-secondary-orange);
+        }
+
+        .progress-label {
+            font-size: var(--font-size-sm);
+            color: var(--color-text-muted);
+        }
+
+        .progress-step.active .progress-label {
+            color: var(--color-text-primary);
+            font-weight: 600;
+        }
+
+        .progress-line {
+            width: 80px;
+            height: 2px;
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .checkout-layout {
+            display: grid;
+            grid-template-columns: 1fr 400px;
+            gap: var(--spacing-xl);
+        }
+
+        .checkout-main {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: var(--radius-xl);
+            padding: var(--spacing-xl);
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: var(--spacing-md);
+        }
+
+        .payment-methods {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: var(--spacing-md);
+            margin-bottom: var(--spacing-md);
+        }
+
+        .payment-option {
+            cursor: pointer;
+        }
+
+        .payment-option input {
+            display: none;
+        }
+
+        .payment-card {
+            padding: var(--spacing-lg);
+            background: rgba(255, 255, 255, 0.03);
+            border: 2px solid rgba(255, 255, 255, 0.1);
+            border-radius: var(--radius-lg);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: var(--spacing-sm);
+            transition: all var(--transition-base);
+        }
+
+        .payment-option input:checked+.payment-card {
+            border-color: var(--color-secondary-orange);
+            background: rgba(245, 158, 11, 0.1);
+        }
+
+        .payment-icon {
+            font-size: 2rem;
+        }
+
+        .payment-text {
+            font-weight: 600;
+        }
+
+        .alert-info {
+            padding: var(--spacing-md);
+            background: rgba(59, 130, 246, 0.1);
+            border: 1px solid rgba(59, 130, 246, 0.2);
+            border-radius: var(--radius-lg);
+            color: #93c5fd;
+        }
+
+        .checkout-sidebar {
+            position: sticky;
+            top: 100px;
+            height: fit-content;
+        }
+
+        .order-summary {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: var(--radius-xl);
+            padding: var(--spacing-lg);
+        }
+
+        .order-items {
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-md);
+            max-height: 400px;
+            overflow-y: auto;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .order-item {
+            display: grid;
+            grid-template-columns: 50px 1fr auto;
+            gap: var(--spacing-sm);
+            align-items: center;
+        }
+
+        .order-item img {
+            width: 50px;
+            height: 50px;
+            border-radius: var(--radius-md);
+            object-fit: cover;
+        }
+
+        .order-item-name {
+            font-size: var(--font-size-sm);
+            font-weight: 500;
+        }
+
+        .order-item-qty {
+            font-size: var(--font-size-xs);
+            color: var(--color-text-muted);
+        }
+
+        .order-item-price {
+            font-weight: 600;
+            color: var(--color-secondary-orange);
+        }
+
+        .summary-divider {
+            height: 1px;
+            background: rgba(255, 255, 255, 0.1);
+            margin: var(--spacing-md) 0;
+        }
+
+        .summary-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .summary-total {
+            font-size: var(--font-size-xl);
+            font-weight: 700;
+            margin-top: var(--spacing-sm);
+        }
+
+        .summary-total span:last-child {
+            color: var(--color-secondary-orange);
+        }
+
+        .order-confirmation {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 60vh;
+        }
+
+        .confirmation-content {
+            text-align: center;
+            max-width: 600px;
+        }
+
+        .confirmation-icon {
+            font-size: 6rem;
+            margin-bottom: var(--spacing-lg);
+            animation: rotateIn 0.6s ease-out;
+        }
+
+        .confirmation-subtitle {
+            font-size: var(--font-size-lg);
+            color: var(--color-text-secondary);
+            margin-bottom: var(--spacing-xl);
+        }
+
+        .confirmation-details {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: var(--radius-xl);
+            padding: var(--spacing-xl);
+            margin-bottom: var(--spacing-xl);
+        }
+
+        .detail-row {
+            display: flex;
+            justify-content: space-between;
+            padding: var(--spacing-md) 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .detail-row:last-child {
+            border-bottom: none;
+        }
+
+        .detail-value {
+            font-weight: 600;
+            color: var(--color-secondary-orange);
+        }
+
+        .confirmation-actions {
+            display: flex;
+            gap: var(--spacing-md);
+            justify-content: center;
+        }
+
+        @media (max-width: 1024px) {
+            .checkout-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .checkout-sidebar {
+                position: static;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .payment-methods {
+                grid-template-columns: 1fr;
+            }
+
+            .confirmation-actions {
+                flex-direction: column;
+            }
+        }
+    </style>
+</body>
+
+</html>

@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>MBA in Marketing - DSH</title>
+    <meta name="description" content="">
+    <meta name="keywords"
+        content="mba in marketing, online mba marketing, marketing management degree, business marketing mba">
+
+    <!-- Favicons -->
+    <link href="assets/img/favicon.png" rel="icon">
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900&display=swap"
+        rel="stylesheet">
+
+    <!-- Vendor CSS Files -->
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+    <!-- Main CSS File -->
+    <link href="assets/css/mainn.css" rel="stylesheet">
+
+    <style>
+        /* Prevent horizontal overflow */
+        html,
+        body {
+            overflow-x: hidden !important;
+            max-width: 100vw !important;
+        }
+
+        /* Override default section padding */
+        .section {
+            padding: 0 !important;
+            margin: 0 !important;
+        }
+
+        /* Transparent Header - Ultra Aggressive Border Removal */
+        #header {
+            background: transparent !important;
+            position: absolute;
+            width: 100%;
+            z-index: 1000;
+            border: none !important;
+            border-top: none !important;
+            border-bottom: none !important;
+            box-shadow: none !important;
+            outline: none !important;
+        }
+
+        #header *,
+        #header::after,
+        #header::before {
+            border: none !important;
+            border-top: none !important;
+            border-bottom: none !important;
+            box-shadow: none !important;
+        }
+
+        .header {
+            border: none !important;
+            border-top: none !important;
+            border-bottom: none !important;
+            box-shadow: none !important;
+        }
+
+        .header *,
+        .header::after,
+        .header::before {
+            border: none !important;
+            border-top: none !important;
+            border-bottom: none !important;
+            box-shadow: none !important;
+        }
+
+        .sticky-top {
+            border: none !important;
+            border-top: none !important;
+            border-bottom: none !important;
+            box-shadow: none !important;
+        }
+
+        .sticky-top::after,
+        .sticky-top::before {
+            display: none !important;
+        }
+
+        header.sticky-top {
+            border: none !important;
+            border-bottom: none !important;
+            box-shadow: none !important;
+        }
+
+        .container-fluid,
+        .container-xl {
+            border: none !important;
+            border-top: none !important;
+            border-bottom: none !important;
+            box-shadow: none !important;
+        }
+
+        /* Custom Styles for Unique Layout */
+        .ba-hero {
+            background: linear-gradient(135deg, rgba(6, 18, 38, 0.85), rgba(236, 72, 153, 0.85)), url('assets/img/page-online.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 70vh;
+            padding-top: 120px;
+            padding-bottom: 60px;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 0 !important;
+        }
+
+        .ba-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 30% 50%, rgba(236, 72, 153, 0.2), transparent 50%),
+                radial-gradient(circle at 70% 80%, rgba(251, 191, 36, 0.2), transparent 50%);
+        }
+
+        .floating-badge {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 50px;
+            padding: 12px 30px;
+            display: inline-block;
+            margin-bottom: 30px;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        /* Remove empty space before footer */
+        #footer {
+            margin-top: 0 !important;
+            padding-top: 60px !important;
+        }
+
+        .main {
+            padding: 0 !important;
+            margin: 0 !important;
+        }
+
+        /* Full-width sections with consistent styling */
+        .bestonline {
+            padding: 60px 20px !important;
+            margin: 0 auto 60px !important;
+            width: 100%;
+            text-align: center;
+        }
+
+        .keyfeatures {
+            padding: 60px 20px !important;
+            margin: 0 auto 60px !important;
+            width: 100%;
+            text-align: center;
+        }
+
+        .keyfeatures h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .opt {
+            padding: 60px 20px !important;
+            margin: 0 auto 60px !important;
+            width: 100%;
+            text-align: center;
+        }
+
+        .opt .section-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .hero1 {
+            padding: 60px 20px !important;
+            margin: 0 auto 60px !important;
+            width: 100%;
+            text-align: center;
+        }
+
+        .advantages {
+            padding: 60px 20px !important;
+            margin: 0 auto 60px !important;
+            width: 100%;
+            text-align: center;
+        }
+
+        /* Constrain container widths */
+        .container {
+            max-width: 100% !important;
+            overflow-x: hidden !important;
+        }
+    </style>
+</head>
+
+<body class="mca-page">
+    <header id="header" class="header d-flex align-items-center sticky-top">
+        <div class="container-fluid container-xl position-relative d-flex align-items-center">
+            <a href="index.html" class="logo d-flex align-items-center me-auto">
+                <img src="assets/img/logo.png" alt="">
+            </a>
+
+            <nav id="navmenu" class="navmenu">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li class="dropdown">
+                        <a href="courses.html" class="active">Courses <i class="bi bi-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li class="dropdown-submenu">
+                                <a href="courses.html#undergraduate">Undergraduate <i
+                                        class="bi bi-chevron-right"></i></a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="ba.html">BA</a></li>
+                                    <li><a href="bba.html">BBA</a></li>
+                                    <li><a href="bca.html">BCA</a></li>
+                                    <li><a href="bcom.html">B.Com</a></li>
+                                    <li><a href="b-ed.html">B.Ed</a></li>
+                                    <li><a href="bsc.html">BSc</a></li>
+                                </ul>
+                            </li>
+                            <li class="dropdown-submenu">
+                                <a href="courses.html#postgraduate">Postgraduate <i class="bi bi-chevron-right"></i></a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="ma.html">MA</a></li>
+                                    <li class="dropdown-submenu">
+                                        <a href="mba.html">MBA <i class="bi bi-chevron-right"></i></a>
+                                        <ul class="dropdown-menu">
+                                            <li><a href="mba.html">MBA General</a></li>
+                                            <li><a href="mba-in-digital-marketing.html">Digital Marketing</a></li>
+                                            <li><a href="fd.html">Fashion Designing</a></li>
+                                            <li><a href="mba-finance.html">Finance Management</a></li>
+                                            <li><a href="hcm.html">Healthcare Management</a></li>
+                                            <li><a href="mba-hr.html">Human Resource</a></li>
+                                            <li><a href="mba-it.html">Information Technology</a></li>
+                                            <li><a href="mba-marketing.html" class="active">Marketing</a></li>
+                                            <li><a href="mba-operations.html">Operations & Production</a></li>
+                                            <li><a href="mba-product-leadership.html">Product Leadership</a></li>
+                                            <li><a href="mba-supply-chain.html">Supply Chain</a></li>
+                                        </ul>
+                                    </li>
+                                    <li><a href="mca.html">MCA</a></li>
+                                    <li><a href="mcom.html">M.Com</a></li>
+                                    <li><a href="mlib.html">MLib</a></li>
+                                    <li><a href="msc.html">MSc</a></li>
+                                    <li><a href="msc-cs.html">MSc CS</a></li>
+                                    <li><a href="msc-it.html">MSc IT</a></li>
+                                    <li><a href="msw.html">MSW</a></li>
+                                </ul>
+                            </li>
+                            <li class="dropdown-submenu">
+                                <a href="courses.html#school">10th & 12th <i class="bi bi-chevron-right"></i></a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="10.html">10th</a></li>
+                                    <li><a href="12.html">12th</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li><a href="universities.html">Universities</a></li>
+                    <li><a href="blog.html">Blogs</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <i class="mobile-nav-toggle bi bi-list"></i>
+            </nav>
+
+            <a class="btn-getstarted" href="courses.html">Get Started</a>
+        </div>
+    </header>
+
+    <main class="main">
+        <!-- Unique Hero Section -->
+        <section class="ba-hero">
+            <div class="container" style="position: relative; z-index: 2;">
+                <div class="row align-items-center">
+                    <div class="col-lg-8 mx-auto text-center">
+                        <div class="floating-badge">
+                            <span
+                                style="color: white; font-weight: 600; display: flex; align-items: center; gap: 10px;">
+                                <i class="bi bi-star-fill" style="color: #fbbf24;"></i>
+                                UGC Approved Programs
+                                <i class="bi bi-star-fill" style="color: #fbbf24;"></i>
+                            </span>
+                        </div>
+
+                        <h1
+                            style="font-size: 72px; font-weight: 900; color: white; margin-bottom: 30px; line-height: 1.1; text-shadow: 0 10px 30px rgba(0,0,0,0.3);">
+                            MBA in Marketing
+                            <span
+                                style="display: block; background: linear-gradient(135deg, #fbbf24 0%, #ec4899 50%, #f97316 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; filter: drop-shadow(0 0 30px rgba(236, 72, 153, 0.5));">
+                                Shape Brands, Drive Growth
+                            </span>
+                        </h1>
+
+                        <p
+                            style="font-size: 24px; color: rgba(255, 255, 255, 0.95); margin-bottom: 50px; font-weight: 500; line-height: 1.6;">
+                            Master brand strategy, digital marketing, consumer behavior, market research, and sales
+                            leadership. Build expertise in creating compelling campaigns and driving business growth
+                            through strategic marketing.
+                        </p>
+
+                        <div class="d-flex gap-4 justify-content-center flex-wrap">
+                            <a href="contact.html" class="btn"
+                                style="background: linear-gradient(135deg, #ec4899, #f97316); color: white; padding: 18px 50px; font-size: 18px; font-weight: 700; border-radius: 50px; border: none; box-shadow: 0 15px 40px rgba(236, 72, 153, 0.4); transition: all 0.3s ease;">
+                                <i class="bi bi-rocket-takeoff-fill me-2"></i>
+                                Start Your Journey
+                            </a>
+                            <a href="#benefits" class="btn"
+                                style="background: rgba(255, 255, 255, 0.15); backdrop-filter: blur(10px); color: white; padding: 18px 50px; font-size: 18px; font-weight: 700; border-radius: 50px; border: 2px solid rgba(255, 255, 255, 0.3); transition: all 0.3s ease;">
+                                <i class="bi bi-play-circle-fill me-2"></i>
+                                Explore Programs
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Floating Stats - Full Width Grid -->
+                <div style="display: flex; flex-wrap: wrap; gap: 15px; margin-top: 50px; justify-content: center;">
+                    <div style="flex: 0 0 calc(25% - 12px); min-width: 200px;">
+                        <div
+                            style="background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 20px; padding: 30px; text-align: center;">
+                            <h3 style="font-size: 48px; font-weight: 900; color: #fbbf24; margin: 0; line-height: 1;">
+                                1232+</h3>
+                            <p style="color: white; margin: 10px 0 0 0; font-weight: 600; font-size: 16px;">Marketing
+                                Professionals</p>
+                        </div>
+                    </div>
+                    <div style="flex: 0 0 calc(25% - 12px); min-width: 200px;">
+                        <div
+                            style="background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 20px; padding: 30px; text-align: center;">
+                            <h3 style="font-size: 48px; font-weight: 900; color: #fbbf24; margin: 0; line-height: 1;">
+                                50+</h3>
+                            <p style="color: white; margin: 10px 0 0 0; font-weight: 600; font-size: 16px;">Partner
+                                Universities</p>
+                        </div>
+                    </div>
+                    <div style="flex: 0 0 calc(25% - 12px); min-width: 200px;">
+                        <div
+                            style="background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 20px; padding: 30px; text-align: center;">
+                            <h3 style="font-size: 48px; font-weight: 900; color: #fbbf24; margin: 0; line-height: 1;">
+                                100%</h3>
+                            <p style="color: white; margin: 10px 0 0 0; font-weight: 600; font-size: 16px;">Flexible
+                                Learning</p>
+                        </div>
+                    </div>
+                    <div style="flex: 0 0 calc(25% - 12px); min-width: 200px;">
+                        <div
+                            style="background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 20px; padding: 30px; text-align: center;">
+                            <h3 style="font-size: 48px; font-weight: 900; color: #fbbf24; margin: 0; line-height: 1;">
+                                24/7</h3>
+                            <p style="color: white; margin: 10px 0 0 0; font-weight: 600; font-size: 16px;">Marketing
+                                Resources</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section><!-- /Hero Section -->
+
+        <section class="bestonline">
+            <div class="section-header" style="color:white;">
+                Masters in Business Marketing - Shape Your Future with Strategic Marketing Excellence
+            </div>
+            <p>
+                A Masters in Business Marketing is a powerful step for professionals and graduates aiming to gain a
+                competitive edge in today's fast-evolving business landscape. Designed to blend traditional marketing
+                fundamentals with digital-age strategies, this program prepares you for leadership roles in brand
+                management, sales, market research, and strategic planning. Flexible online learning options make it
+                possible to pursue this advanced degree without compromising your job or other commitments. With
+                expert-led courses, hands-on projects, and real-time case studies, the curriculum is tailored to meet
+                current industry standards. Top universities and business schools now offer fully online or distance
+                learning formats for a Master's in Business Marketing, helping you achieve academic and career
+                growth—anytime, anywhere.
+            </p>
+            <a href="#">Learn More</a>
+        </section>
+
+        <!-- Key Features Grid -->
+        <div class="keyfeatures">
+            <h2>Key Features of the Best Marketing MBA Programs</h2>
+            <div style="display: flex; flex-wrap: wrap; gap: 15px; justify-content: center; margin-top: 30px;">
+                <div
+                    style="flex: 0 0 calc(25% - 12px); min-width: 200px; background: linear-gradient(135deg, #ec4899 0%, #f97316 100%); color: white; padding: 20px; border-radius: 15px; text-align: center; font-weight: 600; box-shadow: 0 10px 30px rgba(236, 72, 153, 0.3);">
+                    Brand Strategy & Management
+                </div>
+                <div
+                    style="flex: 0 0 calc(25% - 12px); min-width: 200px; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color: white; padding: 20px; border-radius: 15px; text-align: center; font-weight: 600; box-shadow: 0 10px 30px rgba(240, 147, 251, 0.3);">
+                    Digital Marketing Mastery
+                </div>
+                <div
+                    style="flex: 0 0 calc(25% - 12px); min-width: 200px; background: linear-gradient(135deg, #fbbf24 0%, #f97316 100%); color: white; padding: 20px; border-radius: 15px; text-align: center; font-weight: 600; box-shadow: 0 10px 30px rgba(251, 191, 36, 0.3);">
+                    Consumer Behavior Analysis
+                </div>
+                <div
+                    style="flex: 0 0 calc(25% - 12px); min-width: 200px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 20px; border-radius: 15px; text-align: center; font-weight: 600; box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);">
+                    Market Research & Analytics
+                </div>
+                <div
+                    style="flex: 0 0 calc(25% - 12px); min-width: 200px; background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); color: white; padding: 20px; border-radius: 15px; text-align: center; font-weight: 600; box-shadow: 0 10px 30px rgba(67, 233, 123, 0.3);">
+                    Sales & Customer Relations
+                </div>
+                <div
+                    style="flex: 0 0 calc(25% - 12px); min-width: 200px; background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); color: white; padding: 20px; border-radius: 15px; text-align: center; font-weight: 600; box-shadow: 0 10px 30px rgba(79, 172, 254, 0.3);">
+                    Flexible Online Learning
+                </div>
+            </div>
+        </div>
+
+        <!-- Why Choose Grid -->
+        <section class="opt">
+            <div class="section-header">
+                Why Choose an MBA in Marketing Management?
+            </div>
+            <div
+                style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; padding: 40px 20px; margin: 0 auto;">
+                <div
+                    style="flex: 0 0 calc(33.333% - 14px); min-width: 280px; background: white; padding: 30px; border-radius: 15px; box-shadow: 0 10px 40px rgba(0,0,0,0.1);">
+                    <h3 style="color: #ec4899; margin-bottom: 15px;">Flexibility and Convenience</h3>
+                    <p>An MBA in Marketing Management is available through online and distance learning modes, allowing
+                        professionals to continue working while upgrading their qualifications with self-paced learning.
+                    </p>
+                </div>
+                <div
+                    style="flex: 0 0 calc(33.333% - 14px); min-width: 280px; background: white; padding: 30px; border-radius: 15px; box-shadow: 0 10px 40px rgba(0,0,0,0.1);">
+                    <h3 style="color: #ec4899; margin-bottom: 15px;">Cost-Effective Education</h3>
+                    <p>Compared to full-time programs, online MBA options in marketing management are affordable without
+                        compromising educational standards—perfect for quality-seeking professionals.</p>
+                </div>
+                <div
+                    style="flex: 0 0 calc(33.333% - 14px); min-width: 280px; background: white; padding: 30px; border-radius: 15px; box-shadow: 0 10px 40px rgba(0,0,0,0.1);">
+                    <h3 style="color: #ec4899; margin-bottom: 15px;">Focused Marketing Specializations</h3>
+                    <p>The program covers essential marketing areas such as digital marketing, consumer behavior, brand
+                        strategy, market analytics, and sales management tailored to career goals.</p>
+                </div>
+                <div
+                    style="flex: 0 0 calc(33.333% - 14px); min-width: 280px; background: white; padding: 30px; border-radius: 15px; box-shadow: 0 10px 40px rgba(0,0,0,0.1);">
+                    <h3 style="color: #ec4899; margin-bottom: 15px;">Accredited and Recognized Degrees</h3>
+                    <p>Top Indian and international institutions offer MBA in Marketing Management programs that are
+                        UGC-approved and widely recognized by employers across sectors.</p>
+                </div>
+                <div
+                    style="flex: 0 0 calc(33.333% - 14px); min-width: 280px; background: white; padding: 30px; border-radius: 15px; box-shadow: 0 10px 40px rgba(0,0,0,0.1);">
+                    <h3 style="color: #ec4899; margin-bottom: 15px;">Advanced Learning Tools</h3>
+                    <p>Benefit from virtual classrooms, live lectures, recorded sessions, and case-study-based
+                        assessments that ensure interactive and practical learning experiences.</p>
+                </div>
+                <div
+                    style="flex: 0 0 calc(33.333% - 14px); min-width: 280px; background: white; padding: 30px; border-radius: 15px; box-shadow: 0 10px 40px rgba(0,0,0,0.1);">
+                    <h3 style="color: #ec4899; margin-bottom: 15px;">Career Growth and Opportunities</h3>
+                    <p>Graduates are well-equipped to pursue leadership roles in brand management, digital strategy,
+                        advertising, market research, and global marketing roles.</p>
+                </div>
+            </div>
+        </section>
+
+        <!--Hero1 Section -->
+        <section id="hero1" class="hero1 section dark-background">
+            <div class="container">
+                <h2 data-aos="zoom-in" data-aos-delay="1000">Exploring an Online Masters Degree in Marketing</h2>
+                <p data-aos="zoom-in" data-aos-delay="600">An online masters degree in marketing is a specialized
+                    program designed to equip learners with advanced marketing skills through flexible, remote learning.
+                    It combines theoretical knowledge with real-world applications, using digital tools, virtual
+                    classrooms, and interactive modules. This format allows students to balance education with work or
+                    personal commitments, making it a top choice for aspiring marketers and working professionals alike.
+                    Through hands-on campaigns, case studies, and industry collaborations, learners develop the
+                    strategic thinking and creative skills needed to become effective marketing leaders who can drive
+                    brand growth and customer engagement.</p>
+            </div>
+        </section><!-- /Hero1 Section -->
+
+        <!-- Advantages -->
+        <section class="advantages" id="distance-mba">
+            <div class="section-header">
+                Advantages of an MBA in Marketing Management
+            </div>
+            <div
+                style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; max-width: 1200px; margin: 40px auto;">
+                <div
+                    style="flex: 0 0 calc(33.333% - 14px); min-width: 250px; text-align: center; background: linear-gradient(135deg, #ec4899 0%, #f97316 100%); color: white; padding: 30px 20px; border-radius: 15px; box-shadow: 0 10px 30px rgba(236, 72, 153, 0.3);">
+                    <span style="font-size: 48px;">💰</span>
+                    <h3 style="margin-top: 15px;">Cost-Effective Education</h3>
+                    <p>Affordable programs that deliver quality marketing education without the high cost of traditional
+                        full-time MBAs.</p>
+                </div>
+                <div
+                    style="flex: 0 0 calc(33.333% - 14px); min-width: 250px; text-align: center; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color: white; padding: 30px 20px; border-radius: 15px; box-shadow: 0 10px 30px rgba(240, 147, 251, 0.3);">
+                    <span style="font-size: 48px;">🌍</span>
+                    <h3 style="margin-top: 15px;">Globally Relevant Curriculum</h3>
+                    <p>Learn international marketing strategies, cross-cultural brand management, and global market
+                        trends from anywhere.</p>
+                </div>
+                <div
+                    style="flex: 0 0 calc(33.333% - 14px); min-width: 250px; text-align: center; background: linear-gradient(135deg, #fbbf24 0%, #f97316 100%); color: white; padding: 30px 20px; border-radius: 15px; box-shadow: 0 10px 30px rgba(251, 191, 36, 0.3);">
+                    <span style="font-size: 48px;">🎓</span>
+                    <h3 style="margin-top: 15px;">Specializations in Core Marketing Areas</h3>
+                    <p>Focus on digital marketing, brand strategy, consumer insights, market research, and sales
+                        leadership.</p>
+                </div>
+                <div
+                    style="flex: 0 0 calc(33.333% - 14px); min-width: 250px; text-align: center; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 30px 20px; border-radius: 15px; box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);">
+                    <span style="font-size: 48px;">🚀</span>
+                    <h3 style="margin-top: 15px;">Career Growth Opportunities</h3>
+                    <p>Access leadership roles in brand management, marketing strategy, advertising, and digital
+                        marketing across industries.</p>
+                </div>
+                <div
+                    style="flex: 0 0 calc(33.333% - 14px); min-width: 250px; text-align: center; background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); color: white; padding: 30px 20px; border-radius: 15px; box-shadow: 0 10px 30px rgba(67, 233, 123, 0.3);">
+                    <span style="font-size: 48px;">⏰</span>
+                    <h3 style="margin-top: 15px;">Flexible Learning Options</h3>
+                    <p>Learn at your own pace with weekend classes, recorded sessions, and self-paced modules that fit
+                        your schedule.</p>
+                </div>
+                <div
+                    style="flex: 0 0 calc(33.333% - 14px); min-width: 250px; text-align: center; background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); color: white; padding: 30px 20px; border-radius: 15px; box-shadow: 0 10px 30px rgba(79, 172, 254, 0.3);">
+                    <span style="font-size: 48px;">💻</span>
+                    <h3 style="margin-top: 15px;">Interactive Learning Tools</h3>
+                    <p>Engage with virtual classrooms, live case studies, marketing simulations, and real-world campaign
+                        projects.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer" class="footer position-relative light-background">
+        <div class="container footer-top">
+            <div class="row gy-4">
+                <div class="col-lg-4 col-md-6 footer-about">
+                    <a href="index.html" class="logo d-flex align-items-center">
+                        <span class="sitename">Mentor</span>
+                    </a>
+                    <div class="footer-contact pt-3">
+                        <p>A108 Adam Street</p>
+                        <p>New York, NY 535022</p>
+                        <p class="mt-3"><strong>Phone:</strong> <span>+1 5589 55488 55</span></p>
+                        <p><strong>Email:</strong> <span>contact@distanceeducationhub.in</span></p>
+                    </div>
+                    <div class="social-links d-flex mt-4">
+                        <a href=""><i class="bi bi-twitter-x"></i></a>
+                        <a href=""><i class="bi bi-facebook"></i></a>
+                        <a href=""><i class="bi bi-instagram"></i></a>
+                        <a href=""><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-3 footer-links">
+                    <h4>Useful Links</h4>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Terms of service</a></li>
+                        <li><a href="#">Privacy policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-md-3 footer-links">
+                    <h4>Our Services</h4>
+                    <ul>
+                        <li><a href="#">Web Design</a></li>
+                        <li><a href="#">Web Development</a></li>
+                        <li><a href="#">Product Management</a></li>
+                        <li><a href="#">Marketing</a></li>
+                        <li><a href="#">Graphic Design</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-4 col-md-12 footer-newsletter">
+                    <h4>Our Newsletter</h4>
+                    <p>Subscribe to our newsletter and receive the latest news about our products and services!</p>
+                    <form action="forms/newsletter.php" method="post" class="php-email-form">
+                        <div class="newsletter-form"><input type="email" name="email"><input type="submit"
+                                value="Subscribe"></div>
+                        <div class="loading">Loading</div>
+                        <div class="error-message"></div>
+                        <div class="sent-message">Your subscription request has been sent. Thank you!</div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="container copyright text-center mt-4">
+            <p>© <span>Copyright</span> <strong class="px-1 sitename">Mentor</strong> <span>All Rights
+                    Reserved</span></p>
+            <div class="credits">
+                Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll Top -->
+    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+            class="bi bi-arrow-up-short"></i></a>
+
+    <!-- Preloader -->
+    <div id="preloader"></div>
+
+    <!-- Vendor JS Files -->
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/php-email-form/validate.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+    <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+    <!-- Main JS File -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
+
+

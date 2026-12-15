@@ -1,0 +1,10 @@
+{
+  "description": "Showcase stunning kitchen interior designs with high-resolution images and a stylish layout, tailored for homeowners and design enthusiasts.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

@@ -1,0 +1,42 @@
+plugins = []
+functionsDirectory = "C:\\Users\\sagar\\OneDrive\\Desktop\\panditjii\\netlify\\functions"
+functionsDirectoryOrigin = "config-v1"
+headers = []
+
+[functions]
+
+[functions."*"]
+
+[build]
+publish = "C:\\Users\\sagar\\OneDrive\\Desktop\\panditjii\\.next"
+publishOrigin = "config"
+commandOrigin = "config"
+base = "C:\\Users\\sagar\\OneDrive\\Desktop\\panditjii"
+command = "npm run build"
+functions = "C:\\Users\\sagar\\OneDrive\\Desktop\\panditjii\\netlify\\functions"
+
+[build.environment]
+
+[build.processing]
+
+[build.processing.css]
+
+[build.processing.html]
+
+[build.processing.images]
+
+[build.processing.js]
+
+[build.services]
+
+[[redirects]]
+from = "/*"
+to = "/index.html"
+status = 200.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]

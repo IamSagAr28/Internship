@@ -1,0 +1,10 @@
+{
+  "description": "Provides a user-friendly platform for families to explore, select, and request personalized senior home-care services with trusted local providers.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

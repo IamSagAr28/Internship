@@ -1,0 +1,145 @@
+﻿
+> panditji-portdolio@0.1.0 build
+> next build
+
+Γû▓ Next.js 16.1.6 (Turbopack)
+
+  Creating an optimized production build ...
+node.exe : Turbopack build 
+encountered 1 warnings:
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" "C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~
+    + CategoryInfo          : NotS 
+   pecified: (Turbopack build enc  
+  ountered 1 warnings::String) [   
+ ], RemoteException
+    + FullyQualifiedErrorId : Nati 
+   veCommandError
+ 
+./app/assets/images/ayushchary-guru
+ji-nashik-trimbkeshwar.avif
+AVIF image not supported
+This version of Turbopack does not 
+support AVIF images, will emit 
+without optimization or encoding
+
+Import trace:
+  Server Component:
+    ./app/assets/images/ayushchary-
+guruji-nashik-trimbkeshwar.avif
+    ./components/contact/ConnectSec
+tion.tsx
+    ./components/contact/ContactCon
+tent.tsx
+    ./app/contact/page.tsx
+
+
+Γ£ô Compiled successfully in 6.5s
+  Running TypeScript ...
+Failed to compile.
+
+./lib/translations.ts:170:5
+Type error: Type '{ en: string; 
+hi: string; mr: string; gu: 
+string; }' is missing the 
+following properties from type 
+'Record<LangCode, string>': bn, 
+ta, te, kn, and 2 more.
+
+[0m [90m 168 |[39m 
+[36mexport[39m [36mconst[39m [
+33mPUJA_TRANSLATIONS[39m[33m:[39
+m [33mRecord[39m[33m<[39m[33ms
+tring[39m[33m,[39m [33mRecord[
+39m[33m<[39m[33mLangCode[39m[3
+3m,[39m string[33m>>[39m 
+[33m=[39m {
+ [90m 169 |[39m
+[31m[1m>[22m[39m[90m 170 
+|[39m     [32m"kalsarp-dosh-puja-
+trimbakeshwar"[39m[33m:[39m {
+ [90m     |[39m     
+[31m[1m^[22m[39m
+ [90m 171 |[39m         
+en[33m:[39m [32m"Kalsarp Dosh 
+is formed when all 7 planets are 
+positioned between Rahu and Ketu 
+in one's Kundali. This powerful 
+Nivaran Puja, exclusively 
+performed at Trimbakeshwar 
+Jyotirlinga, removes lifelong 
+obstacles and restores prosperity, 
+peace, and success. Our Pandit Ji 
+has performed 500+ Kalsarp Pujas 
+with strict Vedic Shastrokta 
+Vidhi."[39m[33m,[39m
+ [90m 172 |[39m         
+hi[33m:[39m [32m"αñòαñ╛αñ▓ 
+αñ╕αñ░αÑìαñ¬ αñªαÑïαñ╖ αññαñ¼ 
+αñ¼αñ¿αññαñ╛ αñ╣αÑê αñ£αñ¼ 
+αñòαñ┐αñ╕αÑÇ αñòαÑÇ 
+αñòαÑüαñéαñíαñ▓αÑÇ αñ«αÑçαñé 
+αñ╕αñ¡αÑÇ 7 αñùαÑìαñ░αñ╣ 
+αñ░αñ╛αñ╣αÑü αñöαñ░ αñòαÑçαññαÑü 
+αñòαÑç αñ¼αÑÇαñÜ αñ╕αÑìαñÑαñ┐αññ 
+αñ╣αÑïαññαÑç αñ╣αÑêαñéαÑñ αñ»αñ╣ 
+αñ╢αñòαÑìαññαñ┐αñ╢αñ╛αñ▓αÑÇ 
+αñ¿αñ┐αñ╡αñ╛αñ░αñú αñ¬αÑéαñ£αñ╛ 
+αñ╡αñ┐αñ╢αÑçαñ╖ αñ░αÑéαñ¬ αñ╕αÑç αñ
+ñαÑìαñ░αñ»αñ«αÑìαñ¼αñòαÑçαñ╢αÑìαñ╡α
+ñ░ αñ£αÑìαñ»αÑïαññαñ┐αñ░αÑìαñ▓αñ┐αñ
+éαñù αñ«αÑçαñé αñòαÑÇ αñ£αñ╛αññαÑÇ 
+αñ╣αÑê αñ£αÑï αñ£αÑÇαñ╡αñ¿ αñ¡αñ░ 
+αñòαÑÇ αñ¼αñ╛αñºαñ╛αñôαñé αñòαÑï 
+αñªαÑéαñ░ αñòαñ░αññαÑÇ αñ╣αÑê 
+αñöαñ░ αñ╕αñ«αÑâαñªαÑìαñºαñ┐, 
+αñ╢αñ╛αñéαññαñ┐ αñ╡ 
+αñ╕αñ½αñ▓αññαñ╛ αñòαÑï 
+αñ¬αÑüαñ¿αñâ αñ╕αÑìαñÑαñ╛αñ¬αñ┐αññ 
+αñòαñ░αññαÑÇ αñ╣αÑêαÑñ 
+αñ╣αñ«αñ╛αñ░αÑç αñ¬αñéαñíαñ┐αññ 
+αñ£αÑÇ αñ¿αÑç 
+αñ╢αñ╛αñ╕αÑìαññαÑìαñ░αÑïαñòαÑìαññ 
+αñ╡αñ┐αñºαñ┐ αñ╕αÑç 500 αñ╕αÑç 
+αñàαñºαñ┐αñò αñòαñ╛αñ▓ 
+αñ╕αñ░αÑìαñ¬ αñ¬αÑéαñ£αñ╛αñÅαñé 
+αñ╕αñéαñ¬αñ¿αÑìαñ¿ αñòαÑÇ 
+αñ╣αÑêαñéαÑñ"[39m[33m,[39m
+ [90m 173 |[39m         
+mr[33m:[39m [32m"αñòαñ╛αñ▓ 
+αñ╕αñ░αÑìαñ¬ αñªαÑïαñ╖ 
+αññαÑçαñ╡αÑìαñ╣αñ╛ αññαñ»αñ╛αñ░ 
+αñ╣αÑïαññαÑï αñ£αÑçαñ╡αÑìαñ╣αñ╛ 
+αñÅαñûαñ╛αñªαÑìαñ»αñ╛αñÜαÑìαñ»αñ╛ 
+αñòαÑüαñéαñíαñ▓αÑÇαññ αñ╕αñ░αÑìαñ╡ 
+7 αñùαÑìαñ░αñ╣ αñ░αñ╛αñ╣αÑé 
+αñåαñúαñ┐ αñòαÑçαññαÑéαñÜαÑìαñ»αñ╛ 
+αñ«αñºαÑìαñ»αÑç αñàαñ╕αññαñ╛αññ. 
+αñ╣αÑÇ αñ╢αñòαÑìαññαñ┐αñ╢αñ╛αñ▓αÑÇ 
+αñ¿αñ┐αñ╡αñ╛αñ░αñú αñ¬αÑéαñ£αñ╛ 
+αñ╡αñ┐αñ╢αÑçαñ╖αññαñâ αññαÑìαñ░αÑìα
+ñ»αñéαñ¼αñòαÑçαñ╢αÑìαñ╡αñ░ αñ£αÑìαñ
+»αÑïαññαñ┐αñ░αÑìαñ▓αñ┐αñéαñùαñ╛αñ╡α
+ñ░ αñòαÑçαñ▓αÑÇ αñ£αñ╛αññαÑç 
+αñ£αÑÇ αñåαñ»αÑüαñ╖αÑìαñ»αñ¡αñ░αñ╛α
+ññαÑÇαñ▓ αñàαñíαñÑαñ│αÑç αñªαÑéαñ░ 
+αñòαñ░αññαÑç αñåαñúαñ┐ 
+αñ╕αñ«αÑâαñªαÑìαñºαÑÇ, 
+αñ╢αñ╛αñéαññαÑÇ αñ╡ αñ»αñ╢ 
+αñ¬αÑüαñ¿αÑìαñ╣αñ╛ 
+αñ¬αÑìαñ░αñªαñ╛αñ¿ αñòαñ░αññαÑç. 
+αñåαñ«αñÜαÑìαñ»αñ╛ αñ¬αñéαñíαñ┐αññ 
+αñ£αÑÇαñéαñ¿αÑÇ 
+αñ╢αñ╛αñ╕αÑìαññαÑìαñ░αÑïαñòαÑìαññ 
+αñ╡αñ┐αñºαÑÇαñ¿αÑç 500 αñ╣αÑéαñ¿ 
+αñàαñºαñ┐αñò αñòαñ╛αñ▓ 
+αñ╕αñ░αÑìαñ¬ αñ¬αÑéαñ£αñ╛ 
+αñòαÑçαñ▓αÑìαñ»αñ╛ 
+αñåαñ╣αÑçαññ."[39m[33m,[39m[0m
+Next.js build worker exited with 
+code: 1 and signal: null

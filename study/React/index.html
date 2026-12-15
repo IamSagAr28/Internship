@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>React Interview Handbook — The Ultimate Revision Guide</title>
+  <meta name="description" content="Master React.js concepts, hooks, rendering, state management, and performance for your frontend engineering interviews with this fast-paced revision guide.">
+  <meta name="keywords" content="React, React.js, Interview Questions, React Revision, React Hooks, Redux, Virtual DOM, Frontend Interview">
+  <meta name="author" content="Antigravity pairs with Sagar">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- App Header -->
+  <header class="app-header" id="app-header">
+    <div class="header-left">
+      <div class="logo">
+        <span class="logo-icon">⚛️</span>
+        <div class="logo-text">
+          <h1>React Interview Handbook</h1>
+          <span class="logo-tagline">Ultimate Revision Guide</span>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Search Bar -->
+    <div class="search-wrapper">
+      <span class="search-icon">🔍</span>
+      <input type="text" id="search-input" placeholder="Search concepts, hooks, traps... (e.g. useEffect)" autocomplete="off">
+      <div class="search-results" id="search-results"></div>
+    </div>
+    
+    <!-- Header Actions -->
+    <div class="header-right">
+      <button class="nav-btn" id="btn-theme-toggle" title="Toggle Light/Dark Theme">
+        🌓 Theme
+      </button>
+      <button class="nav-btn" id="btn-quick-revision" title="Start a 30-minute high-intensity revision session">
+        ⏱️ 30-Min Session
+      </button>
+      <button class="nav-btn" id="btn-mock-quiz" title="Take a practice interview quiz">
+        📝 Mock Quiz
+      </button>
+      <button class="nav-btn" id="btn-traps" title="Study common React interview traps">
+        ⚠️ Traps Explorer
+      </button>
+    </div>
+  </header>
+
+  <!-- Sticky Revision Bar -->
+  <div class="revision-bar hidden" id="revision-bar">
+    <div class="revision-bar-content">
+      <div class="timer-section">
+        <span class="timer-label">Session Timer:</span>
+        <span class="timer-clock" id="session-clock">30:00</span>
+      </div>
+      <div class="active-revision-chapter">
+        <span class="revision-tag" id="revision-active-tag">Basics</span>
+        <span class="revision-target" id="revision-target-name">React Fundamentals</span>
+        <span class="revision-time-remaining" id="revision-time-remaining">(5m left)</span>
+      </div>
+      <div class="revision-progress-bar-wrapper">
+        <div class="revision-progress-bar" id="revision-progress-bar"></div>
+      </div>
+      <div class="revision-controls">
+        <button class="rev-control-btn" id="btn-prev-rev">← Prev</button>
+        <button class="rev-control-btn" id="btn-next-rev">Next →</button>
+        <button class="rev-control-btn danger" id="btn-stop-rev">Exit Session</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Container -->
+  <main class="main-layout" id="main-layout">
+    
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <h2>📚 Chapters</h2>
+        <button class="btn-reset-progress" id="btn-reset-progress" title="Reset all progress checkboxes">Reset Progress</button>
+      </div>
+      <nav class="sidebar-nav" id="sidebar-nav">
+        <!-- Rendered dynamically by app.js -->
+      </nav>
+    </aside>
+
+    <!-- Main Content Display -->
+    <section class="content-viewport" id="content-viewport">
+      
+      <!-- Dashboard / Welcome Screen -->
+      <div class="dashboard-screen" id="dashboard-screen">
+        <div class="welcome-card">
+          <h2>🚀 Ready to Ace Your React Interview?</h2>
+          <p class="welcome-text">This handbook is designed as a **React Interview Handbook**, compiling the core concepts, visual flow charts, analogies, and code samples into a super-scannable format. Perfect for a quick, high-intensity revision 1 hour before an interview.</p>
+          
+          <div class="welcome-features">
+            <div class="feature-item">
+              <span class="feature-icon">⏱️</span>
+              <div>
+                <h3>30-Minute Revision Mode</h3>
+                <p>An interactive guided session that allocates specific time blocks to each chapter, keeping you on track.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">📝</span>
+              <div>
+                <h3>Mock Interview Quizzes</h3>
+                <p>Test your knowledge with chapter-specific and global multiple choice questions with detailed explanation logs.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">📊</span>
+              <div>
+                <h3>Interactive Flow Diagrams</h3>
+                <p>Trace the React lifecycle, Redux state, JWT flow, and rendering sequence step-by-step.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">⚠️</span>
+              <div>
+                <h3>Traps & Tricks Deck</h3>
+                <p>Familiarize yourself with tricky questions like direct state mutation, index as keys, and memoization overheads.</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="action-buttons-group">
+            <button class="primary-action-btn" id="start-learning-btn">Start Reading Notes</button>
+            <button class="secondary-action-btn" id="start-session-btn">Launch 30-Min Revision</button>
+          </div>
+        </div>
+
+        <!-- Quick Progress Overview -->
+        <div class="progress-overview-card">
+          <h3>Your Revision Progress</h3>
+          <div class="progress-radial-wrapper">
+            <div class="progress-bar-linear">
+              <div class="progress-fill" id="overall-progress-fill" style="width: 0%;"></div>
+            </div>
+            <span class="progress-text" id="overall-progress-text">0% Completed (0 of 17 chapters read)</span>
+          </div>
+          <p class="progress-tip">Check off the boxes in the sidebar navigation as you read through each chapter to track your completion!</p>
+        </div>
+      </div>
+
+      <!-- Notes View Screen -->
+      <div class="notes-screen hidden" id="notes-screen">
+        <div class="notes-header-wrapper">
+          <div class="notes-title-box">
+            <span class="notes-time-badge" id="active-chapter-time">5 min</span>
+            <h2 id="active-chapter-title">React Fundamentals</h2>
+          </div>
+          <label class="read-progress-label">
+            <input type="checkbox" id="chk-mark-read"> Mark Chapter as Read
+          </label>
+        </div>
+        <p class="notes-chapter-desc" id="active-chapter-desc">Understand the virtual DOM, diffing algorithm, and basic React principles.</p>
+        
+        <!-- Rendered Sections -->
+        <div class="notes-content-body" id="notes-content-body">
+          <!-- Populated dynamically by app.js -->
+        </div>
+
+        <!-- Chapter Nav Buttons -->
+        <div class="chapter-navigation-footer">
+          <button class="footer-nav-btn" id="btn-prev-chapter">← Previous Chapter</button>
+          <button class="footer-nav-btn" id="btn-next-chapter">Next Chapter →</button>
+        </div>
+      </div>
+
+      <!-- Global Quiz Screen -->
+      <div class="quiz-screen hidden" id="quiz-screen">
+        <div class="quiz-header">
+          <h2>📝 React Mock Interview Simulator</h2>
+          <p>Test your knowledge with randomly drawn questions across all React topics.</p>
+        </div>
+        <div class="quiz-container-card">
+          <div class="quiz-question-box">
+            <span class="quiz-progress-badge" id="quiz-progress">Question 1 of 5</span>
+            <h3 class="quiz-question-text" id="quiz-question-text">What is a Virtual DOM?</h3>
+            <div class="quiz-options-list" id="quiz-options-list">
+              <!-- Rendered options dynamically -->
+            </div>
+            <div class="quiz-feedback-box hidden" id="quiz-feedback-box">
+              <span class="feedback-indicator">Correct!</span>
+              <p class="feedback-explanation">Explanation goes here.</p>
+            </div>
+          </div>
+          <div class="quiz-footer-actions">
+            <button class="quiz-control-btn" id="btn-submit-answer">Submit Answer</button>
+            <button class="quiz-control-btn hidden" id="btn-next-question">Next Question →</button>
+          </div>
+        </div>
+        
+        <!-- Quiz Results screen -->
+        <div class="quiz-results-card hidden" id="quiz-results-card">
+          <h3>Quiz Completed! 🎉</h3>
+          <p class="results-score" id="results-score">You scored 4 / 5</p>
+          <p class="results-evaluation" id="results-evaluation">Great job! You have a solid grasp of React fundamentals.</p>
+          <div class="quiz-results-actions">
+            <button class="primary-action-btn" id="btn-restart-quiz">Retry Quiz</button>
+            <button class="secondary-action-btn" id="btn-quiz-back-home">Back to Dashboard</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Traps View Screen -->
+      <div class="traps-screen hidden" id="traps-screen">
+        <div class="traps-header">
+          <h2>⚠️ React Interview Traps & Trick Questions</h2>
+          <p>Interviewers love to test you with subtle React traps. Study these flashcards to make sure you don't get caught!</p>
+        </div>
+        <div class="traps-grid" id="traps-grid">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- Scripts -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

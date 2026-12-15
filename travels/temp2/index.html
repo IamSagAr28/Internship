@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Nest Holidays - Creating Unforgettable Travel Memories</title>
+    <meta name="description"
+        content="World Nest Holidays offers the best domestic and international tour packages. Experience luxury travel with our expertly crafted honeymoon, family, and group tour packages.">
+    <link rel="stylesheet" href="styles.css?v=2">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        /* HOMEPAGE ONLY - Force header transparency */
+        #header,
+        .header,
+        header.header,
+        header#header {
+            background: transparent !important;
+            background-color: transparent !important;
+            backdrop-filter: none !important;
+        }
+
+        #header.scrolled,
+        .header.scrolled,
+        header.header.scrolled,
+        header#header.scrolled {
+            background: rgba(255, 255, 255, 1) !important;
+            background-color: rgba(255, 255, 255, 1) !important;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1) !important;
+        }
+
+        .navbar {
+            background: transparent !important;
+            background-color: transparent !important;
+        }
+
+        /* Make hero slider start at the very top - visible behind header */
+        body {
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+
+        .hero-slider {
+            margin-top: 0 !important;
+            padding-top: 0 !important;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- WhatsApp Chat Button -->
+    <a href="https://wa.me/919876543210?text=Hello,%20I%20would%20like%20to%20inquire%20about%20tour%20packages"
+        class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Call Button -->
+    <a href="tel:+919876543210" class="call-float" aria-label="Call Now">
+        <i class="fas fa-phone"></i>
+    </a>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <div class="container nav-container">
+                <div class="logo">
+                    <i class="fas fa-globe-americas"></i>
+                    <span>World Nest Holidays</span>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li><a href="packages.html" class="nav-link">Tour Packages</a></li>
+                    <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li><a href="booking.html" class="nav-link">Book Now</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Slider Section -->
+    <section class="hero-slider">
+        <div class="slider-container">
+            <div class="slide active"
+                style="background: url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1920') center/cover;">
+                <div class="slide-content">
+                    <h1 class="slide-title">Discover Your Dream Destination</h1>
+                    <p class="slide-text">Experience the world with our expertly crafted tour packages</p>
+                    <a href="packages.html" class="btn btn-primary">Explore Tours</a>
+                </div>
+            </div>
+            <div class="slide"
+                style="background: url('https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1920') center/cover;">
+                <div class="slide-content">
+                    <h1 class="slide-title">Your Journey Begins Here</h1>
+                    <p class="slide-text">Creating unforgettable memories across the globe</p>
+                    <a href="booking.html" class="btn btn-primary">Book Now</a>
+                </div>
+            </div>
+            <div class="slide"
+                style="background: url('https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=1920') center/cover;">
+                <div class="slide-content">
+                    <h1 class="slide-title">Adventure Awaits</h1>
+                    <p class="slide-text">Luxury travel experiences tailored just for you</p>
+                    <a href="contact.html" class="btn btn-primary">Contact Us</a>
+                </div>
+            </div>
+        </div>
+        <button class="slider-btn prev" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+        <button class="slider-btn next" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+        <div class="slider-dots" id="sliderDots"></div>
+    </section>
+
+    <!-- Company Introduction -->
+    <section class="intro-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Welcome to World Nest Holidays</span>
+                <h2 class="section-title">Your Trusted Travel Partner</h2>
+                <p class="section-subtitle">We turn your travel dreams into reality with our exceptional service and
+                    unforgettable experiences</p>
+            </div>
+            <div class="intro-content">
+                <div class="intro-image">
+                    <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800"
+                        alt="Travel Experience">
+                    <div class="intro-badge">
+                        <i class="fas fa-award"></i>
+                        <div>
+                            <strong>10+ Years</strong>
+                            <span>Excellence</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="intro-text">
+                    <h3>Creating Memories That Last Forever</h3>
+                    <p>World Nest Holidays is your premier destination for both domestic and international travel
+                        experiences. With years of expertise in the travel industry, we specialize in crafting
+                        personalized tour packages that cater to every traveler's unique desires.</p>
+                    <p>From romantic honeymoon escapes to adventurous family vacations and exciting group tours, we
+                        handle every detail with precision and care. Our commitment to excellence ensures that your
+                        journey is not just a trip, but a collection of cherished memories.</p>
+                    <div class="intro-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Expert Travel Planners</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Best Price Guarantee</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>24/7 Customer Support</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Customizable Packages</span>
+                        </div>
+                    </div>
+                    <a href="about.html" class="btn btn-secondary">Learn More About Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Packages -->
+    <section class="packages-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Best Deals</span>
+                <h2 class="section-title">Popular Tour Packages</h2>
+                <p class="section-subtitle">Handpicked destinations for your next adventure</p>
+            </div>
+            <div class="packages-grid">
+                <div class="package-card">
+                    <div class="package-image">
+                        <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=600"
+                            alt="Goa Beach Package">
+                        <div class="package-badge">Popular</div>
+                        <div class="package-category">Domestic</div>
+                    </div>
+                    <div class="package-content">
+                        <h3>Goa Beach Paradise</h3>
+                        <div class="package-meta">
+                            <span><i class="far fa-clock"></i> 5 Days / 4 Nights</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Goa, India</span>
+                        </div>
+                        <p>Experience the vibrant beaches, nightlife, and Portuguese heritage of Goa</p>
+                        <div class="package-footer">
+                            <div class="package-price">
+                                <span class="price-label">Starting from</span>
+                                <span class="price">₹15,999</span>
+                            </div>
+                            <a href="packages.html" class="btn btn-outline">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="package-image">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600"
+                            alt="Manali Himachal">
+                        <div class="package-badge">Hot Deal</div>
+                        <div class="package-category">Domestic</div>
+                    </div>
+                    <div class="package-content">
+                        <h3>Manali Himalayan Escape</h3>
+                        <div class="package-meta">
+                            <span><i class="far fa-clock"></i> 6 Days / 5 Nights</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Manali, HP</span>
+                        </div>
+                        <p>Discover snow-capped mountains, ancient temples, and adventure sports</p>
+                        <div class="package-footer">
+                            <div class="package-price">
+                                <span class="price-label">Starting from</span>
+                                <span class="price">₹18,999</span>
+                            </div>
+                            <a href="packages.html" class="btn btn-outline">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="package-image">
+                        <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=600"
+                            alt="Dubai Package">
+                        <div class="package-badge">Luxury</div>
+                        <div class="package-category">International</div>
+                    </div>
+                    <div class="package-content">
+                        <h3>Dubai Luxury Experience</h3>
+                        <div class="package-meta">
+                            <span><i class="far fa-clock"></i> 7 Days / 6 Nights</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Dubai, UAE</span>
+                        </div>
+                        <p>Explore world-class attractions, luxury shopping, and desert safaris</p>
+                        <div class="package-footer">
+                            <div class="package-price">
+                                <span class="price-label">Starting from</span>
+                                <span class="price">₹49,999</span>
+                            </div>
+                            <a href="packages.html" class="btn btn-outline">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="package-image">
+                        <img src="https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?w=600"
+                            alt="Maldives Honeymoon">
+                        <div class="package-badge">Honeymoon</div>
+                        <div class="package-category">International</div>
+                    </div>
+                    <div class="package-content">
+                        <h3>Maldives Romantic Getaway</h3>
+                        <div class="package-meta">
+                            <span><i class="far fa-clock"></i> 5 Days / 4 Nights</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Maldives</span>
+                        </div>
+                        <p>Pristine beaches, overwater villas, and unforgettable romance</p>
+                        <div class="package-footer">
+                            <div class="package-price">
+                                <span class="price-label">Starting from</span>
+                                <span class="price">₹65,999</span>
+                            </div>
+                            <a href="packages.html" class="btn btn-outline">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center" style="margin-top: 3rem;">
+                <a href="packages.html" class="btn btn-primary btn-lg">View All Packages</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Advantages</span>
+                <h2 class="section-title">Why Choose World Nest Holidays</h2>
+                <p class="section-subtitle">We go above and beyond to make your travel experience exceptional</p>
+            </div>
+            <div class="why-choose-grid">
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Expert Guidance</h3>
+                    <p>Our experienced travel consultants provide personalized recommendations tailored to your
+                        preferences and budget</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-hand-holding-usd"></i>
+                    </div>
+                    <h3>Best Prices</h3>
+                    <p>We guarantee competitive pricing with no hidden costs. Get the best value for your money on every
+                        booking</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Round-the-clock customer service ensures you're never alone. We're here whenever you need
+                        assistance</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Safe & Secure</h3>
+                    <p>Your safety is our priority. We partner with trusted vendors and ensure all necessary safety
+                        measures</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-sliders-h"></i>
+                    </div>
+                    <h3>Customizable Tours</h3>
+                    <p>Every traveler is unique. We offer flexible itineraries that can be customized to match your
+                        interests</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Quality Assurance</h3>
+                    <p>Premium accommodations, reliable transport, and experienced guides ensure a hassle-free
+                        experience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Client Reviews</span>
+                <h2 class="section-title">What Our Travelers Say</h2>
+                <p class="section-subtitle">Real experiences from real travelers</p>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-card active">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Our Maldives honeymoon package was absolutely perfect! World Nest
+                        Holidays took care of every detail, from flights to the stunning overwater villa. It was truly a
+                        dream come true. Highly recommended!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-image">
+                            <img src="https://i.pravatar.cc/100?img=5" alt="Priya & Rahul">
+                        </div>
+                        <div class="author-info">
+                            <h4>Priya & Rahul Sharma</h4>
+                            <span>Maldives Honeymoon Package</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The Dubai tour was fantastic! Everything was well organized, and our
+                        guide was incredibly knowledgeable. The team at World Nest made sure we experienced the best of
+                        Dubai. Thank you for the memories!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-image">
+                            <img src="https://i.pravatar.cc/100?img=12" alt="Amit Patel">
+                        </div>
+                        <div class="author-info">
+                            <h4>Amit Patel</h4>
+                            <span>Dubai Family Package</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Our group trip to Goa was amazing! World Nest Holidays arranged
+                        everything perfectly - from comfortable accommodation to exciting activities. The prices were
+                        very reasonable too. Will definitely book again!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-image">
+                            <img src="https://i.pravatar.cc/100?img=31" alt="Sneha Verma">
+                        </div>
+                        <div class="author-info">
+                            <h4>Sneha Verma</h4>
+                            <span>Goa Group Tour</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-navigation">
+                <button class="testimonial-nav prev-testimonial" id="prevTestimonial"><i
+                        class="fas fa-chevron-left"></i></button>
+                <button class="testimonial-nav next-testimonial" id="nextTestimonial"><i
+                        class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Info -->
+    <section class="contact-info-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get in Touch</span>
+                <h2 class="section-title">Contact Information</h2>
+                <p class="section-subtitle">We're here to help plan your perfect journey</p>
+            </div>
+            <div class="contact-info-grid">
+                <div class="contact-info-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Office Address</h3>
+                    <p>123 Travel Street, Tourism Hub<br>Mumbai, Maharashtra 400001<br>India</p>
+                </div>
+                <div class="contact-info-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <h3>Phone Number</h3>
+                    <p><a href="tel:+919876543210">+91 98765 43210</a><br><a href="tel:+912212345678">+91 22 1234
+                            5678</a></p>
+                </div>
+                <div class="contact-info-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email Address</h3>
+                    <p><a href="mailto:info@worldnestholidays.com">info@worldnestholidays.com</a><br><a
+                            href="mailto:booking@worldnestholidays.com">booking@worldnestholidays.com</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-globe-americas"></i>
+                        <span>World Nest Holidays</span>
+                    </div>
+                    <p>Your trusted partner in creating unforgettable travel experiences. We craft journeys that
+                        inspire, delight, and create memories that last a lifetime.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer"
+                            aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"
+                            aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i
+                                class="fab fa-twitter"></i></a>
+                        <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i
+                                class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="packages.html">Tour Packages</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Tour Categories</h3>
+                    <ul>
+                        <li><a href="packages.html#domestic">Domestic Tours</a></li>
+                        <li><a href="packages.html#international">International Tours</a></li>
+                        <li><a href="packages.html#honeymoon">Honeymoon Packages</a></li>
+                        <li><a href="packages.html#family">Family Packages</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                        <li><i class="fas fa-envelope"></i> info@worldnestholidays.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Mumbai, Maharashtra</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 World Nest Holidays. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

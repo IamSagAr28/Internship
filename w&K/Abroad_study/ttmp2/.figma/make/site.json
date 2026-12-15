@@ -1,0 +1,10 @@
+{
+  "description": "Explore international education opportunities with a comprehensive platform for students to search universities, courses, scholarships, and receive expert counselling.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

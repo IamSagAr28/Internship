@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SolarTech 3D - Power Your Home with the Sun</title>
+  <meta name="description" content="Explore our solar panels in immersive 3D. Premium solar products for your home and business.">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/main.css">
+  
+  <!-- Three.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+  
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loading-screen">
+    <div class="loader"></div>
+  </div>
+
+  <!-- Three.js Canvas -->
+  <canvas id="three-canvas"></canvas>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <div class="logo">SolarTech 3D</div>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="calculator.html">Calculator</a></li>
+        <li><a href="cart.html" id="cart-link">Cart (<span id="cart-count">0</span>)</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero canvas-overlay">
+    <div class="container">
+      <div class="hero-content">
+        <h1>Power Your Home<br>with the <span class="text-gradient-yellow">Sun</span></h1>
+        <p class="hero-subtitle">
+          Experience solar energy like never before. Explore our premium solar panels in stunning 3D.
+        </p>
+        <div class="hero-cta">
+          <a href="products.html" class="btn btn-primary">
+            <span>Shop Solar Panels</span>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+              <path d="M10 3l7 7-7 7M17 10H3" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>
+            </svg>
+          </a>
+          <a href="calculator.html" class="btn btn-secondary">
+            <span>Calculate Savings</span>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+              <path d="M3 7h14M3 12h14M7 3v14M13 3v14" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="section canvas-overlay" style="min-height: 100vh; display: flex; align-items: center;">
+    <div class="container">
+      <h2 class="text-center mb-xl">Why Choose <span class="text-gradient-green">Solar</span>?</h2>
+      
+      <div class="grid grid-3">
+        <div class="card">
+          <div style="font-size: 3rem; margin-bottom: 1rem;">⚡</div>
+          <h3>High Efficiency</h3>
+          <p>Our panels convert up to 23% of sunlight into electricity, maximizing your energy production.</p>
+        </div>
+        
+        <div class="card card-glow-green">
+          <div style="font-size: 3rem; margin-bottom: 1rem;">💰</div>
+          <h3>Save Money</h3>
+          <p>Reduce your electricity bills by up to 100% and earn money by selling excess power back to the grid.</p>
+        </div>
+        
+        <div class="card">
+          <div style="font-size: 3rem; margin-bottom: 1rem;">🌍</div>
+          <h3>Eco-Friendly</h3>
+          <p>Reduce your carbon footprint and contribute to a cleaner, more sustainable future for our planet.</p>
+        </div>
+        
+        <div class="card card-glow-green">
+          <div style="font-size: 3rem; margin-bottom: 1rem;">🛡️</div>
+          <h3>Long Warranty</h3>
+          <p>All our panels come with 25-30 year warranties, ensuring long-term peace of mind.</p>
+        </div>
+        
+        <div class="card">
+          <div style="font-size: 3rem; margin-bottom: 1rem;">📈</div>
+          <h3>Increase Home Value</h3>
+          <p>Solar installations can increase your home's resale value by an average of 4.1%.</p>
+        </div>
+        
+        <div class="card card-glow-green">
+          <div style="font-size: 3rem; margin-bottom: 1rem;">🔧</div>
+          <h3>Easy Installation</h3>
+          <p>Professional installation service with minimal disruption to your daily routine.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="section canvas-overlay" style="min-height: 60vh; display: flex; align-items: center;">
+    <div class="container text-center">
+      <h2 class="mb-md">Ready to Go Solar?</h2>
+      <p class="hero-subtitle mb-xl">
+        Start your journey to energy independence today
+      </p>
+      <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+        <a href="products.html" class="btn btn-primary" style="font-size: 1.1rem; padding: 1rem 2rem;">
+          Explore Products
+        </a>
+        <a href="calculator.html" class="btn btn-outline" style="font-size: 1.1rem; padding: 1rem 2rem;">
+          Get Free Quote
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scripts -->
+  <script src="js/data/products.js"></script>
+  <script src="js/utils/three-setup.js"></script>
+  <script src="js/models/solar-panel.js"></script>
+  <script src="js/cart/cart-manager.js"></script>
+  <script src="js/animations/scroll-animations.js"></script>
+  <script src="js/scenes/home-scene.js"></script>
+
+  <!-- Update cart count -->
+  <script>
+    function updateCartCount() {
+      const countEl = document.getElementById('cart-count');
+      if (countEl) {
+        countEl.textContent = cart.getItemCount();
+      }
+    }
+    
+    window.addEventListener('cartUpdated', updateCartCount);
+    updateCartCount();
+
+    // Navbar scroll effect
+    let lastScroll = 0;
+    window.addEventListener('scroll', () => {
+      const navbar = document.querySelector('.navbar');
+      if (window.scrollY > 100) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,285 @@
+@import "tailwindcss";
+
+:root {
+  --saffron: #FF6B00;
+  --saffron-light: #FF8C38;
+  --saffron-dark: #D45500;
+  --gold: #D4A017;
+  --gold-light: #F0C040;
+  --cream: #FFF8F0;
+  --deep-red: #8B1A1A;
+  --text-dark: #1A1A1A;
+  --text-muted: #6B7280;
+}
+
+@theme inline {
+  --color-saffron: var(--saffron);
+  --color-saffron-light: var(--saffron-light);
+  --color-gold: var(--gold);
+  --color-cream: var(--cream);
+  --color-deep-red: var(--deep-red);
+  --font-sans: 'Poppins', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff;
+  color: var(--text-dark);
+  overflow-x: hidden;
+}
+
+/* Saffron gradient utility */
+.bg-saffron-gradient {
+  background: linear-gradient(135deg, #FF6B00 0%, #D4A017 100%);
+}
+
+/* Temple pattern overlay */
+.temple-hero {
+  background:
+    linear-gradient(rgba(139, 26, 26, 0.75), rgba(26, 12, 0, 0.85)),
+    radial-gradient(ellipse at center, #FF6B00 0%, #8B1A1A 60%, #1a0a00 100%);
+  position: relative;
+}
+
+.temple-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23D4A017' fill-opacity='0.08'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  pointer-events: none;
+}
+
+/* Card hover effect */
+.puja-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.puja-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(255, 107, 0, 0.2);
+}
+
+/* Animated underline for headings */
+.section-title {
+  position: relative;
+  display: inline-block;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: -10px;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, #FF6B00, #D4A017);
+  border-radius: 2px;
+}
+
+/* Trust badge shimmer */
+.trust-badge {
+  background: linear-gradient(135deg, rgba(255, 107, 0, 0.1), rgba(212, 160, 23, 0.15));
+  border: 1px solid rgba(255, 107, 0, 0.3);
+  backdrop-filter: blur(4px);
+}
+
+/* Smooth button transitions */
+.btn-primary {
+  background: linear-gradient(135deg, #FF6B00, #D4A017);
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(255, 107, 0, 0.4);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #D45500, #B8860B);
+  box-shadow: 0 6px 20px rgba(255, 107, 0, 0.6);
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  border: 2px solid #FF6B00;
+  color: #FF6B00;
+  transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+  background: #FF6B00;
+  color: white;
+}
+
+/* WhatsApp green button */
+.btn-whatsapp {
+  background: linear-gradient(135deg, #25D366, #128C7E);
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+}
+
+.btn-whatsapp:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(37, 211, 102, 0.6);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #FF6B00;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D45500;
+}
+
+/* Form input focus */
+.form-input:focus {
+  outline: none;
+  border-color: #FF6B00;
+  box-shadow: 0 0 0 3px rgba(255, 107, 0, 0.15);
+}
+
+/* Navbar transition */
+.navbar-scrolled {
+  background: rgba(255, 255, 255, 0.98) !important;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.12) !important;
+}
+
+/* Fade-in animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.7s ease forwards;
+}
+
+/* OM Symbol decorative */
+.om-symbol {
+  font-size: 1.2rem;
+  color: var(--gold);
+}
+
+/* ===================================
+   Scroll-safe animations (no CLS)
+   =================================== */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* Hero entrance */
+.hero-animate {
+  animation: fadeUp 0.8s ease both;
+}
+
+.hero-animate-delay-1 {
+  animation-delay: 0.15s;
+}
+
+.hero-animate-delay-2 {
+  animation-delay: 0.30s;
+}
+
+.hero-animate-delay-3 {
+  animation-delay: 0.45s;
+}
+
+.hero-animate-delay-4 {
+  animation-delay: 0.60s;
+}
+
+/* Staggered card entrance */
+.card-stagger {
+  opacity: 0;
+  animation: fadeUp 0.6s ease forwards;
+}
+
+.card-stagger-1 {
+  animation-delay: 0.05s;
+}
+
+.card-stagger-2 {
+  animation-delay: 0.15s;
+}
+
+.card-stagger-3 {
+  animation-delay: 0.25s;
+}
+
+.card-stagger-4 {
+  animation-delay: 0.35s;
+}
+
+.card-stagger-5 {
+  animation-delay: 0.45s;
+}
+
+.card-stagger-6 {
+  animation-delay: 0.55s;
+}
+
+/* Service card hover lift */
+.service-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: 0 16px 40px rgba(255, 107, 0, 0.18);
+  border-color: rgba(255, 107, 0, 0.4);
+}
+
+/* Subtle hero glow pulse */
+@keyframes glowPulse {
+
+  0%,
+  100% {
+    opacity: 0.6;
+  }
+
+  50% {
+    opacity: 1;
+  }
+}
+
+.glow-pulse {
+  animation: glowPulse 3s ease-in-out infinite;
+}
